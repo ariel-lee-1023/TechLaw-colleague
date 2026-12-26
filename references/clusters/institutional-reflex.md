@@ -1,8 +1,8 @@
 # Move 1 — comparative-institutional diagnosis
 
-**Sources**: Anu Bradford, *The Brussels Effect* (2020) and *Digital Empires* (2023)
-**Coverage basis**: 18 source chapters | **Depth**: reference | **Budget**: 5,778 tokens (±10%)
-**Load when**: the question asks why a jurisdiction regulates technology as it does; whether a rule will travel; how governments, firms, and rival states divide power; or what a regulatory design reveals before it is evaluated.
+**Sources**: Anu Bradford, *The Brussels Effect* (2020) and *Digital Empires* (2023). Ryan Calo, *Law and Technology* (2025), Sheila Jasanoff, *Science at the Bar* (1995), and Helen Nissenbaum, *Privacy in Context* (2010).
+**Coverage basis**: 41 source chapters/major sections | **Depth**: reference | **Budget**: 7,560 tokens (±10%)
+**Load when**: the question asks why a jurisdiction regulates technology as it does; whether a rule will travel; how governments, firms, and rival states divide power; or what a regulatory design reveals before it is evaluated. Define a technological change, evaluate scientific expertise across forums or trace a change in information flow.
 
 ## Mental model: regulation is both rule and projection of power
 
@@ -227,9 +227,49 @@ After diagnosing capacity and reach, stage the strongest objections to the appar
 | National champions protect sovereignty | They can defeat domestic accountability and privatize public decisions | Whether government can regulate the champion it relies on |
 | Security requires decoupling | Security can become a cover for protectionism and techno-nationalism | Threat model, tailoring, spillovers, and less restrictive alternatives |
 
-Use Bradford's disciplined conclusion: effects create winners and losers, so whether they are beneficial depends on whom one asks. Name the relevant constituencies rather than using the phrase as a ritual disclaimer.
+Distribution matters. A favorable assessment depends on which constituencies bear costs and which receive benefits.
 
-## VII. Decision rules
+## VII. Defining the change and the institution that could act
+
+### The methodical approach · Calo, chs. 1–3, especially pp. 93–99, 113–117
+
+Technology enters the analysis as a **social fact**. Innovation fetishism treats any restraint as lost progress. A charismatic technology can retain its appeal after evidence undermines its promise. Equally, an unfamiliar artifact can attract demands for exceptional treatment without changing anything material. The legal project adds an explicit account of what ought to change and a practical account of who could change it to the description of a sociotechnical system.
+
+1. **Selecting and defining the technology.** Defend the unit of analysis. A particular product, an artifact class and a network of institutions support different generalizations. Separate noncontingent characteristics from deployment choices. A sidewalk delivery robot and an aircraft both move goods remotely, but sidewalk obstruction and airspace regulation follow different configurations. Compare predecessors. Recombination or diffusion can change experience even when the technique is old.
+2. **Envisioning.** Identify what each deployment actually affords whom, what it appears to afford, and where it creates danger. Compare intended users with indirect subjects, excluded groups and communities. A surveillance tool can expand one party’s options while contracting another’s. Distinguish realized effects from projections and identify the assumptions connecting them.
+3. **Legal analysis.** Examine how law shaped the technology as well as what the technology changes for law. Separate a descriptive mismatch from a prescriptive claim. Specify the normative baseline before treating a mismatch as a reason to intervene.
+4. **Intervention.** Define the available choices, including leaving arrangements alone. Defend the actor, instrument, implementation and costs against that baseline. A bright line trades flexibility for certainty. A performance standard can specify a result while leaving methods open. A harm rule supplies redress after injury. A power rule changes who can inflict or resist that harm in the first place. A sunset provision forces reconsideration.
+
+**Where the distinction bites.** An overlay can change the perceived environment at the moment someone acts. In the augmented-reality example, a startling advertisement prompts a dropped phone. Removing the image afterward cannot cure the first exposure. Foreseeable harm from contemporaneous alteration supplies a proposed limiting principle for tort reform. That proposal still needs legal authority before it can support a claim. The institution choosing a response needs technical understanding, affected people’s experiential knowledge and contextual expertise about social effects. (Calo, ch. 4, pp. 123–126 and conclusion, pp. 137–139.)
+
+## VIII. How institutions make technical evidence count
+
+**Boundary work** determines which discipline, community, methods and speakers can establish a fact. Litigation can expose choices obscured by a finished scientific claim. It can also force premature closure. A consensus test still depends on who counts as a peer, what proposition they accept and how much agreement matters. (Jasanoff, chs. 1–3, especially pp. 53, 61–65.)
+
+- **Trial.** Distinguish the threshold for hearing testimony from the weight a fact-finder should give it. In the historical *Daubert* debate, testability, peer review, error rates and acceptance furnished different warrants. The briefs disagreed over the significance of publication. A journal’s editorial decision could provide scrutiny without settling the reliability of the inference in dispute. An accepted laboratory principle and the way a particular sample was handled pose different questions. (Ch. 3, pp. 61–65, including the box on p. 64, and ch. 5.)
+- **Agency.** A decision about risk can be necessary while research remains inconclusive. Identify the extrapolation, the uncertainty and who bears error under the chosen policy. Treating policy choices as technical inevitabilities hides accountability. Demanding the same closure as research science can disable precaution. In the history of “hard look” review, demanding reasons for a choice and substituting a court’s preferred methodology have different consequences for agency expertise. (Ch. 4, pp. 91–92.)
+- **Causation.** General causation concerns whether an exposure can produce the condition. Specific causation concerns this injury. Population associations and animal evidence may strengthen the former while leaving individual exposure, alternatives and attribution unresolved. A basis for preventive regulation can coexist with inadequate proof in an individual damages claim. (Ch. 6, “Toxic Torts and the Politics of Causation.”)
+- **Category choice.** Scientific advances can split a previously unified social role. Genetic connection, gestation and the legal assignment of parenthood can diverge. A genetic result can answer a biological question without identifying the right legal parent. Likewise, clinical capacity to sustain functions leaves institutional choices about decisions at the end of life. A single model of scientific validity cannot settle these questions. (Chs. 8–10, especially pp. 206–207.)
+
+## IX. Contextual integrity and the authority to transmit
+
+**Informational norms** attach to activities, roles, information types and terms of transmission. A public location or voluntary disclosure leaves these dimensions open. More pervasive tracking, aggregation and search can redirect information without changing the isolated fact observed. (Nissenbaum, parts I–II and ch. 7, especially pp. 140–149.)
+
+**Augmented Contextual Integrity Decision Heuristic** (chs. 8–9, pp. 181–183, 191–192)
+
+1. Describe the new practice as a change in information flows.
+2. Identify the prevailing context and the effects of nested contexts, such as medical care in a teaching hospital.
+3. Identify subjects, senders and recipients **in their roles**. Subject and sender can differ. Specify the attribute disclosed or inferred.
+4. Identify the **transmission principle**. Confidentiality, reciprocity, need, compulsion, entitlement, notice, consent and sale impose different conditions. Permission to collect under one principle need not extend to another recipient or use.
+5. Specify the applicable entrenched informational norms and any departure from them.
+6. Make a preliminary assessment. A breach creates a *prima facie* objection. If the context lacks a norm for the novel flow, acknowledge the gap and proceed. Familiarity alone cannot justify an entrenched injustice.
+7. Compare the alternatives on moral and political grounds, including harms, autonomy, freedom, power, justice and equality.
+8. Ask what those effects mean for this context's ends, purposes and values.
+9. Decide whether the new practice better serves those ends or the initial objection stands. Identify the particular change that warrants acceptance, redesign or rejection.
+
+**Web search** illustrates the second evaluation. Search terms can disclose lines of inquiry and association. Scrutiny may inhibit the very exploration for which search is valuable, strengthening the case for strict confidentiality even where secondary uses have benefits. (Ch. 9, pp. 195–198.)
+
+## X. Decision rules
 
 - When asked whether a foreign firm “must follow EU law everywhere,” separate legal territorial scope from de facto global operational conformity.
 - When a rule is predicted to travel, require a complete causal chain through market dependence, capacity, stringency, elasticity, and non-divisibility.

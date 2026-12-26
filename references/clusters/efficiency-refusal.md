@@ -1,8 +1,8 @@
 # Move 2 — efficiency refusal and human expertise
 
-**Source**: Frank Pasquale, *New Laws of Robotics: Defending Human Expertise in the Age of AI* (2020)
-**Coverage basis**: 8 source chapters | **Depth**: reference | **Budget**: 4,611 tokens (±10%)
-**Load when**: automation is defended as cheaper, scalable, objective, personalized, or inevitable; a system substitutes for professional judgment; an artificial agent imitates a person; automated ranking judges people; or competitive pressure is offered as a reason to deploy.
+**Sources**: Frank Pasquale, *New Laws of Robotics: Defending Human Expertise in the Age of AI* (2020). Ryan Abbott, *The Reasonable Robot* (2020), Neil Richards, *Why Privacy Matters* (2022), and William M. Landes & Richard A. Posner, *The Economic Structure of Intellectual Property Law* (2003).
+**Coverage basis**: 36 source chapters/major sections | **Depth**: reference | **Budget**: 7,228 tokens (±10%)
+**Load when**: automation is defended as cheaper, scalable, objective, personalized, or inevitable; a system substitutes for professional judgment; an artificial agent imitates a person; automated ranking judges people; or competitive pressure is offered as a reason to deploy. Compare AI legal neutrality with complementarity, test information power or evaluate the economic case for exclusion.
 
 ## Mental model: govern the makers, not an imagined machine will
 
@@ -184,7 +184,63 @@ Use a cost ledger:
 
 Concede genuine savings explicitly. Then decide whether the saved resource was waste, a cross-subsidy, a safeguard, or the point of the practice.
 
-## V. Operational review protocol
+## V. When a neutral rule and a professional role point apart
+
+### AI legal neutrality · Abbott, introduction and chs. 1, 7
+
+The object of comparison is behavior in a defined activity. Accountability or human welfare can outweigh neutrality, and distinctive risks may call for AI-specific regulation. Legal advantages and penalties attached to the identity of the performer can distort the choice between human and machine. Remove that distortion where it improves the law’s underlying human purposes. A difference in capacity, risk or the operation of a remedy can justify different rules. A machine without human interests has no independent claim to moral desert. A useful legal fiction needs its own instrumental justification. (Introduction, pp. 3–4 and ch. 7, pp. 136–143.)
+
+**Compare actual alternatives.** An opaque system can reproduce human discrimination. A human decision-maker can also rationalize bias and resist correction. Compare what can be detected and changed on each side. Different error rates across groups can coexist with similar outcomes among equally scored people. The chosen measure affects the apparent comparison. Transparency can itself expose private records or confidential information. (Ch. 7, pp. 136–138.)
+
+| Proposed reform in *The Reasonable Robot* | Mechanism and limit |
+| --- | --- |
+| Tax, ch. 2, pp. 43–49 | Hold productivity fixed. A firm may still automate because taxes on labor and capital differ. Offsetting preferences or withdrawing a subsidy addresses that distortion. Replacing revenue lost as the wage base shrinks is a further fiscal choice. |
+| Tort, ch. 3, pp. 64–70 | Evaluate AI conduct against reasonable human performance under a proposed negligence standard. Once automation is practical and safer than the average person, shift the benchmark for both to the **reasonable robot**. Distinguish the benchmark from who pays, including owner or producer and their insurers. |
+| Invention, ch. 4, pp. 77–91 | Rewarding AI-generated inventions can encourage people to develop and deploy inventive tools. Crediting the actual machine contribution can protect the signal of human inventorship. Attribution, patent eligibility and ownership are separate. These incentive claims do not depend on a machine owning the right. |
+| Obviousness, ch. 5, pp. 101–104 | Include tools routinely used by practitioners. Shift to an inventive-AI comparator when that becomes standard for the field or problem. An exceptional laboratory system cannot establish ordinary practice by its mere existence. The proposed general comparator depends on a further speculative capability. |
+| Crime, ch. 6, pp. 129–133 | Distinguish an intentional human use of a machine from a hard-to-attribute autonomous harm. Compare direct punishment with civil liability or duties imposed on responsible people for their own failures. The case for criminalizing the machine weakens where alternatives achieve the benefit without the costly fiction. |
+
+**Black ice** tests the timing of the negligence comparison. A generally safer vehicle can be worse on ice. A blanket duty to automate based on fleet averages can penalize preferable human conduct. The performance question concerns what a reasonable system would have done in the conditions of this accident. The earlier decision to activate automation may require unavailable foresight. (Abbott, p. 69.)
+
+### Complementarity and responsibility · Pasquale, chs. 1–2, 6–7
+
+**The work itself matters.** Replacement can be warranted for dangerous or degrading labor, with fair compensation and a transition for displaced workers. The case for retaining professional authority is strongest when meaningful work, the development of expertise and obligations to the community are part of the good being produced. Giving workers authority in return for public duties can strengthen distributed expertise. Preserving an insulated professional caste defeats that rationale. (P. 4.)
+
+**Radiology** separates sorting images from integrating findings across imaging, laboratory results and changing treatment possibilities. Remote outsourcing that began as night coverage can turn daytime consultation into a commodity. Moving lower-paying patients to a cheaper automated tier can also impoverish the evidence from which the whole learning system benefits. Higher per-image throughput may obscure both effects. (Ch. 2, pp. 42–44.)
+
+**Four horsemen of irresponsibility.** Sweeping preemption can foreclose litigation. Deregulation can leave courts to act only after injury. Exculpatory terms can shift losses to users. An expansive speech defense can reclassify consequential actions as mere expression. Removing overlapping channels can suppress discovery of defects as well as redress. The metaphor of a tool usable for anything and the metaphor of an autonomous actor both deflect scrutiny from data selection, validation and deployment. Even an innovation case for some protection need not justify absolute immunity. (Ch. 2, pp. 38–41.)
+
+The prospect of punishment after a military mistake offers little assurance if responsible actors rarely face it. Conditions on deployment and human control can change incentives earlier. Likewise, compensating displaced earners alone may leave concentrated sellers able to capture transfers through higher prices. The relevant comparison includes the institutions that would provide services or govern deployment. (Chs. 6–7.)
+
+**The disagreement.** For Abbott (p. 136), forcing people to work for their own supposed good is paternalistic. The distribution of gains from automation is a separate problem. For Pasquale (p. 4), meaningful work also gives practitioners a voice in governing their communities. Under AI legal neutrality, preserving a human job solely because a person performs it can sacrifice safety or welfare. Under complementarity, the metric defining equivalent performance can omit the profession’s duty to set ends, cultivate successors and stand behind decisions. Even a reliable technical substitute can fail the second test. The two positions can support replacing a hazardous task for different reasons. Neither position establishes a current legal duty.
+
+## VI. Whose interests information rules protect
+
+**Privacy as rules** concerns how far human information is known and used. Information gives its holders power. A regime of unrestricted collection still allocates that power. A reaction of creepiness, a desire for secrecy or an opportunity to click a control captures only part of the stakes. (Richards, chs. 1–3 and conclusion, pp. 207–211.)
+
+- **Identity.** Intellectual privacy gives people room to try out beliefs and develop identities. A profile that persistently feeds a prior preference back to its subject can narrow exploration. Identifiability sufficient for targeting matters even without a legal name. (Ch. 4.)
+- **Freedom.** Scrutiny can chill inquiry, association and dissent ahead of any sanction. Information about vulnerabilities also enables blackmail, discrimination and manipulation. The burden can extend to collective political life even when no individual quantifies a loss. (Ch. 5.)
+- **Protection.** An institution needs information to serve someone, which creates a relationship of vulnerability. Trust can enable disclosure and cooperation. Placing the monitoring burden on each consumer overlooks both dependence and design choices that impede effective choice. (Ch. 6, especially pp. 196–205.)
+
+Four conditions for trust distinguish failures that a single privacy notice cannot cure. **Discretion** limits voluntary onward sharing. **Honesty** requires correcting misunderstandings about use. **Protection** guards against hostile third parties and limits damage after failure. **Loyalty** resists exploiting the person’s vulnerabilities for the institution’s short-term benefit within the relationship. A secure, accurately described practice can still manipulate the people it serves. These are normative criteria for information relationships, including work with Woodrow Hartzog, separate from any finding of an enforceable fiduciary duty. (Richards, pp. 202–203.)
+
+## VII. What additional exclusion buys
+
+**Economic structure of intellectual property · Landes & Posner, chs. 1–4.** Compare the marginal change in protection with what creators, copiers and follow-on producers would do without it. Recovery of fixed creation costs may induce work. Higher prices can also exclude users whose willingness to pay exceeds copying cost. Enforcement and races to capture a valuable entitlement consume resources. An increase in returns to the owner is an incomplete welfare account.
+
+**Two markets.** In the market for copies, greater protection can increase a creator’s return. In the market for new works, it can simultaneously increase the cost of expression for people building on earlier material. In the model, output rises when the revenue effect dominates and eventually falls if the input-cost effect takes over. Even the protection level maximizing the number of works need not maximize social surplus. (Ch. 3, especially pp. 73–76, figs. 3.1–3.2.)
+
+**Criticism and substitution.** Licensing criticism can invite suppression or make criticism seem bought. Targeting the borrowed work gives parody a rationale that borrowing merely to mock something else lacks. A humorous retelling can still replace demand for the original. Amount is evidence about that risk. A reduction in demand because criticism persuades an audience operates differently from lost sales because viewers have received the original’s entertainment value. This economic argument for a narrower privilege leaves less room for satire than the transformative-purpose account in *Reclaiming Fair Use*. (Ch. 6, especially pp. 150–154.)
+
+**Alternative mechanisms.** Marks can lower search costs through reliable source information. The saving varies with available substitutes and the cost of learning quality. Longer exclusive control may encourage investment in maintaining a work’s value, but the magnitude matters and new contributions may earn protection independently. Damage to an artwork can impose reputational costs beyond the object’s owner, although the inference weakens when the audience knows who altered it. These rationales require different evidence. (Chs. 7–10.)
+
+**Invention and disclosure.** Compare patenting with secrecy, independent competition and public funding. Disclosure can help rivals design around a process, weakening appropriation while spreading cost savings. Keeping useful inventions secret can lock out follow-on researchers. Patent protection can mitigate some costs of secrecy even if stronger rights have a small marginal effect on research spending. Protection against forcible or fraudulent appropriation can itself avoid wasteful defensive and acquisition costs. (Chs. 11 and 13, especially fig. 11.1 and pp. 306, 327, 354.)
+
+- A broad prospect may coordinate costly commercialization, but the initial holder may pursue the wrong research path. A larger prize can move wasteful racing upstream. Failed research alone cannot distinguish socially valuable search from rent seeking. (Ch. 11, pp. 315–320.)
+- Pooling truly blocking rights can reduce bargaining costs. Cross-licensing can preserve competing research centers. Combining substitutes can suppress competition, and a pool can reduce incentives to challenge weak patents. Concentrated producer interests may organize more effectively than dispersed buyers. A legislative victory is poor evidence of net benefit. (Chs. 14–15, especially pp. 382–384, 404.)
+- Litigation outcomes, patenting and research are distinct measures. The historical Federal Circuit analysis separates a change in **level** of R&D from a change in **growth rate**. Some specifications support an upward shift in level without a significant acceleration. The validity figures concern selected litigated cases. Neither result establishes the social return to broader coverage in a particular industry. (Ch. 12, tables 12.1 and 12.4 and pp. 346–347.)
+
+## VIII. Operational review protocol
 
 1. **Name the deployment choice**: who proposes what system, for which task, population, institution, and decision?
 2. **Decompose the work**: separate automatable components from judgment, care, explanation, exception handling, and learning.
@@ -197,7 +253,7 @@ Concede genuine savings explicitly. Then decide whether the saved resource was w
 9. **Design complementarity**: specify which decisions remain human, what information the system returns, and how professionals can challenge and improve it.
 10. **Check the long term**: expertise pipeline, institutional resilience, market concentration, arms-race pressure, and alternative public investment.
 
-## VI. Decision rules
+## IX. Decision rules
 
 - When efficiency is the argument, ask “efficient for whom, by which metric, over what horizon, and with which costs omitted?”
 - When replacement is proposed, decompose tasks and preserve professional authority over ends, exceptions, explanation, and learning.

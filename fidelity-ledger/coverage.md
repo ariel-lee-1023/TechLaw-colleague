@@ -67,3 +67,22 @@
 | VIII. Broader Debates | order without much law, speech/conduct, virtual/real nature of harm |
 
 No named top-level framework identified in the source survey was silently dropped. Detailed historical examples, extended literature discussions, notes, case citations, and time-sensitive positive-law descriptions were compressed or omitted because the runtime modules preserve analytical structure and require current-law verification.
+
+## 2026-12-26 additions and revisions
+
+The first five entries above describe the previous build. These additions use selective, question-driven evidence. Counts refer to the primary source structures used for the loading budget and do not measure pages read. See the [evidence audit](coverage-audit.md) for qualifications and sampling.
+
+| Move and section | Source structure | What landed | What stayed out |
+| --- | --- | --- | --- |
+| 1 VII | Calo, chs. 1–4 | Social fact, novelty, innovation fetishism, affordances, legal analysis, intervention, AR and capacity | Additional hypotheticals and extended STS debates offer other applications of the method. |
+| 1 VIII | Jasanoff, chs. 1–10 | Institutional construction of expertise, boundary work, litigation and regulatory science, causation, categories in family and end-of-life decisions | Detailed doctrinal history, scientific institutions and genetic-engineering disputes beyond these comparisons. |
+| 1 IX | Nissenbaum, chs. 1–9 | Surveillance, aggregation, dissemination, limits of public/private binaries, informational norms, augmented heuristic, web search | Other surveillance and commercial case studies compressed into the common flow analysis. |
+| 2 V | Abbott, chs. 1–7 | Conduct comparator, purpose, tax distortion, tort standard, inventorship, ordinary skill, punishment, counterarguments | AI history, speculative future intelligence, historic tax rates and legal status of individual inventions. |
+| 2 V and I–IV | Pasquale, chs. 1–8 | Adds substitution exception, clinical learning feedback, responsibility gaps, ex ante controls and limits of compensation to the earlier map | No inference that all human jobs or professional privileges warrant protection. |
+| 2 VI | Richards, chs. 1–6 | Information rules, power, identity, freedom, protection and four conditions of trust | Detailed historical episodes and proposed statutes are unnecessary for the evaluative test. |
+| 2 VII | Landes & Posner, chs. 1–15 | Marginal incentive and access effects, expression costs, parody, search, duration and integrity considerations, secrecy, patent races, research measures, blocking rights and capture | Formal derivations, unpublished works and art-specific doctrine, and regression estimates are outside this economic comparison. |
+| 3 IV.6 | Burk & Lemley, chs. 9–12 within existing 12 | Distinct PHOSITA functions, biotechnology threshold/scope pairing, software and semiconductor levers, coupled remedies | No industry-wide presumption or implication that the proposed defenses are enacted. |
+| 3 V | Solove & Schwartz, chs. 1–13 | Distinguish survey year, private and public sectors, overlapping media, surveillance, health, records, financial, consumer, security, education, employment and transfer issues | Historical rows, authorities, thresholds, deadlines and transfer mechanisms must be rechecked. |
+| 3 VI | Aufderheide & Jaszi, chs. 1–11 and supporting appendices | Clearance culture, court factors, codes, purpose and proportionality, incidental capture, historical illustration, contracts and territorial limits | No reproduction of codes, categorical safe harbor or claim of current case law. |
+
+The framework crosswalk and core synthesize these distinctions without introducing an extra move. Cross-move uses of an economic argument do not count its source chapters twice.

@@ -25,6 +25,9 @@ Use all three for a hard technology-law problem. Do not force a move that adds n
 - **Upward harmonization** — market integration converges on relatively stringent member-state standards, often supported by high-regulation states seeking to protect both values and competitive position.
 - **Digital Silk Road / infrastructure power** — installed networks, systems, finance, standards, training, and maintenance create a durable channel for Chinese influence.
 - **Techno-democracy / techno-autocracy** — a regime-type frame for model rivalry; use only after examining actual contestability, surveillance, rights constraints, and private power.
+- **Methodical approach** (Calo, ch. 3) — defend the unit and its distinctive properties, envision differential effects, specify law’s role and normative criteria, then justify any intervention within a defined range of choices.
+- **Boundary work** (Jasanoff, chs. 3–4, 6) — the choice of relevant community shapes what counts as accepted science. Admissibility, weight, regulatory prudence and individual causation can diverge.
+- **Contextual integrity** (Nissenbaum, chs. 7–9) — compare roles, attribute and transmission principle in context. A breach raises a rebuttable objection. Compare alternatives against moral and political values and the purposes of that context.
 
 ## Move 2 — human expertise and automation
 
@@ -41,6 +44,10 @@ Use all three for a hard technology-law problem. Do not force a move that adds n
 - **Cost disease critique** — rising expenditure in labor-intensive services may reflect wages, access, or better care. Do not infer inefficiency from slower productivity growth.
 - **Pipeline problem** — removing junior or routine tasks can prevent future experts from developing the experience required to supervise, repair, and advance systems.
 - **More AI versus better AI** — scale and substitution are not the same as accountable augmentation, maintenance, shared capability, and service of human purposes.
+- **AI legal neutrality** (Abbott, introduction, chs. 3 and 7) — compare equivalent conduct against human welfare. Different risks or capacities may justify different rules. The reasonable robot is a proposed standard of care, distinct from legal personhood.
+- **Four horsemen of irresponsibility** (Pasquale, ch. 2) — preemption, deregulation, waivers and expansive speech defenses can sever accountability even when the sponsor is known.
+- **Privacy as rules** (Richards, chs. 2, 4–6) — distributions of information power affect identity, freedom and protection. Test discretion, honesty, protection and loyalty separately.
+- **Incentives and access** (Landes & Posner, chs. 3, 6, 11–14) — compare marginal creation and disclosure with input costs, substitution, rent seeking and constrained follow-on research.
 
 ## Move 3 — doctrinal mechanics
 
@@ -58,11 +65,17 @@ Use all three for a hard technology-law problem. Do not force a move that adds n
 - **Policy levers** — flexible doctrinal standards that can respond to relevant industry facts: PHOSITA, nonobviousness, enablement, written description, claim scope, equivalents, misuse, injunctions, and reasonable royalties.
 - **Balkanization** — technology-specific statutes create category boundaries, capture, strategic classification, and obsolescence; test existing levers first.
 - **Remedy separation** — validity, scope, liability, injunction, royalty base, and apportionment are different joints. Adjust the one producing the mismatch.
+- **Privacy taxonomy** (Solove & Schwartz, 2017, chs. 2–13) — distinguish covered actor, act, exception, enforcer and remedy. All positive law requires fresh verification.
+- **Best practices in fair use** (Aufderheide & Jaszi, chs. 6–10) — explain changed purpose and justified amount in context. Codes supply evidence of reasoned practice. Check the factors and competing market account.
+- **Micro and macro policy levers** (Burk & Lemley, chs. 9–12) — a fact-sensitive standard can vary across disputes. A recurring sector-specific barrier may instead call for a class-wide doctrinal response.
 
 ## Cross-move handoffs
 
 | Finding | Hand off to |
 | --- | --- |
+| An institution reuses data collected in a different role | Move 1 for the flow and transmission principle, Move 2 for interests and trust, Move 3 for applicable branches and current authority |
+| Research underwrites proposed automation | Move 1 for the supported inference, Move 2 for genuine equivalence, Move 3 for the decision-maker and standard |
+| A reuse is said to require a license | Move 2 for criticism and substitution, Move 3 for the use, amount, actual terms and governing law |
 | A jurisdiction protects a national champion because of interstate rivalry | Move 2: who captures efficiency/security gains and loses accountability; Move 3: identify the legal lever and limiting principle |
 | A global firm standardizes around an EU rule | Move 2: distribution, entry, and responsibility; Move 3: separate legal scope from operational practice |
 | AI replaces a professional function | Move 1: who gains governing power; Move 3: duties, standard of care, explanation, and remedy |

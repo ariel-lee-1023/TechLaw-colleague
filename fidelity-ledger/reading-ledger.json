@@ -1,0 +1,1287 @@
+{
+  "sources": {
+    "C": {
+      "lines": 3812,
+      "output_budget": 1100,
+      "title": "Law and Technology",
+      "pages": 160,
+      "pdf_sha256": "a76e9902447ea2449d86490bc6e4e4b14fd46ca55faafc3dd79bcf31597550c0",
+      "format": "md",
+      "extracted_tokens": 105427
+    },
+    "n": {
+      "lines": 5292,
+      "output_budget": 1100,
+      "title": "Privacy in Context",
+      "pages": 305,
+      "pdf_sha256": "3085f37ef5db35180e68749ca9f77c944b736f7d731ad6ca91e3d868e7442706",
+      "format": "md",
+      "extracted_tokens": 194705
+    },
+    "r": {
+      "lines": 5742,
+      "output_budget": 1100,
+      "title": "Why Privacy Matters",
+      "pages": 305,
+      "pdf_sha256": "4dc9012cc8f762e4379c85ee64c0591e552b5bec9e518171622efddf08e9b277",
+      "format": "md",
+      "extracted_tokens": 195690
+    },
+    "a": {
+      "lines": 3402,
+      "output_budget": 1100,
+      "title": "The Reasonable Robot",
+      "pages": 165,
+      "pdf_sha256": "551b152ace0541088371dce4958af74f7cc3acf3904e70d0ac7b4c6b20c8071f",
+      "format": "md",
+      "extracted_tokens": 118782
+    },
+    "S": {
+      "lines": 9867,
+      "output_budget": 1100,
+      "title": "Privacy Law Fundamentals",
+      "pages": 322,
+      "pdf_sha256": "243a89e5a754bc1bae9fd58ee6fb34011cfe36601a86ec10a7f97aadcc6a6c6c",
+      "format": "md",
+      "extracted_tokens": 182696
+    },
+    "j": {
+      "lines": 12659,
+      "output_budget": 1100,
+      "title": "Science at the Bar",
+      "pages": 304,
+      "pdf_sha256": "0cc844117945a562b4d17b831594c1f2a3ecf0d52cddec5c0bf1d50b726b06bf",
+      "format": "pdf",
+      "extracted_tokens": 163462
+    },
+    "f": {
+      "lines": 10795,
+      "output_budget": 1100,
+      "title": "Reclaiming Fair Use",
+      "pages": 254,
+      "pdf_sha256": "3e5d3861e1d1bc68bdd0f816a2678033288563f6194b37c39bc0dc7048454c9e",
+      "format": "pdf",
+      "extracted_tokens": 157576
+    },
+    "l": {
+      "lines": 20660,
+      "output_budget": 1100,
+      "title": "The Economic Structure of Intellectual Property Law",
+      "pages": 449,
+      "pdf_sha256": "37ece3f9d5c55379ff7f127e315a30705ddce20de01b70c5241a34565dc4a679",
+      "format": "pdf",
+      "extracted_tokens": 320208
+    },
+    "p": {
+      "lines": 3339,
+      "output_budget": 1100,
+      "title": "New Laws of Robotics",
+      "pages": 341,
+      "pdf_sha256": "7f1c138ac135b714595aba985c23511dd159a49744e5dfa8b8b039467ee670c1",
+      "format": "md",
+      "extracted_tokens": 191791
+    },
+    "b": {
+      "lines": 3777,
+      "output_budget": 1100,
+      "title": "The Patent Crisis and How the Courts Can Solve It",
+      "pages": 224,
+      "pdf_sha256": "cada2cc19dda059ea094372bb0655525586ce2b5c0fbc222eaf026f765a373ce",
+      "format": "md",
+      "extracted_tokens": 154012
+    }
+  },
+  "reads": [
+    {
+      "source": "a",
+      "start": 72,
+      "end": 123,
+      "tokens": 333,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "S",
+      "start": 1,
+      "end": 24,
+      "tokens": 273,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "r",
+      "start": 58,
+      "end": 79,
+      "tokens": 311,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "r",
+      "start": 90,
+      "end": 107,
+      "tokens": 185,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "f",
+      "start": 35,
+      "end": 80,
+      "tokens": 557,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "b",
+      "start": 35,
+      "end": 57,
+      "tokens": 197,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "C",
+      "start": 2505,
+      "end": 2542,
+      "tokens": 1256,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "n",
+      "start": 2557,
+      "end": 2580,
+      "tokens": 582,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "n",
+      "start": 2757,
+      "end": 2768,
+      "tokens": 700,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "j",
+      "start": 2534,
+      "end": 2555,
+      "tokens": 297,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "j",
+      "start": 2922,
+      "end": 2942,
+      "tokens": 326,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "j",
+      "start": 2984,
+      "end": 3015,
+      "tokens": 432,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "j",
+      "start": 4162,
+      "end": 4186,
+      "tokens": 343,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "j",
+      "start": 5370,
+      "end": 5400,
+      "tokens": 438,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "j",
+      "start": 9412,
+      "end": 9447,
+      "tokens": 546,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "C",
+      "start": 2095,
+      "end": 2108,
+      "tokens": 674,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "C",
+      "start": 2199,
+      "end": 2214,
+      "tokens": 681,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "C",
+      "start": 2453,
+      "end": 2466,
+      "tokens": 687,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "C",
+      "start": 2787,
+      "end": 2802,
+      "tokens": 690,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "n",
+      "start": 2085,
+      "end": 2089,
+      "tokens": 583,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "n",
+      "start": 2693,
+      "end": 2699,
+      "tokens": 625,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "C",
+      "start": 2117,
+      "end": 2121,
+      "tokens": 652,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "C",
+      "start": 3044,
+      "end": 3048,
+      "tokens": 350,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "a",
+      "start": 2542,
+      "end": 2559,
+      "tokens": 805,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "a",
+      "start": 2576,
+      "end": 2593,
+      "tokens": 809,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "a",
+      "start": 1338,
+      "end": 1352,
+      "tokens": 768,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "p",
+      "start": 336,
+      "end": 340,
+      "tokens": 620,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "p",
+      "start": 354,
+      "end": 366,
+      "tokens": 1177,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "p",
+      "start": 376,
+      "end": 384,
+      "tokens": 1186,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "b",
+      "start": 1290,
+      "end": 1294,
+      "tokens": 298,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "b",
+      "start": 1366,
+      "end": 1366,
+      "tokens": 122,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "b",
+      "start": 1376,
+      "end": 1376,
+      "tokens": 214,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "b",
+      "start": 1380,
+      "end": 1380,
+      "tokens": 353,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "b",
+      "start": 1394,
+      "end": 1394,
+      "tokens": 438,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "b",
+      "start": 1404,
+      "end": 1404,
+      "tokens": 739,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "b",
+      "start": 1410,
+      "end": 1410,
+      "tokens": 526,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "a",
+      "start": 1638,
+      "end": 1638,
+      "tokens": 189,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "a",
+      "start": 1954,
+      "end": 1962,
+      "tokens": 175,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "a",
+      "start": 938,
+      "end": 938,
+      "tokens": 162,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "r",
+      "start": 2630,
+      "end": 2642,
+      "tokens": 1165,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "r",
+      "start": 2712,
+      "end": 2712,
+      "tokens": 357,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "a",
+      "start": 2452,
+      "end": 2452,
+      "tokens": 101,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "a",
+      "start": 2460,
+      "end": 2460,
+      "tokens": 9,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "a",
+      "start": 2466,
+      "end": 2466,
+      "tokens": 90,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "a",
+      "start": 2468,
+      "end": 2468,
+      "tokens": 125,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "a",
+      "start": 2480,
+      "end": 2480,
+      "tokens": 58,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "a",
+      "start": 2494,
+      "end": 2494,
+      "tokens": 9,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "a",
+      "start": 2500,
+      "end": 2500,
+      "tokens": 83,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "a",
+      "start": 1520,
+      "end": 1520,
+      "tokens": 125,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "a",
+      "start": 1522,
+      "end": 1522,
+      "tokens": 113,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "a",
+      "start": 1564,
+      "end": 1564,
+      "tokens": 126,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "a",
+      "start": 1584,
+      "end": 1584,
+      "tokens": 59,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "a",
+      "start": 1602,
+      "end": 1602,
+      "tokens": 106,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "a",
+      "start": 1618,
+      "end": 1618,
+      "tokens": 108,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "r",
+      "start": 1530,
+      "end": 1530,
+      "tokens": 132,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "r",
+      "start": 1552,
+      "end": 1552,
+      "tokens": 102,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "r",
+      "start": 1572,
+      "end": 1572,
+      "tokens": 90,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "r",
+      "start": 1664,
+      "end": 1664,
+      "tokens": 131,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "r",
+      "start": 1848,
+      "end": 1848,
+      "tokens": 87,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "r",
+      "start": 1880,
+      "end": 1880,
+      "tokens": 27,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "r",
+      "start": 1896,
+      "end": 1896,
+      "tokens": 128,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "b",
+      "start": 1298,
+      "end": 1298,
+      "tokens": 98,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "p",
+      "start": 1177,
+      "end": 1177,
+      "tokens": 129,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "p",
+      "start": 1185,
+      "end": 1185,
+      "tokens": 63,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "p",
+      "start": 1361,
+      "end": 1361,
+      "tokens": 128,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "p",
+      "start": 1365,
+      "end": 1365,
+      "tokens": 123,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "p",
+      "start": 1371,
+      "end": 1371,
+      "tokens": 128,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "l",
+      "start": 6670,
+      "end": 6687,
+      "tokens": 274,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "l",
+      "start": 6780,
+      "end": 6796,
+      "tokens": 311,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "l",
+      "start": 15600,
+      "end": 15628,
+      "tokens": 529,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "f",
+      "start": 6930,
+      "end": 6949,
+      "tokens": 305,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "f",
+      "start": 7004,
+      "end": 7028,
+      "tokens": 418,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "f",
+      "start": 7858,
+      "end": 7882,
+      "tokens": 414,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "f",
+      "start": 8005,
+      "end": 8032,
+      "tokens": 328,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "f",
+      "start": 8048,
+      "end": 8070,
+      "tokens": 200,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "C",
+      "start": 641,
+      "end": 641,
+      "tokens": 7,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "C",
+      "start": 647,
+      "end": 647,
+      "tokens": 7,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "C",
+      "start": 685,
+      "end": 685,
+      "tokens": 7,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "C",
+      "start": 723,
+      "end": 723,
+      "tokens": 7,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "C",
+      "start": 1293,
+      "end": 1293,
+      "tokens": 62,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "C",
+      "start": 1307,
+      "end": 1307,
+      "tokens": 129,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "C",
+      "start": 1309,
+      "end": 1309,
+      "tokens": 106,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "C",
+      "start": 1321,
+      "end": 1321,
+      "tokens": 113,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "S",
+      "start": 2485,
+      "end": 2485,
+      "tokens": 9,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "S",
+      "start": 2635,
+      "end": 2635,
+      "tokens": 80,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "S",
+      "start": 2791,
+      "end": 2791,
+      "tokens": 129,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "S",
+      "start": 2801,
+      "end": 2801,
+      "tokens": 105,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "S",
+      "start": 2811,
+      "end": 2811,
+      "tokens": 30,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "S",
+      "start": 2973,
+      "end": 2973,
+      "tokens": 15,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "S",
+      "start": 3029,
+      "end": 3029,
+      "tokens": 129,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "S",
+      "start": 5553,
+      "end": 5553,
+      "tokens": 56,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "S",
+      "start": 5643,
+      "end": 5643,
+      "tokens": 82,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "S",
+      "start": 5645,
+      "end": 5645,
+      "tokens": 82,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "S",
+      "start": 5647,
+      "end": 5647,
+      "tokens": 72,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "S",
+      "start": 8749,
+      "end": 8749,
+      "tokens": 59,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "S",
+      "start": 8759,
+      "end": 8759,
+      "tokens": 19,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "S",
+      "start": 8761,
+      "end": 8761,
+      "tokens": 65,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "S",
+      "start": 8765,
+      "end": 8765,
+      "tokens": 54,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "l",
+      "start": 3258,
+      "end": 3270,
+      "tokens": 205,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "l",
+      "start": 13724,
+      "end": 13745,
+      "tokens": 379,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "f",
+      "start": 6949,
+      "end": 6962,
+      "tokens": 198,
+      "reason": "method and qualifications",
+      "question": "Check conditions in f 6949-6962 against adjoining argument",
+      "resolution": "See corresponding source row in coverage-audit.md."
+    },
+    {
+      "source": "C",
+      "start": 1043,
+      "end": 1043,
+      "tokens": 12,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "C",
+      "start": 1049,
+      "end": 1049,
+      "tokens": 11,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "C",
+      "start": 1051,
+      "end": 1051,
+      "tokens": 129,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "C",
+      "start": 1053,
+      "end": 1053,
+      "tokens": 88,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "a",
+      "start": 1260,
+      "end": 1260,
+      "tokens": 96,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "a",
+      "start": 1262,
+      "end": 1262,
+      "tokens": 130,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "a",
+      "start": 1264,
+      "end": 1264,
+      "tokens": 106,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "S",
+      "start": 3187,
+      "end": 3187,
+      "tokens": 57,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "S",
+      "start": 3685,
+      "end": 3685,
+      "tokens": 14,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "S",
+      "start": 3693,
+      "end": 3693,
+      "tokens": 5,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "S",
+      "start": 3697,
+      "end": 3697,
+      "tokens": 58,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "a",
+      "start": 178,
+      "end": 188,
+      "tokens": 427,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "a",
+      "start": 2564,
+      "end": 2582,
+      "tokens": 988,
+      "reason": "method and qualifications",
+      "question": "Check conditions in a 2564-2582 against adjoining argument",
+      "resolution": "See corresponding source row in coverage-audit.md."
+    },
+    {
+      "source": "l",
+      "start": 14143,
+      "end": 14165,
+      "tokens": 348,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "l",
+      "start": 14325,
+      "end": 14355,
+      "tokens": 516,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "f",
+      "start": 8180,
+      "end": 8215,
+      "tokens": 547,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "f",
+      "start": 3958,
+      "end": 3977,
+      "tokens": 319,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "l",
+      "start": 14331,
+      "end": 14348,
+      "tokens": 275,
+      "reason": "method and qualifications",
+      "question": "Check conditions in l 14331-14348 against adjoining argument",
+      "resolution": "See corresponding source row in coverage-audit.md."
+    },
+    {
+      "source": "l",
+      "start": 16070,
+      "end": 16082,
+      "tokens": 241,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "l",
+      "start": 7734,
+      "end": 7749,
+      "tokens": 318,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "j",
+      "start": 8885,
+      "end": 8906,
+      "tokens": 291,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "C",
+      "start": 1063,
+      "end": 1063,
+      "tokens": 12,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "C",
+      "start": 1069,
+      "end": 1069,
+      "tokens": 102,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "S",
+      "start": 4559,
+      "end": 4559,
+      "tokens": 13,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "S",
+      "start": 4601,
+      "end": 4601,
+      "tokens": 81,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "S",
+      "start": 4791,
+      "end": 4791,
+      "tokens": 128,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "S",
+      "start": 7645,
+      "end": 7645,
+      "tokens": 33,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "S",
+      "start": 7651,
+      "end": 7651,
+      "tokens": 95,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "S",
+      "start": 7661,
+      "end": 7661,
+      "tokens": 129,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "a",
+      "start": 2598,
+      "end": 2598,
+      "tokens": 13,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "a",
+      "start": 2628,
+      "end": 2628,
+      "tokens": 13,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "a",
+      "start": 2636,
+      "end": 2636,
+      "tokens": 11,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "a",
+      "start": 2642,
+      "end": 2642,
+      "tokens": 128,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "S",
+      "start": 7085,
+      "end": 7132,
+      "tokens": 658,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "f",
+      "start": 7256,
+      "end": 7274,
+      "tokens": 323,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "f",
+      "start": 7542,
+      "end": 7554,
+      "tokens": 207,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "l",
+      "start": 14813,
+      "end": 14829,
+      "tokens": 309,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "l",
+      "start": 18250,
+      "end": 18271,
+      "tokens": 395,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "l",
+      "start": 18115,
+      "end": 18136,
+      "tokens": 409,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "j",
+      "start": 7823,
+      "end": 7838,
+      "tokens": 215,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "j",
+      "start": 8064,
+      "end": 8081,
+      "tokens": 230,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "l",
+      "start": 17322,
+      "end": 17341,
+      "tokens": 302,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "l",
+      "start": 17354,
+      "end": 17374,
+      "tokens": 386,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "l",
+      "start": 12433,
+      "end": 12453,
+      "tokens": 403,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "l",
+      "start": 5920,
+      "end": 5934,
+      "tokens": 223,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "l",
+      "start": 11693,
+      "end": 11712,
+      "tokens": 357,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "l",
+      "start": 10200,
+      "end": 10219,
+      "tokens": 322,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "C",
+      "start": 1063,
+      "end": 1063,
+      "tokens": 12,
+      "reason": "targeted exception or boundary",
+      "question": "Is the qualification C 1063 retained?",
+      "resolution": "See corresponding source row in coverage-audit.md."
+    },
+    {
+      "source": "C",
+      "start": 1069,
+      "end": 1069,
+      "tokens": 102,
+      "reason": "targeted exception or boundary",
+      "question": "Is the qualification C 1069 retained?",
+      "resolution": "See corresponding source row in coverage-audit.md."
+    },
+    {
+      "source": "C",
+      "start": 1087,
+      "end": 1087,
+      "tokens": 83,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "a",
+      "start": 2642,
+      "end": 2642,
+      "tokens": 114,
+      "reason": "targeted exception or boundary",
+      "question": "Is the qualification a 2642 retained?",
+      "resolution": "See corresponding source row in coverage-audit.md."
+    },
+    {
+      "source": "a",
+      "start": 2652,
+      "end": 2652,
+      "tokens": 102,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "a",
+      "start": 2666,
+      "end": 2666,
+      "tokens": 13,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "S",
+      "start": 4559,
+      "end": 4559,
+      "tokens": 13,
+      "reason": "targeted exception or boundary",
+      "question": "Is the qualification S 4559 retained?",
+      "resolution": "See corresponding source row in coverage-audit.md."
+    },
+    {
+      "source": "S",
+      "start": 4601,
+      "end": 4601,
+      "tokens": 81,
+      "reason": "targeted exception or boundary",
+      "question": "Is the qualification S 4601 retained?",
+      "resolution": "See corresponding source row in coverage-audit.md."
+    },
+    {
+      "source": "l",
+      "start": 17339,
+      "end": 17355,
+      "tokens": 281,
+      "reason": "method and qualifications",
+      "question": "Check conditions in l 17339-17355 against adjoining argument",
+      "resolution": "See corresponding source row in coverage-audit.md."
+    },
+    {
+      "source": "l",
+      "start": 13705,
+      "end": 13713,
+      "tokens": 156,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "l",
+      "start": 14803,
+      "end": 14812,
+      "tokens": 159,
+      "reason": "method and qualifications"
+    },
+    {
+      "source": "f",
+      "start": 7250,
+      "end": 7270,
+      "tokens": 326,
+      "reason": "method and qualifications",
+      "question": "Check conditions in f 7250-7270 against adjoining argument",
+      "resolution": "See corresponding source row in coverage-audit.md."
+    },
+    {
+      "source": "n",
+      "start": 2695,
+      "end": 2695,
+      "tokens": 127,
+      "reason": "targeted exception or boundary",
+      "question": "Is the qualification n 2695 retained?",
+      "resolution": "See corresponding source row in coverage-audit.md."
+    },
+    {
+      "source": "n",
+      "start": 2743,
+      "end": 2743,
+      "tokens": 79,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "S",
+      "start": 8017,
+      "end": 8017,
+      "tokens": 72,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "S",
+      "start": 8019,
+      "end": 8019,
+      "tokens": 81,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "p",
+      "start": 125,
+      "end": 125,
+      "tokens": 129,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "C",
+      "start": 2125,
+      "end": 2125,
+      "tokens": 3,
+      "reason": "targeted exception or boundary"
+    },
+    {
+      "source": "C",
+      "start": 2129,
+      "end": 2129,
+      "tokens": 6,
+      "reason": "targeted exception or boundary"
+    }
+  ]
+}

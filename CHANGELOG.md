@@ -11,6 +11,13 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html), read for 
 
 ## [Unreleased]
 
+### Expanded source coverage (2026-12-26)
+
+- Extended Institutional Reflex with Calo’s method, Jasanoff on scientific evidence and Nissenbaum on contextual integrity.
+- Added Richards on privacy values, Abbott on AI legal neutrality and Landes & Posner on IP economics. Revisited Pasquale on substitution, learning systems and responsibility.
+- Added the 2017 Solove & Schwartz taxonomy and Aufderheide & Jaszi on fair use. Deepened Burk & Lemley’s distinct biotechnology, software and semiconductor proposals.
+- Updated the core, task routes, source diagram and maintenance records. Revised the source counts used by the existing budget checks. The three load units, tolerance, hard cap, alias and expert name are unchanged.
+
 ### Consistency fixes (2026-09-09)
 
 - Aligned README and core with relevance-based use of the ordered three moves; completed the documented root layout.

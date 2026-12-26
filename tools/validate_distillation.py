@@ -30,9 +30,9 @@ class Module:
 
 
 MODULES = (
-    Module("references/clusters/institutional-reflex.md", 18),
-    Module("references/clusters/efficiency-refusal.md", 8),
-    Module("references/clusters/doctrinal-mechanics.md", 20),
+    Module("references/clusters/institutional-reflex.md", 41),
+    Module("references/clusters/efficiency-refusal.md", 36),
+    Module("references/clusters/doctrinal-mechanics.md", 44),
 )
 
 DENSE_RANGES = (

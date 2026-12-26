@@ -1,8 +1,8 @@
 # Move 3 — doctrinal-mechanics diagnosis
 
-**Sources**: Dan L. Burk & Mark A. Lemley, *The Patent Crisis and How the Courts Can Solve It* (2009); Mark A. Lemley & Eugene Volokh, “Law, Virtual Reality, and Augmented Reality” (2018)
-**Coverage basis**: 20 source chapters/major sections | **Depth**: reference | **Budget**: 5,967 tokens (±10%)
-**Load when**: novel facts strain an existing legal category; a technology-specific statute is proposed; a court must choose among analogies or rationales; platform liability, virtual conduct, consent, privacy, or patent tailoring is at issue.
+**Sources**: Dan L. Burk & Mark A. Lemley, *The Patent Crisis and How the Courts Can Solve It* (2009); Mark A. Lemley & Eugene Volokh, “Law, Virtual Reality, and Augmented Reality” (2018). Daniel J. Solove & Paul M. Schwartz, *Privacy Law Fundamentals* (2017), and Patricia Aufderheide & Peter Jaszi, *Reclaiming Fair Use* (2nd ed., 2018).
+**Coverage basis**: 44 source chapters/major sections | **Depth**: reference | **Budget**: 7,750 tokens (±10%)
+**Load when**: novel facts strain an existing legal category; a technology-specific statute is proposed; a court must choose among analogies or rationales; platform liability, virtual conduct, consent, privacy, or patent tailoring is at issue. Map a privacy dispute or assess a specific reuse. The 2017 privacy taxonomy supplies no current authority.
 
 ## Mental model: find the joint before designing a new building
 
@@ -246,15 +246,48 @@ Standards permit contextual adjustment but can reduce notice and consistency. Co
 
 Remedy tailoring can address holdup without denying validity. Keep the liability finding, scope determination, and remedy analysis distinct.
 
-### 6. Biotechnology and IT profiles
+### 6. A choice of levers, even at similar development cost
 
-**Biotechnology** often combines expensive and uncertain development, longer timelines, regulatory cost, sequence-based disclosure questions, and relatively discrete therapeutic products. Courts have used enablement and written description stringently, sometimes producing narrow protection. Ask whether that tailoring supplies adequate incentives or fragments foundational research.
+**Burk & Lemley, chs. 9–12.** A micro lever can vary with individual facts across industries. A macro lever addresses a recurring feature of a class of technologies. The following prescriptions belong to the authors’ reform program. Their use in a case requires separate authority.
 
-**Software and IT** often feature rapid cumulative innovation, distributed prior art, functional claiming, short product cycles, many patents per product, portfolios, interoperability, and holdup risk. Levers around obviousness, disclosure, abstractness, scope, injunctions, and royalties can reduce mismatch. Do not assume all software is cheap, incremental, or non-disclosed; profile the actual sector.
+**Biotechnology** (ch. 11, pp. 147–155). Separate the skill imputed to a person comparing the prior art for obviousness from the skill needed to carry out what the application teaches. These standards perform different jobs. Uncertainty in development and regulatory approval alone gives no reason to demand more disclosure of a readily reproducible invention. Extending equivalents too far can also obstruct substantial follow-on advances. A highly capable reader can supply missing implementation details yet also find the advance routine. For a field with expensive, uncertain commercialization and crowding around promising targets, simply making patents easier to obtain can create many narrow claims on marginal advances. A higher inventive threshold paired with broader protection for substantial advances can instead yield fewer, more valuable rights. Potential levers include calibrating written description, enablement and equivalents while screening speculative upstream claims for utility. Evidence of informal nonenforcement can mask an anticommons that emerges if owners change strategy.
 
-Semiconductors add capital intensity, dense portfolios, cross-licensing, standards, and reverse-engineering practices. A shared “IT” label can obscure meaningful differences.
+**Software** (ch. 12, pp. 156–162). Incremental advances may reflect real ingenuity. Ground ordinary skill in actual practice while tying claim breadth to what was taught. Stronger disclosure and limits on equivalents can restrain functional overclaiming. Where improvement requires intermediate copies, the proposed reverse-engineering protection addresses a distinctive obstacle. It is a proposal for a defense, separate from whether a copyright exception applies. For a small component, denial of an injunction can fail to relieve holdup if an inflated royalty recreates the same leverage. Apportionment and equitable discretion work together.
 
-## V. Decision rules
+**Semiconductors** (pp. 162–165). Capital intensity resembles biotechnology. Many overlapping component rights reverse the case for broad protection. A lower obviousness hurdle could support financing only alongside narrow scope, design-around opportunities and ways to clear blocking rights. Standards bodies, pools and cross-licenses may reduce holdouts. Whether participants are clearing complements or combining competing alternatives changes the economic case.
+
+**The disagreement over prospects.** The biotech prescription gives real weight to coordination after invention. In the economic critique, broader control can intensify the race for first position and suppress rival development paths. The decisive facts include who can finance development, how many independent paths remain viable and whether fragmented permissions actually obstruct them. Compare Landes & Posner, ch. 11, pp. 319–320 and ch. 14, pp. 382–384.
+
+## V. Privacy issue map · Solove & Schwartz, 2017
+
+**Historical taxonomy only.** Chapters 1–2 distinguish developments in the survey year from the underlying branches of law. Even chapter 13 discusses GDPR application as prospective and describes Privacy Shield in its historical setting. The 2017 edition cannot establish a present transfer mechanism, duty, deadline, private action or remedy. For each plausible branch verify the operative text, jurisdiction, time, actor, data, act, exception, enforcement route and relief.
+
+| Setting | Distinction that changes the research path |
+| --- | --- |
+| Media, ch. 3 | Intrusion concerns obtaining information. Publication of private facts, false light and appropriation raise different questions about dissemination, impression and use of identity. Test speech protections separately. |
+| State access, chs. 4–5, 7 | Separate domestic investigation from foreign intelligence and public-records access. Distinguish a constitutional search, interception, stored material and dialing or routing data. A disclosure request raises exemptions distinct from obligations governing an agency’s own record system. |
+| Health, ch. 6 | Identify the covered entity or business associate, the information and the relationship. Health content alone leaves coverage open. Separate confidentiality, legally compelled disclosures, warning duties, breach response and state protections. Regulatory enforcement does not itself give a patient a private claim. |
+| Financial and consumer data, chs. 8–9 | Distinguish the role of a consumer reporting agency furnishing a consumer report from the status of a financial institution. For FTC theories, compare a material misleading practice with substantial injury that a consumer cannot reasonably avoid and that countervailing benefits do not outweigh. The two can overlap. |
+| Education and work, chs. 11–12 | Identify who maintains a record and why. Treatment and law-enforcement records can raise different coverage questions from ordinary education records. Distinguish public from private employers, then test monitoring, consent and protections for collective activity separately. |
+| International flows, ch. 13 | Distinguish general information principles, territorial coverage and a legal basis for transfer. A country list or an old adequacy or contractual mechanism cannot establish a present route. |
+
+**Enforcement and preemption matrices** (ch. 9, pp. 185–192). Test private standing and a statutory cause of action separately. Identify the authorized enforcer, monetary or equitable relief, fee provisions, possible criminal exposure and the reach of any preemption clause. Federal coverage alone cannot resolve overlapping state protections.
+
+**Breach chart** (ch. 10, pp. 205–207). Keep safeguards and notice apart. Compare access, acquisition, misuse and risk of harm as possible triggers. A threshold for notice differs from an exception based on an assessment of harm. Check required consultations, then distinguish notices to people, data owners, regulators and reporting agencies. The chart’s private-action column is independent of the recipient column. Rebuild the affected jurisdictions’ rows from current primary sources before relying on any of them.
+
+## VI. Copyright practice · Aufderheide & Jaszi, 2nd ed.
+
+**Fair use in the US.** A clearance custom can reflect fear and intermediary demands. The availability of a license and the absence of challenges to similar uses each leave the justification unresolved. Separate rights already held or licensed and applicable contract restrictions from the fair-use inquiry. Fair dealing elsewhere may restrict eligible purposes. (Chs. 1–5, 10–11 and appendix C.)
+
+1. Describe the source’s purpose and what this use actually does. Criticism, illustration, incidental capture and historical evidence can do different work. A change of medium or a gesture of credit by itself does little to explain a new purpose.
+2. Justify how much the purpose requires, including the importance of what was taken. Proportionality is relative to that use and the practices of the field. A short excerpt can supply the main attraction. A longer use can be necessary to make a point.
+3. Test the explanation against purpose and character, the nature of the source, amount and substantiality, and effects on markets for the work and derivatives. Distinguish the practical two-question heuristic from the analysis of all four factors. A community code supplies reasons and limits grounded in practice. It creates no safe harbor. (Chs. 6–10, especially pp. 91–92, 165–166.)
+
+**Documentary limits** (appendix B, pp. 188–195). Incidental material should be integral to the recorded scene, credited and undirected. Editing to the beat of captured music or carrying it over a cut can turn environmental sound into a substitute soundtrack. For indispensable historical illustration, the statement separately considers suitable substitutes, licensing availability on reasonable terms, necessity and disproportionate reliance on one source. Those conditions belong to that category. They do not impose a universal duty to ask first.
+
+The practical account allows a different critical or illustrative purpose to matter beyond parody, including some satire. The narrower economic case asks why this particular target had to be borrowed and whether amusement substitutes for the original. Identify what each account treats as the cost of insisting on permission. Both are analytical aids. Verify the governing law for the specific use. (Ch. 10 and Landes & Posner, ch. 6.)
+
+## VII. Decision rules
 
 - When a novel artifact carries information into physical action, compare its causal integration with a chart and with an encyclopedia.
 - When immersive conduct is vivid, identify whether the claimed harm is bodily, experiential, dignitary, informational, economic, or reputational before classifying it.

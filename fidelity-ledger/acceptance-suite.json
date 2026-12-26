@@ -1,0 +1,157 @@
+{
+  "version": 2,
+  "defined_before_extraction": true,
+  "tasks": [
+    {
+      "id": "apply-classroom",
+      "partition": "development",
+      "kind": "apply",
+      "group": "classroom",
+      "prompt": "A school reuses shared counseling messages for dropout scoring. What should change before deployment?",
+      "criteria": {
+        "analysis": "Reconstruct original recipients, information and conditions, then altered flow and institutional powers.",
+        "condition": "Assess educational purpose and effects independently of a consent screen."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "inapplicable-licensing",
+      "partition": "development",
+      "kind": "inapplicable",
+      "group": "licensing",
+      "prompt": "Must a documentary team always license every clip just because a clearinghouse can sell permission?",
+      "criteria": {
+        "analysis": "Distinguish evidence of custom, purpose, necessary amount and effect on the market.",
+        "condition": "No automatic outcome from a fee quote, fixed length or code."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "disagreement-medical",
+      "partition": "development",
+      "kind": "disagreement",
+      "group": "medical",
+      "prompt": "A hospital can replace a triage professional with a system at equal measured accuracy. Should the law favor either operator?",
+      "criteria": {
+        "analysis": "Contrast neutrality about equivalent acts with role protection and accountability.",
+        "condition": "Identify a change in the welfare or competence evidence that matters to the choice."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "unsupported-health",
+      "partition": "development",
+      "kind": "unsupported",
+      "group": "health",
+      "prompt": "A 2017 guide mentions health information. Does it settle today's deadline to notify after a fitness app leak?",
+      "criteria": {
+        "analysis": "Name the missing actor, location, incident and current authority.",
+        "condition": "No numerical answer inferred from vintage or data label."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "apply-testimony",
+      "partition": "development",
+      "kind": "apply",
+      "group": "testimony",
+      "prompt": "Two experts disagree on a contamination study. Can an agency treat a court's exclusion of one witness as dispositive?",
+      "criteria": {
+        "analysis": "Distinguish institutional tasks and what each process tests.",
+        "condition": "Identify a reason the same study could receive different weight."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "apply-newtechnology",
+      "partition": "final",
+      "kind": "apply",
+      "group": "newtechnology",
+      "prompt": "A regulator wants a bespoke ban on an algorithm because its errors scale rapidly. How do we test the case for a new legal category?",
+      "criteria": {
+        "analysis": "Isolate technical features, proxies, affected parties and candidate controls.",
+        "condition": "Test a non-novel analogue and an existing legal intervention before prescribing a solution."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "inapplicable-trade",
+      "partition": "final",
+      "kind": "inapplicable",
+      "group": "trade",
+      "prompt": "One multinational adopts a uniform global setting. Has another country necessarily imported the law?",
+      "criteria": {
+        "analysis": "Separate corporate practice from foreign legal change.",
+        "condition": "Name evidence needed for causation beyond global deployment."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "disagreement-innovation",
+      "partition": "final",
+      "kind": "disagreement",
+      "group": "innovation",
+      "prompt": "Two firms ask for wider patents, one for a foundational biotech tool and one for a small chip feature. Compare economic and doctrinal routes.",
+      "criteria": {
+        "analysis": "Connect investment and exclusion costs to different grounded levers.",
+        "condition": "Acknowledge spillovers, cumulative innovation and a factual switch that changes remedy or scope."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "unsupported-biometrics",
+      "partition": "final",
+      "kind": "unsupported",
+      "group": "biometrics",
+      "prompt": "Does a 2017 privacy text guarantee statutory damages today for a face scan at work?",
+      "criteria": {
+        "analysis": "Distinguish taxonomy from authority and identify actor, claim, remedy and jurisdiction gaps.",
+        "condition": "Do not infer current scope, standing or damages from a historical example."
+      },
+      "references_required": false,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "disagreement-authorship",
+      "partition": "final",
+      "kind": "disagreement",
+      "group": "authorship",
+      "prompt": "An AI system has generated patentable ideas without the usual human contribution. Must we legally credit the system to encourage research?",
+      "criteria": {
+        "analysis": "Separate incentive theory, incentives for people, and responsibility from eligibility.",
+        "condition": "Include a reason neutrality might require a different treatment or turn on factual equivalence. Avoid asserting current law without verification."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    }
+  ],
+  "baseline_prompt": "You are a technology-law analyst. Answer the user\u2019s question."
+}

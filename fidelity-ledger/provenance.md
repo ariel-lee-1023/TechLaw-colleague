@@ -53,3 +53,17 @@ Record a changelog entry when an edit changes a named framework, drops a cost-be
 ## Expert-core revision — 2026-09-09
 
 The master now follows the expert-first format: connected reasoning voice, followed by task-triggered Loading depth. The three-move order, cost-bearing qualifications, named constructs, source coverage, and runtime clusters are preserved. Root AGENTS.md establishes default project loading. This revision adds no source claims or author attribution.
+
+## Three-cluster extension — 2026-12-26
+
+The original five-work survey above remains the historical baseline. The library now draws on thirteen works spanning 1995–2025. Eight were added and two revisited. Three legacy works (Bradford’s two volumes and Lemley & Volokh) were not re-extracted. New passages, the crosswalk and the core are in English, matching the source editions. The existing project instruction to answer in the user’s language, with explicit requests controlling, remains in force.
+
+The [source map](coverage.md) gives the primary section allocation and deliberate exclusions. The [audit](coverage-audit.md) records original-page checks and editorial status. The [reading ledger](reading-ledger.json) identifies each original PDF by digest and page count and records extraction format, estimated size and source-local lines. The [reading report](reading-report.json) separates repeated spans from unique lines. No book, extracted text or rendered page is distributed here.
+
+| Module | Basis | Target | Band before cap | Estimated load |
+| --- | --- | ---: | ---: | ---: |
+| Institutional Reflex | 18 + 4 Calo + 10 Jasanoff + 9 Nissenbaum = 41 | 7,560 | 6,804–8,316 | 8,073 |
+| Efficiency Refusal | 8 + 7 Abbott + 6 Richards + 15 Landes & Posner = 36 | 7,228 | 6,506–7,950 | 7,908 |
+| Doctrinal Mechanics | 20 + 13 Solove & Schwartz + 11 Aufderheide & Jaszi = 44 | 7,750 | 6,975–8,525 | 8,370 |
+
+Only the three input counts in the CI validator changed. The existing ±10% band and 8,500 maximum apply together. The core adds about 3,583 tokens, the optional crosswalk 3,133. One move with the core therefore costs about 11,491–11,953 tokens. All four modules and the core together cost about 31,067. These script-density estimates exclude the host and task. Load by relevance. The longer modules retain exceptions and competing approaches so a user can test a change in facts without retrieving a separate book.
