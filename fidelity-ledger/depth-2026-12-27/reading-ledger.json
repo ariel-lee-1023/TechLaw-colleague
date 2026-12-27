@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "purpose": "Second source comparison, independent of the earlier selection of reading spans.",
+  "purpose": "Second source comparison, including a final check of decision conditions. The earlier selection of reading spans is recorded separately.",
   "coordinates": "One-based PDF pages and inclusive line numbers in the extracted original. Source lines run continuously from page 1. Page lines restart at 1. Raw offsets, where present, are page-local Unicode positions, zero-based with exclusive end.",
   "cleaning": "Count the returned passages after NFKC normalization, whitespace cleanup, PDF and blank-line denoising and removal of recurring JSTOR download notices. SHA-256 of the normalized passage uses UTF-8. Count selected passages separately from title searches and preview lines used for navigation. Partial display of long outputs can make these input estimates conservative.",
   "budget_basis": "1,100 output tokens per work within a shared cluster carried forward for continuity with the earlier pass. The alert compares expenditure with four times this historical allowance.",
@@ -3607,6 +3607,36 @@
         22
       ],
       "normalized_sha256": "0dc650530d368fc4cb483745a42b8d3aaa2e5ae82a3ff29703830ff5351f0be8"
+    },
+    {
+      "source": "S",
+      "start": 12620,
+      "end": 12625,
+      "tokens": 98,
+      "reason": "Recheck the employer’s authority to consent in the Ziegler entry.",
+      "pdf_page": 263,
+      "page_lines": [
+        8,
+        13
+      ],
+      "normalized_sha256": "d66bc15494007b6f31979b8bd3555502d1df1e84446376141ef40d8e0883346f",
+      "question": "Which two facts bear on governmental direction and on consent?",
+      "resolution": "The FBI directed the search. The private employer shared authority over the computer. The employee could still have a privacy expectation in the office."
+    },
+    {
+      "source": "J",
+      "start": 5450,
+      "end": 5465,
+      "tokens": 244,
+      "reason": "Reconstruct the steps between the epidemiological evidence and the appellate disposition in Allen.",
+      "pdf_page": 145,
+      "page_lines": [
+        19,
+        34
+      ],
+      "normalized_sha256": "87a11fe2238f63a521e75ae254e4b1a380a3b3ead0a7f63a37fbd6aa89f31156",
+      "question": "Was any association sufficient, and did the appellate disposition settle individual causation?",
+      "resolution": "The trial account requires exposure during testing and evidence matching the claimant’s cancer type. The government could rebut individual causation. Dismissal on discretionary-function grounds left it open."
     }
   ]
 }

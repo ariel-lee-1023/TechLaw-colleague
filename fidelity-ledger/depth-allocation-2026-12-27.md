@@ -4,7 +4,7 @@ The [work-by-work review](depth-review-2026-12-27.md) documents the questions, e
 
 The [core](../SKILL.md) costs about 3,739 tokens, including 2,668 before the loading guide after front matter and 907 from the guide onward. The crosswalk and three thematic files let a reader distinguish institutional design, efficiency claims and legal characterization without loading the full set.
 
-The 4 files together changed from 26,260 to 26,432 body tokens and from 27,471 to 27,649 whole-file tokens. A consultation loads the selected files only. Against the whole-file comparison, 0 fall below, 3 within and 0 above. 1 require a separate assessment.
+The 4 files together changed from 26,260 to 26,528 body tokens and from 27,471 to 27,746 whole-file tokens. A consultation loads the selected files only. Against the whole-file comparison, 0 fall below, 3 within and 0 above. The framework is assessed separately.
 
 ## Two different comparisons
 
@@ -14,9 +14,9 @@ The Books-to-Skill-Refs comparison uses the table of contents. The estimate adds
 
 | File | Sections | Earlier body range | Body before → now | Whole before → now | Whole-file band | Position |
 |---|---:|---:|---:|---:|---:|---|
-| [doctrinal-mechanics](../references/clusters/doctrinal-mechanics.md) | 44 | 6,800–8,100 | 7,867 → 7,993 | 8,239 → 8,370 | 6,975–8,525 | within |
+| [doctrinal-mechanics](../references/clusters/doctrinal-mechanics.md) | 44 | 6,800–8,100 | 7,867 → 8,033 | 8,239 → 8,411 | 6,975–8,525 | within |
 | [efficiency-refusal](../references/clusters/efficiency-refusal.md) | 36 | 6,200–7,550 | 7,550 → 7,540 | 7,852 → 7,843 | 6,505–7,950 | within |
-| [institutional-reflex](../references/clusters/institutional-reflex.md) | 41 | 6,550–7,900 | 7,589 → 7,623 | 8,068 → 8,102 | 6,804–8,316 | within |
+| [institutional-reflex](../references/clusters/institutional-reflex.md) | 41 | 6,550–7,900 | 7,589 → 7,679 | 8,068 → 8,158 | 6,804–8,316 | within |
 | [frameworks](../references/frameworks.md) | — | 2,450–3,750 | 3,254 → 3,276 | 3,312 → 3,334 | — | separate |
 
 ## Why the space is used this way
@@ -33,7 +33,7 @@ The missing denominator defeats the sector-wide inference. A narrower proposal t
 
 A passing overlay and a saved photograph separate alteration from persistence. The cost of taking down an avatar, a bystander injury, eye tracking and compulsory training expose different defendants and interests. Access claims compete with an operator’s expressive discretion. Predictions and open questions in the 2018 article remain conditional. No claim about current platform immunity or the lawfulness of a particular deployment.
 
-The flashlight app, collection purpose, classroom papers, disciplinary files and private workplace computer make the differences concrete. Mandatory disclosure and compatible routine use are separate routes. The reference preserves the date of the 2017 survey. Some tables are poorly extracted. No statutory update, current transfer approval or independent case verification.
+The flashlight app, collection purpose, classroom papers, disciplinary files and private workplace computer make the differences concrete. Mandatory disclosure and compatible routine use are separate routes. In Ziegler the FBI directed the search, while common authority over the computer explained why the private employer could consent even where an employee retained some office privacy. The reference preserves the date of the 2017 survey. Some tables are poorly extracted. No statutory update, current transfer approval or independent case verification.
 
 Reversing the user and creator roles makes the limits visible. The archive condition, school flyer and radio problem distinguish access, decorative purpose, comparative illustration and a false numerical cap. Professional consensus and the authors’ answers are historically situated. They establish neither a safe harbor nor a contemporary prediction about a court.
 
@@ -59,7 +59,7 @@ Enforcement under existing powers, resilient protest and budget constraints qual
 
 Two forms of obscured responsibility are separated. A justified legal focus and choice of jurisdiction constrain the intervention. The implant study locates distinct places where a community could acquire a voice before a decision. The applications are proposals for analysis. No clinical recommendation, assessment of device performance or update to legal rules was inferred.
 
-A panel’s common message and an unusually open hearing expose how consensus is produced. Allen and FET show two ways a court may end a controversy while leaving the scientific question open. Liability pressure can redirect litigation and professional judgment. Cases are read as the book’s historical evidence of institutional practices, without current-law claims. PDF246 is a divider, with no substantive evidence.
+A panel’s common message and an unusually open hearing expose how consensus is produced. Allen and FET show two ways a court may end a controversy while leaving the scientific question open. Liability pressure can redirect litigation and professional judgment. The trial inference in Allen required exposure during the testing period and evidence specific to the claimant’s form of cancer. The government could contest causation in the individual case. Cases are read as the book’s historical evidence of institutional practices, without current-law claims. PDF246 is a divider, with no substantive evidence.
 
 The mall and inference examples recover analytical steps lost in a public/private label. CASSIE links inquiry and the purpose of a library. Caller ID needs a social setting before the same presumption can be resolved. Constrained participation can mask a loss and justified roles can conflict. The book sketches a provisional evaluation of CASSIE and leaves cross-context clashes open. No claim of empirical chilling effects or an automatic priority rule.
 

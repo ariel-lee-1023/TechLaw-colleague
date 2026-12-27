@@ -243,9 +243,9 @@ The native validator measures each complete cluster in estimated tokens.
 
 | Runtime cluster | Source sections | Target | Allowed band | Realized |
 | --- | ---: | ---: | ---: | ---: |
-| institutional-reflex | 41 | 7,560 | 6,804–8,316 | 8,102 |
+| institutional-reflex | 41 | 7,560 | 6,804–8,316 | 8,158 |
 | efficiency-refusal | 36 | 7,228 | 6,506–7,950 | 7,843 |
-| doctrinal-mechanics | 44 | 7,750 | 6,975–8,525 | 8,370 |
+| doctrinal-mechanics | 44 | 7,750 | 6,975–8,525 | 8,411 |
 
 Run `python3 tools/validate_distillation.py` to reproduce the measurement. CI also checks the runtime
 versus maintainer-documentation boundary. See `fidelity-ledger/provenance.md` for corpus and method,

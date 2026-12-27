@@ -14,7 +14,7 @@ The [reading report](depth-2026-12-27/reading-report.json) counts inclusive sour
 |---|---:|---:|---:|---:|---:|---:|---|
 | Q | 21 | 20 | 372 | 0 | 0 | 6,110 | Yes |
 | V | 21 | 19 | 382 | 0 | 0 | 6,487 | Yes |
-| S | 26 | 25 | 544 | 0 | 0 | 8,329 | Yes |
+| S | 27 | 25 | 544 | 0 | 6 | 8,427 | Yes |
 | F | 19 | 19 | 325 | 0 | 0 | 5,238 | Yes |
 | R | 25 | 20 | 427 | 0 | 0 | 6,449 | Yes |
 | X | 19 | 18 | 424 | 0 | 0 | 5,652 | Yes |
@@ -23,7 +23,7 @@ The [reading report](depth-2026-12-27/reading-report.json) counts inclusive sour
 | A | 20 | 19 | 335 | 0 | 0 | 5,588 | Yes |
 | B | 17 | 17 | 283 | 0 | 0 | 4,664 | Yes |
 | C | 15 | 15 | 361 | 0 | 0 | 5,567 | Yes |
-| J | 20 | 18 | 366 | 0 | 0 | 4,825 | Yes |
+| J | 21 | 18 | 366 | 0 | 16 | 5,069 | Yes |
 | N | 20 | 20 | 436 | 0 | 0 | 6,789 | Yes |
 
 The alert on Q, V, S, F, R, X, Y, L, A, B, C, J, N reflects the small allocation for a single contributor to a shared module. Resolving conditions, objections and limits across a whole book or article required more source context than one compressed cluster entry can hold. The extra readings are itemized below. No allowance was raised to suppress an alert.
@@ -70,11 +70,11 @@ The [crosswalk](../references/frameworks.md) routes a question between the modul
 
 **Reason for review.** The sector table identified roles without explaining why the timing of a notice, a change in report use or the identity of the directing actor can defeat an initial classification.
 
-**Revised.** The flashlight app, collection purpose, classroom papers, disciplinary files and private workplace computer make the differences concrete. Mandatory disclosure and compatible routine use are separate routes.
+**Revised.** The flashlight app, collection purpose, classroom papers, disciplinary files and private workplace computer make the differences concrete. Mandatory disclosure and compatible routine use are separate routes. In Ziegler the FBI directed the search, while common authority over the computer explained why the private employer could consent even where an employee retained some office privacy.
 
 **Boundary question.** If a computer belongs to a private employer, what further facts change the state-access and consent questions in the volume’s account of Ziegler?
 
-**Primary checks.** Preface PDF11–12 identifies all thirteen chapters. PDF44, 57, 80, 96, 109, 121, 148, 160–161, 186–187, 239 on routes through the charts, data uses and chronology. PDF249–251, 256, 258–259, 261–263, 278, 291 on educational records, authority at work and the 2016 transfer setting.
+**Primary checks.** Preface PDF11–12 identifies all thirteen chapters. PDF44, 57, 80, 96, 109, 121, 148, 160–161, 186–187, 239 on routes through the charts, data uses and chronology. PDF249–251, 256, 258–259, 261–263, 278, 291 on educational records, authority at work and the 2016 transfer setting. The Ziegler entry on PDF263, printed p. 239, distinguishes direction of the search from authority to consent.
 
 **Limit.** The reference preserves the date of the 2017 survey. Some tables are poorly extracted. No statutory update, current transfer approval or independent case verification.
 
@@ -214,11 +214,11 @@ The [crosswalk](../references/frameworks.md) routes a question between the modul
 
 **Reason for review.** The trial and agency examples distinguished thresholds well. Oversight litigation, the institutional creation of consensus and effects on later practice were harder to reconstruct.
 
-**Added.** A panel’s common message and an unusually open hearing expose how consensus is produced. Allen and FET show two ways a court may end a controversy while leaving the scientific question open. Liability pressure can redirect litigation and professional judgment.
+**Added.** A panel’s common message and an unusually open hearing expose how consensus is produced. Allen and FET show two ways a court may end a controversy while leaving the scientific question open. Liability pressure can redirect litigation and professional judgment. The trial inference in Allen required exposure during the testing period and evidence specific to the claimant’s form of cancer. The government could contest causation in the individual case.
 
-**Boundary question.** If a claimant loses on appeal, what would actually show that the population inference made at trial was rejected?
+**Boundary question.** If a claimant loses on appeal, what would actually show that the population inference made at trial was rejected? Would evidence linking exposure to a different form of cancer supply the step used in Allen?
 
-**Primary checks.** Contents PDF8. Pp. 9, 30, 54, 80, 102 (PDF28, 49, 73, 99, 121) on closure, evidence and professional oversight. Pp. 126–127, 138, 156, 159, 174, 190 (PDF145–146, 157, 175, 178, 193, 209) distinguish causation, procedural control, pressure on doctors and vulnerable claimants. Pp. 208, 220, 224, 226 (PDF227, 239, 243, 245) revisit expertise and self-criticism.
+**Primary checks.** Contents PDF8. Pp. 9, 30, 54, 80, 102 (PDF28, 49, 73, 99, 121) on closure, evidence and professional oversight. Pp. 126–127, 138, 156, 159, 174, 190 (PDF145–146, 157, 175, 178, 193, 209) distinguish causation, procedural control, pressure on doctors and vulnerable claimants. Pp. 208, 220, 224, 226 (PDF227, 239, 243, 245) revisit expertise and self-criticism. P. 126 (PDF145) separates increased risk, rebuttal in the individual case and the appellate ground for dismissal.
 
 **Limit.** Cases are read as the book’s historical evidence of institutional practices, without current-law claims. PDF246 is a divider, with no substantive evidence.
 

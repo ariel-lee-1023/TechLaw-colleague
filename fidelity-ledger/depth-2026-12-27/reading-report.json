@@ -17,8 +17,8 @@
   },
   "S": {
     "unique_lines": 544,
-    "repeated_lines": 0,
-    "input_tokens": 8329,
+    "repeated_lines": 6,
+    "input_tokens": 8427,
     "unresolved": [],
     "coverage_fraction": 0.03637822656145513,
     "budget_alert": true
@@ -89,8 +89,8 @@
   },
   "J": {
     "unique_lines": 366,
-    "repeated_lines": 0,
-    "input_tokens": 4825,
+    "repeated_lines": 16,
+    "input_tokens": 5069,
     "unresolved": [],
     "coverage_fraction": 0.029602070527337432,
     "budget_alert": true
