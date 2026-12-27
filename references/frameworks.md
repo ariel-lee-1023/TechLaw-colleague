@@ -19,7 +19,7 @@ For a hard problem follow the relevant moves in order, omitting those that canno
 - **Vertical battles** — contests between governments and technology companies over who can make, implement, and enforce operative rules.
 - **Three carriers of digital power** — US influence chiefly through firms and markets, Chinese influence through infrastructure and EU influence through regulation. Check who financed and constrained a particular deployment before assigning a carrier.
 - **Brussels Effect** — unilateral globalization of a domestic EU rule through market-access conditions and firms' incentives, without requiring treaty bargaining.
-- **Five enabling conditions** — market size, regulatory capacity, stringent standards, inelastic targets, and non-divisibility. Treat them as a causal chain; size alone is not enough.
+- **Five enabling conditions** — market size, regulatory capacity, stringent standards, inelastic targets and non-divisibility. Size alone cannot show causation. For influence through voluntary commitments, compare the online hate speech code in the institutional module.
 - **Legal / technical / economic non-divisibility** — a remedy can follow an asset across markets. Architecture can impede variants. Economies of scale may favor uniformity until production costs change.
 - **De facto Brussels Effect** — firms globalize compliant conduct. **De jure Brussels Effect** — foreign legal systems adopt EU-style rules. One does not prove the other.
 - **Upward harmonization** — market integration converges on relatively stringent member-state standards, often supported by high-regulation states seeking to protect both values and competitive position.

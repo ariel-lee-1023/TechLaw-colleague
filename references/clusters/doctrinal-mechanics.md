@@ -36,7 +36,7 @@ For each candidate analogue, compare:
 | territorial connection | where are actor, target, server, device, and effect? |
 | institutional consequence | what duties, defenses, remedies, and error costs follow from classification? |
 
-The **aeronautical chart versus Mushroom Encyclopedia** contrast illustrates causal pathway. Both are information. A defective chart is integrated into physical navigation and resembles a product “composed in large part of information”; an encyclopedia's erroneous mushroom description communicates ideas that a reader independently acts upon. The analogy turns on functional integration and causation, not the physicality of ink or headset.
+A faulty aviation chart guides navigation directly. A reader separately acts on an erroneous mushroom description. A headset that blinds the wearer resembles defective brakes, while a mistaken instruction puts functional integration back in dispute (pp. 1105, 1136).
 
 ### 5. Locate the factual switch
 
@@ -48,7 +48,7 @@ Filtering can prevent repeat harm without erasing an initial intrusion. A user m
 
 ### 7. Separate doctrinal availability from practical remedy
 
-A claim may exist but be unusable because the offender is anonymous, foreign, judgment-proof, or costly to identify. Lemley and Volokh's **Bangladesh problem** captures cross-border enforcement for low-level virtual harms: jurisdiction and extradition may be theoretically imaginable but practically disproportionate. That gap explains pressure to regulate platforms or build technical self-protection; it does not itself establish intermediary liability.
+The **Bangladesh problem** concerns the cost of enforcing low-level offenses across borders. Inability to reach a remote offender explains the attraction of self-protection or claims against a local operator. It supplies no independent duty.
 
 ## II. VR/AR legal map
 
@@ -102,9 +102,9 @@ Impersonation can vitiate or alter consent when identity is material to the inte
 
 ### 5. Direct tort and criminal liability
 
-Candidate causes include assault, battery, intentional infliction of emotional distress, negligence, fraud, defamation, privacy torts, trespass to systems, and specific harassment or cybercrime statutes. Map facts to elements; do not stack labels.
+Identify whose loss is alleged. A passerby struck by a distracted user may have no contract with the service and no ability to filter its display. Compare the conduct of the wearer with any defect in the equipment (pp. 1104–1105).
 
-Practical barriers—identity, jurisdiction, proof, damages, and collection—may dominate. Digital records may improve proof while platform control over them creates discovery and privacy problems.
+Identity, jurisdiction, proof and collection can defeat a practical remedy even where a claim exists.
 
 ### 6. Operator liability
 
@@ -116,9 +116,9 @@ Pressure to sue identifiable, solvent operators arises when direct actors are un
 - **vicarious or direct content liability**: depends on operator participation and intermediary-immunity rules;
 - **contract**: terms may allocate risk but face assent, unconscionability, public-policy, and necessity limits. A waiver for negligent physical injury in voluntary recreation could face a different objection if access becomes practically necessary to work. Identify alternatives to acceptance and the provider's ability to prevent injury (pp. 1116–1117).
 
-Under the law discussed in the source, **47 U.S.C. § 230** generally limits claims that treat an interactive computer service as publisher or speaker of user-provided information. Do not state current scope without checking current law. Intellectual-property claims have distinct statutory treatment. Ask whether the operator materially created the actionable content, whether the duty is independent of publication, and what relief is sought.
+The article distinguishes publishing another’s content under the historical § 230 analysis from operator authorship or a separate duty. Copyright notice and removal, trademark responsibility and the user’s own liability each need their own authority.
 
-Drafting operators into policing can reduce harm and also expand surveillance, censorship, data retention, and centralized control. Compare technical feasibility, false positives, privacy cost, and less restrictive design.
+Removing a disputed avatar may effectively remove an account. The authors contrast commercial character copies with user modifications and leave open whether a fleeting AR overlay visible only to its maker creates an actionable derivative work. A photograph changes the permanence question (pp. 1111–1113).
 
 ### 7. Avatars, display, and impersonation
 
@@ -128,17 +128,17 @@ For each claim ask: publication to whom, assertion of fact, identifiability, com
 
 ### 8. Pervasive information capture
 
-Immersive systems can record intimate behavioral and biometric signals: movement, gaze, voice, spatial maps, reactions, associations, and inferred traits. Analyze collection, inference, retention, secondary use, access, security, compelled disclosure, and deletion separately. Terms of use do not exhaust statutory, fiduciary, consumer-protection, employment, or constitutional questions.
+Eye tracking can improve rendering or reduce dizziness. Retaining the same signal to infer reactions, sharing it with developers or creating a searchable life log changes the privacy question. Identify whose movements are recorded, what the user expects and which recipients can reuse the record (p. 1126).
 
 ### 9. Compulsory VR and privatization
 
-Government-required immersive experiences can be powerful training and also compelled exposure or ideological intervention. Examine purpose, tailoring, bodily and psychological effects, speech and religious objections, alternatives, and evidence.
+The authors leave compelled training open. Compare a condition of early release with a mandate for all employees. Who imposed it, whose conduct or beliefs it aims to change and how intrusive the experience feels all matter (pp. 1129–1130).
 
-Most virtual streets will be privately governed. Operators can set speech rules without ordinary First Amendment constraints, subject to specific statutes and possible state constitutional doctrines. Concentration magnifies the consequence of private exclusion. Separate state-action doctrine from the normative question whether dominant environments should bear public-access, competition, due-process, or interoperability duties.
+The authors compare an operator to a shopping mall subject to access claims and to a filmmaker with expressive discretion. Equipment interoperability addresses a different obstacle to exit. Market power alone cannot decide between the speech analogies (pp. 1131, 1136).
 
 ### 10. Order without much law
 
-Private rules, filtering, reputation, technical architecture, and social norms may supply order when public enforcement is costly. Delay can be sensible while technology and norms evolve; premature rules may freeze design. But hands-off governance is itself a distribution of authority to operators and technically sophisticated users. Ask who writes defaults, who lacks exit, which harms remain external, and when experimentation becomes entrenched private government.
+The authors favor initial restraint, community norms and internal dispute resolution. Their reason for hesitation about blanket waivers is the seriousness of possible injury and the need for real consent (p. 1135). Who sets the defaults and who cannot exit remain distributional questions.
 
 ## III. Patent-system diagnosis
 
@@ -174,7 +174,7 @@ Build an **industry profile** before selecting doctrine. The relevant category i
 
 ### 3. Industry-specific patent operation
 
-Patent law is already heterogeneous in practice. Industries differ in propensity to patent, prosecution duration, prior-art sources, claim form, patent-to-product ratio, portfolio strategy, enforcement, and bargaining.
+Chapter 5 links enforcement to product cycles. Examination and litigation may outlast the competitive window. Where portfolios support mutual cross-licenses, the remaining suits can come disproportionately from outsiders (PDF p. 63).
 
 Chemical, pharmaceutical, and biotechnology products may rely on a smaller number of patents tied to expensive development and regulatory processes. Software, electronics, and semiconductors often involve cumulative design, short cycles, and products covered by many overlapping patents. These are tendencies to test, not permanent legal facts.
 
@@ -186,40 +186,40 @@ Intentionality is secondary. Even if courts describe decisions as fact-specific 
 - **prospect theory**: an early, broad right allows one owner to coordinate development and prevent wasteful rivalry.
 - **competitive innovation**: rivalry rather than monopoly drives firms to innovate; strong rights can suppress that pressure.
 - **cumulative innovation**: later advances build on earlier ones, requiring a division of value and access between pioneers and improvers.
-- **anticommons**: fragmented rights over complementary inputs create transaction and holdout barriers.
+- **anticommons** — complementary rights may lie side by side in separate inputs or in sequence along a supply chain. The number of independent permissions matters even with narrow patents (p. 77).
 - **patent thickets**: overlapping rights around products create clearance, bargaining, and litigation costs.
 
-The theories conflict when treated as universal accounts. Treat each as a model whose factual predicates fit some industries better than others. Ask whether invention is discrete or cumulative, centralized or distributed, capital-intensive or rapid and incremental, and whether coordination problems arise from too little control or too many rights.
+The industry diagnosis turns on what is scarce. Control can coordinate investment after discovery or suppress competing routes. Multiple titles can divide returns between pioneer and improver or block assembly.
 
 ## IV. Courts, Congress, and policy levers
 
 ### 1. Why not specialty statutes by default
 
-Industry-specific legislation appears direct but invites boundary disputes, lobbying, rent-seeking, ossification, and **balkanization** of a nominally general system. Technological categories change faster than statutes and firms can characterize inventions strategically to enter favorable regimes. Broad legislative reform can also stall because industries need opposing prescriptions.
+Special legislation invites boundary disputes and lobbying. Categories harden as industries change. The authors also resist assigning adaptation to the patent office. Even a better staffed examiner would lack the later commercial context of infringement and remedies (pp. 167–168).
 
 **Institutional disagreement.** The book contrasts special legislation, including both pharmaceutical term extensions and protection for some generic experimentation, with adjustment through common standards (pp. 95–96). Its argument assigns courts the unique flexibility and competence to revise assessments as industries change. Its own sector portraits are provisional, down to differences among inventions within one sector (pp. 164–165). For application here, identify actual judicial authority separately. A change to a clear statutory command needs a legislative route.
 
 ### 2. Rules, standards, and institutional competence
 
-Standards permit contextual adjustment but can reduce notice and consistency. Courts see concrete disputes and can update incrementally; they also depend on party records, face technical complexity, and may generate path dependence. Use a lever only when its text and rationale support the adjustment. Explain the relevant fact so tailoring does not become unreviewable intuition.
+A judicial standard can track changing practices at a cost to notice and predictability. Explain which facts the record supports and which adjustment the governing language permits.
 
-### 3. Existing acquisition and validity levers
+### 3. Acquisition and validity, existing tools and proposed changes
 
 - **PHOSITA / level of ordinary skill in the art**: calibrates what knowledge and capability doctrine attributes to the field. It affects obviousness, enablement, and interpretation. Define education, experience, tools, collaboration, and pace; do not use “skilled artisan” as a conclusion.
 - **nonobviousness**: tests whether the claimed advance exceeds what the field would have produced from prior art. Account for field predictability, motivations to combine, simultaneous invention, and secondary considerations without mechanically rewarding hindsight.
 - **enablement**: calibrates how much teaching the patent must provide across claim scope. Unpredictable arts may require more examples and narrower claims; predictable arts may require less, but functional breadth can still outrun disclosure.
 - **written description**: asks whether the application shows possession of the claimed invention, constraining later claims that capture developments not actually disclosed.
 - **experimental use and statutory bars**: definitions can distinguish development practices and timing; avoid punishing necessary experimentation.
-- **presumption of validity**: evidentiary weight can respond to whether the PTO considered the most relevant prior art, if doctrine permits.
+- **Presumption of validity (proposal, pp. 134–135).** A high rejection rate says little without knowing how many applications deserved rejection. The authors favor exploring weight tied to cited prior art or additional scrutiny of the particular patent over a sector-wide rating.
 
 ### 4. Scope levers
 
 - **claim construction and abstract ideas**: prevent claims from capturing a principle at a level untethered to a disclosed implementation, while avoiding categorical hostility to a field.
-- **reasonable interchangeability and doctrine of equivalents**: calibrate whether substitutes count as equivalents in light of predictability and what a skilled person would understand.
+- **Known interchangeability.** In the historical equivalents discussion, evidence that a skilled person would know two elements as substitutes bears on equivalence (ch. 9).
 - **element-by-element analysis**: prevents overall similarity from erasing claim limits.
 - **pioneering patents**: scope may reflect the nature of the contribution, but “pioneer” requires evidence and cannot excuse disclosure limits.
 - **reverse doctrine of equivalents**: conceptually limits literal coverage when an accused technology operates on a substantially different principle; its rarity makes it a cautious lever, not a routine escape.
-- **patent misuse**: can police attempts to extend leverage beyond the patent's legitimate scope, subject to current statutory and doctrinal limits.
+- **Misuse (ch. 10, p. 135).** Some extensions require anticompetitive effect. Others count as unlawful in themselves in this account. A broader role for misuse is a proposal.
 
 ### 5. Remedy levers
 
@@ -227,7 +227,7 @@ Standards permit contextual adjustment but can reduce notice and consistency. Co
 - **reasonable royalty**: isolate the patented contribution from value created by standardization, switching costs, complementary features, and litigation leverage. Choose an appropriate royalty base and bargaining frame.
 - **property versus liability rule**: exclusion and payment-only remedies create different bargaining positions. Select through governing doctrine, not a general preference for ownership.
 
-Remedy tailoring can address holdup without denying validity. Keep the liability finding, scope determination, and remedy analysis distinct.
+Apportionment and limits on injunctions can address holdup even where a valid claim is infringed.
 
 ### 6. A choice of levers, even at similar development cost
 
@@ -248,11 +248,15 @@ Remedy tailoring can address holdup without denying validity. Keep the liability
 | Setting | Distinction that changes the research path |
 | --- | --- |
 | Media, ch. 3 | In the account of *Nader*, a search for confidential information could exceed ordinary observation even in public. Intrusion can occur without publication. For disclosure, false light or appropriation examine dissemination, impression or use of identity and speech protection separately (PDF pp. 72–73). |
-| State access, chs. 4–5, 7 | Separate domestic investigation from foreign intelligence and public-records access. Distinguish a constitutional search, interception, stored material and dialing or routing data. A disclosure request raises exemptions distinct from obligations governing an agency’s own record system. |
+| State access, chs. 4–5, 7 | Separate domestic investigation from foreign intelligence. For electronic collection, distinguish stored content, interception and routing data. For agency disclosure, a compulsory public-records release differs from a routine use compatible with the collection purpose (PDF pp. 96, 109, 148). |
 | Health, ch. 6 | Identify the covered entity or business associate, the information and the relationship. Health content alone leaves coverage open. Separate confidentiality, legally compelled disclosures, warning duties, breach response and state protections. Regulatory enforcement does not itself give a patient a private claim. |
 | Financial and consumer data, chs. 8–9 | Distinguish the role of a consumer reporting agency furnishing a consumer report from the status of a financial institution. For FTC theories, compare a material misleading practice with substantial injury that a consumer cannot reasonably avoid and that countervailing benefits do not outweigh. The two can overlap. |
 | Education and work, chs. 11–12 | Identify who maintains a record and why. Treatment and law-enforcement records can raise different coverage questions from ordinary education records. Distinguish public from private employers, then test monitoring, consent and protections for collective activity separately. |
 | International flows, ch. 13 | Distinguish general information principles, territorial coverage and a legal basis for transfer. A country list or an old adequacy or contractual mechanism cannot establish a present route. |
+
+**Timing and source can change the branch.** In chapter 8, the purpose anticipated by the collecting agency can matter even when the recipient uses a report for something else (PDF p. 160). In the flashlight app settlement, the choice screen came after the app began sending location and device data. A choice on paper did not resolve what happened before it appeared (PDF pp. 186–187).
+
+In the education cases, papers still with classmates and institutional disciplinary files raised different questions of maintenance. Treatment records introduce a further condition about sharing outside care. *Gonzaga* addresses a particular enforcement route, separate from identifying a record. For a workplace computer, *Ziegler* involved government direction at a private firm. An employee’s privacy expectation and the employer’s authority to consent could coexist (PDF pp. 249–251, 261–263).
 
 **Enforcement and preemption matrices** (ch. 9, pp. 185–192). Test private standing and a statutory cause of action separately. Identify the authorized enforcer, monetary or equitable relief, fee provisions, possible criminal exposure and the reach of any preemption clause. Federal coverage alone cannot resolve overlapping state protections. In the airline privacy-policy examples (PDF p. 182), examine whether the notice supports a contractual promise, whether reliance was alleged and whether compensable loss was shown. A regulatory deception theory answers none of these by itself.
 
@@ -268,7 +272,11 @@ Remedy tailoring can address holdup without denying validity. Keep the liability
 
 **Which custom?** The negotiated classroom photocopying guidelines identified a narrow area of agreement. Treating their numerical limits as the boundary of lawful teaching turned that agreement into a restriction. Later multimedia guidance won official endorsement despite disagreement among educators and librarians. Check who agreed, on what uses, and with what authority (pp. 24, 121–123).
 
+**Building a code (pp. 106, 128, 141, 163).** Practitioners explain a use they need and then consider where they would object to comparable borrowing from their own work. The first discussion gives a principle, the second its limits. Statements can change how publishers, student competitions or thesis repositories assess risk. Agreement marks common ground and leaves harder cases open.
+
 **Documentary limits** (appendix B, pp. 188–195). Incidental material should be integral to the recorded scene, credited and undirected. Editing to the beat of captured music or carrying it over a cut can turn environmental sound into a substitute soundtrack. For indispensable historical illustration, the statement separately considers suitable substitutes, licensing availability on reasonable terms, necessity and disproportionate reliance on one source. Those conditions belong to that category. They do not impose a universal duty to ask first.
+
+The documentary statement presumes access to a usable copy. It cannot obtain an archive’s only print (p. 191). In the school book-sale flyer problem, the same cover can decorate the page or demonstrate the range of formats and ages served. Small reproductions can serve that comparison. Nonprofit sponsorship leaves the purpose question open. The public-radio exercise likewise rejects a fixed number of seconds as a substitute for justification (appendices C–D, pp. 200, 204, 207).
 
 The practical account allows a different critical or illustrative purpose to matter beyond parody, including some satire. The narrower economic case asks why this particular target had to be borrowed and whether amusement substitutes for the original. Identify what each account treats as the cost of insisting on permission. Both are analytical aids. Verify the governing law for the specific use. (Ch. 10 and Landes & Posner, ch. 6.)
 

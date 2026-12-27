@@ -71,3 +71,5 @@ Only the three input counts in the CI validator changed. The existing ±10% band
 ## Later source review
 
 The [27 December 2026 review](source-review-2026-12-27.md) records further checks of the original texts, additional arguments and their limits. The earlier record above remains tied to its own build.
+
+The [second source review](depth-review-2026-12-27.md) and [new allocation](depth-allocation-2026-12-27.md) record the later revision on 27 December 2026. Counts and selection decisions above refer to the earlier build.

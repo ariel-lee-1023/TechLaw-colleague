@@ -11,6 +11,13 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html), read for 
 
 ## [Unreleased]
 
+### Review by work and chapter (2026-12-27)
+
+- Compared the source structure and new passages of all thirteen works across the existing clusters. Added a [review of the decisions and limits](fidelity-ledger/depth-review-2026-12-27.md).
+- Corrected the distinction between evasive metaphors and four legal defenses, and the overstatement of regulatory stringency exposed by the voluntary hate speech code.
+- Replaced repeated general prompts with examples that turn on the denominator, the person who can object, the remedy, the institutional setting or the alternative use of a record.
+- Preserved the cluster limits and historical measurements. The [new allocation](fidelity-ledger/depth-allocation-2026-12-27.md) records the current comparison.
+
 ### Source comparisons and limits (2026-12-27)
 
 - Checked selected passages from all thirteen works. Distinguished asset divestiture from changes in manufacturing design, and changes in access conditions from changes in the recipient of information.

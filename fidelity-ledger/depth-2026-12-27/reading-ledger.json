@@ -1,0 +1,3612 @@
+{
+  "date": "2026-12-27",
+  "purpose": "Second source comparison, independent of the earlier selection of reading spans.",
+  "coordinates": "One-based PDF pages and inclusive line numbers in the extracted original. Source lines run continuously from page 1. Page lines restart at 1. Raw offsets, where present, are page-local Unicode positions, zero-based with exclusive end.",
+  "cleaning": "Count the returned passages after NFKC normalization, whitespace cleanup, PDF and blank-line denoising and removal of recurring JSTOR download notices. SHA-256 of the normalized passage uses UTF-8. Count selected passages separately from title searches and preview lines used for navigation. Partial display of long outputs can make these input estimates conservative.",
+  "budget_basis": "1,100 output tokens per work within a shared cluster carried forward for continuity with the earlier pass. The alert compares expenditure with four times this historical allowance.",
+  "sources": {
+    "Q": {
+      "title": "Dan L. Burk & Mark A. Lemley — The Patent Crisis and How the Courts Can Solve It (2009)",
+      "language": "English",
+      "pdf": "The Patent Crisis and How the Courts Can Solve It (Dan L. Burk Mark A. Lemley).pdf",
+      "pdf_sha256": "cada2cc19dda059ea094372bb0655525586ce2b5c0fbc222eaf026f765a373ce",
+      "pages": 224,
+      "lines": 9209,
+      "output_budget": 1100,
+      "identity": "Matches historical PDF digest",
+      "reference": "references/clusters/doctrinal-mechanics.md"
+    },
+    "V": {
+      "title": "Mark A. Lemley & Eugene Volokh — Law, Virtual Reality, and Augmented Reality (article, 2018)",
+      "language": "English",
+      "pdf": "Law, Virtual Reality, and Augmented Reality (Mark A. Lemley and Eugene Volokh).pdf",
+      "pdf_sha256": "4558932a753e88c07ffbc2f101ea9ae1041d55acbdc23dd54af320555a1154b8",
+      "pages": 88,
+      "lines": 4016,
+      "output_budget": 1100,
+      "identity": "Original PDF located by title and edition",
+      "reference": "references/clusters/doctrinal-mechanics.md"
+    },
+    "S": {
+      "title": "Daniel J. Solove & Paul M. Schwartz — Privacy Law Fundamentals (2017)",
+      "language": "English",
+      "pdf": "Privacy Law Fundamentals (Daniel J. Solove, Paul M. Schwartz).pdf",
+      "pdf_sha256": "243a89e5a754bc1bae9fd58ee6fb34011cfe36601a86ec10a7f97aadcc6a6c6c",
+      "pages": 322,
+      "lines": 14954,
+      "output_budget": 1100,
+      "identity": "Matches historical PDF digest",
+      "reference": "references/clusters/doctrinal-mechanics.md"
+    },
+    "F": {
+      "title": "Patricia Aufderheide & Peter Jaszi — Reclaiming Fair Use: How to Put Balance Back in Copyright (2nd ed., 2018)",
+      "language": "English",
+      "pdf": "Reclaiming Fair Use How to Put Balanc....pdf",
+      "pdf_sha256": "3e5d3861e1d1bc68bdd0f816a2678033288563f6194b37c39bc0dc7048454c9e",
+      "pages": 254,
+      "lines": 10547,
+      "output_budget": 1100,
+      "identity": "Matches historical PDF digest",
+      "reference": "references/clusters/doctrinal-mechanics.md"
+    },
+    "R": {
+      "title": "Frank Pasquale — New Laws of Robotics: Defending Human Expertise in the Age of AI (2020)",
+      "language": "English",
+      "pdf": "New Laws of Robotics Defending Human Expertise in the Age of AI (Frank Pasquale).pdf",
+      "pdf_sha256": "7f1c138ac135b714595aba985c23511dd159a49744e5dfa8b8b039467ee670c1",
+      "pages": 341,
+      "lines": 13765,
+      "output_budget": 1100,
+      "identity": "Matches historical PDF digest",
+      "reference": "references/clusters/efficiency-refusal.md"
+    },
+    "X": {
+      "title": "Ryan Abbott — The Reasonable Robot: Artificial Intelligence and the Law (2020)",
+      "language": "English",
+      "pdf": "The reasonable robot (Ryan Abbot).pdf",
+      "pdf_sha256": "551b152ace0541088371dce4958af74f7cc3acf3904e70d0ac7b4c6b20c8071f",
+      "pages": 165,
+      "lines": 6994,
+      "output_budget": 1100,
+      "identity": "Matches historical PDF digest",
+      "reference": "references/clusters/efficiency-refusal.md"
+    },
+    "Y": {
+      "title": "Neil Richards — Why Privacy Matters (2022)",
+      "language": "English",
+      "pdf": "Why Privacy Matters (Neil Richards).pdf",
+      "pdf_sha256": "4dc9012cc8f762e4379c85ee64c0591e552b5bec9e518171622efddf08e9b277",
+      "pages": 305,
+      "lines": 11823,
+      "output_budget": 1100,
+      "identity": "Matches historical PDF digest",
+      "reference": "references/clusters/efficiency-refusal.md"
+    },
+    "L": {
+      "title": "William M. Landes & Richard A. Posner — The Economic Structure of Intellectual Property Law (2003)",
+      "language": "English",
+      "pdf": "The Economic Structure of Intellectual Property Law (William M. Landes, WILLIAM M AUTOR LANDES etc.).pdf",
+      "pdf_sha256": "37ece3f9d5c55379ff7f127e315a30705ddce20de01b70c5241a34565dc4a679",
+      "pages": 449,
+      "lines": 20214,
+      "output_budget": 1100,
+      "identity": "Matches historical PDF digest",
+      "reference": "references/clusters/efficiency-refusal.md"
+    },
+    "A": {
+      "title": "Anu Bradford — The Brussels Effect (2020)",
+      "language": "English",
+      "pdf": "The Brussels Effect How the European Union Rules the World (Anu Bradford).pdf",
+      "pdf_sha256": "882429b89b56df4670bc1cb2d43ad64fa601d30fea1f5990810944f921e7ead0",
+      "pages": 425,
+      "lines": 19829,
+      "output_budget": 1100,
+      "identity": "Original PDF located by title and edition",
+      "reference": "references/clusters/institutional-reflex.md"
+    },
+    "B": {
+      "title": "Anu Bradford — Digital Empires (2023)",
+      "language": "English",
+      "pdf": "Digital Empires The Global Battle to Regulate Technology (Anu Bradford).pdf",
+      "pdf_sha256": "80b03cbf60d592060706a6b7d49048b6703033b696d6a417028e9d8ef9a3a4eb",
+      "pages": 653,
+      "lines": 29587,
+      "output_budget": 1100,
+      "identity": "Original PDF located by title and edition",
+      "reference": "references/clusters/institutional-reflex.md"
+    },
+    "C": {
+      "title": "Ryan Calo — Law and Technology: A Methodical Approach (2025)",
+      "language": "English",
+      "pdf": "Law and Technology. A Methodical Approach (Ryan Calo).pdf",
+      "pdf_sha256": "a76e9902447ea2449d86490bc6e4e4b14fd46ca55faafc3dd79bcf31597550c0",
+      "pages": 160,
+      "lines": 7586,
+      "output_budget": 1100,
+      "identity": "Matches historical PDF digest",
+      "reference": "references/clusters/institutional-reflex.md"
+    },
+    "J": {
+      "title": "Sheila Jasanoff — Science at the Bar: Law, Science, and Technology in America (1995)",
+      "language": "English",
+      "pdf": "Science at the Bar Law, Science, and Technology in America (Sheila Jasanoff).pdf",
+      "pdf_sha256": "0cc844117945a562b4d17b831594c1f2a3ecf0d52cddec5c0bf1d50b726b06bf",
+      "pages": 304,
+      "lines": 12364,
+      "output_budget": 1100,
+      "identity": "Matches historical PDF digest",
+      "reference": "references/clusters/institutional-reflex.md"
+    },
+    "N": {
+      "title": "Helen Nissenbaum — Privacy in Context: Technology, Policy, and the Integrity of Social Life (2010)",
+      "language": "English",
+      "pdf": "Privacy in Context Technology, Policy, and the Integrity of Social Life (Helen Nissenbaum).pdf",
+      "pdf_sha256": "3085f37ef5db35180e68749ca9f77c944b736f7d731ad6ca91e3d868e7442706",
+      "pages": 305,
+      "lines": 11317,
+      "output_budget": 1100,
+      "identity": "Matches historical PDF digest",
+      "reference": "references/clusters/institutional-reflex.md"
+    }
+  },
+  "reads": [
+    {
+      "source": "Q",
+      "start": 42,
+      "end": 79,
+      "tokens": 178,
+      "reason": "Map chapters in the institutional, theory and remedy portions and distinguish court reform from differentiated legislation.",
+      "pdf_page": 5,
+      "page_lines": [
+        1,
+        38
+      ],
+      "normalized_sha256": "5a29204321e5675234f8c0b449d6757a0f051c8d4b1efa983abe4528eddc0b32"
+    },
+    {
+      "source": "V",
+      "start": 32,
+      "end": 77,
+      "tokens": 735,
+      "reason": "Locate the article’s actual divisions and issues that lie outside a technical harm analysis.",
+      "pdf_page": 2,
+      "page_lines": [
+        1,
+        46
+      ],
+      "normalized_sha256": "8bc84e9f0356923a0736c3a52f25d5d0b9b6cf5f04ed78e1a9a3ef410652b526"
+    },
+    {
+      "source": "V",
+      "start": 78,
+      "end": 118,
+      "tokens": 774,
+      "reason": "Locate the article’s actual divisions and issues that lie outside a technical harm analysis.",
+      "pdf_page": 3,
+      "page_lines": [
+        1,
+        41
+      ],
+      "normalized_sha256": "adb079f606f7f4b61351ecb582d44013507cc3bb6abc53feea81298c5c1d68fe"
+    },
+    {
+      "source": "F",
+      "start": 40,
+      "end": 60,
+      "tokens": 201,
+      "reason": "Map the arguments, community projects, concluding chapters and supporting material of the second edition.",
+      "pdf_page": 5,
+      "page_lines": [
+        1,
+        21
+      ],
+      "normalized_sha256": "f1451da865e570a800c31eea854ad05eaa9bd4e5897efe2ded0be1f9f6ef5bf3"
+    },
+    {
+      "source": "S",
+      "start": 316,
+      "end": 335,
+      "tokens": 193,
+      "reason": "Separate the volume’s historical update, sector chapters and comparison at the back.",
+      "pdf_page": 11,
+      "page_lines": [
+        15,
+        34
+      ],
+      "normalized_sha256": "03c343bcd48a411c07adbf2304768949908f019da46076d6ece6b65697993f16"
+    },
+    {
+      "source": "S",
+      "start": 336,
+      "end": 376,
+      "tokens": 435,
+      "reason": "Separate the volume’s historical update, sector chapters and comparison at the back.",
+      "pdf_page": 12,
+      "page_lines": [
+        1,
+        41
+      ],
+      "normalized_sha256": "87fe77d1b634e44e2a1c560eb056e91400f40efcbc6e6b349cda0d9dc194309a"
+    },
+    {
+      "source": "Q",
+      "start": 388,
+      "end": 398,
+      "tokens": 193,
+      "reason": "Check the innovation mechanisms, practical limits on court choices and proposed policy levers against the two industries. Distinguish proposals from existing practice.",
+      "pdf_page": 18,
+      "page_lines": [
+        11,
+        21
+      ],
+      "normalized_sha256": "ca1d86c66f345ede3a836a6b5dc9e54edf9eb1ba003e1a95f3d040c2f887c194"
+    },
+    {
+      "source": "Q",
+      "start": 1049,
+      "end": 1062,
+      "tokens": 251,
+      "reason": "Check the innovation mechanisms, practical limits on court choices and proposed policy levers against the two industries. Distinguish proposals from existing practice.",
+      "pdf_page": 35,
+      "page_lines": [
+        10,
+        23
+      ],
+      "normalized_sha256": "394e11dffdb9508338164de0a1ca8e990439d2c47627f74bc838491af20524a5"
+    },
+    {
+      "source": "Q",
+      "start": 1316,
+      "end": 1329,
+      "tokens": 263,
+      "reason": "Check the innovation mechanisms, practical limits on court choices and proposed policy levers against the two industries. Distinguish proposals from existing practice.",
+      "pdf_page": 43,
+      "page_lines": [
+        4,
+        17
+      ],
+      "normalized_sha256": "347c0a8dec5ac7427618008fd160de01c51594ac80252b6ee29b683c07feb960"
+    },
+    {
+      "source": "Q",
+      "start": 2083,
+      "end": 2098,
+      "tokens": 298,
+      "reason": "Check the innovation mechanisms, practical limits on court choices and proposed policy levers against the two industries. Distinguish proposals from existing practice.",
+      "pdf_page": 63,
+      "page_lines": [
+        3,
+        18
+      ],
+      "normalized_sha256": "5d92b601f39ff28f32087dd164a6c2af81743b2980e5141d0a55717b45d97609"
+    },
+    {
+      "source": "Q",
+      "start": 2879,
+      "end": 2895,
+      "tokens": 304,
+      "reason": "Check the innovation mechanisms, practical limits on court choices and proposed policy levers against the two industries. Distinguish proposals from existing practice.",
+      "pdf_page": 83,
+      "page_lines": [
+        4,
+        20
+      ],
+      "normalized_sha256": "bbe0568f30d186c19cee4b8136d3528a21c30d2f05f954ceaacfaba8af6502b0"
+    },
+    {
+      "source": "Q",
+      "start": 4285,
+      "end": 4300,
+      "tokens": 288,
+      "reason": "Check the innovation mechanisms, practical limits on court choices and proposed policy levers against the two industries. Distinguish proposals from existing practice.",
+      "pdf_page": 119,
+      "page_lines": [
+        6,
+        21
+      ],
+      "normalized_sha256": "f4a0d00241f5899b0506f5d76650ae749cd0241670e8617f111d658afde370d4"
+    },
+    {
+      "source": "Q",
+      "start": 5073,
+      "end": 5091,
+      "tokens": 327,
+      "reason": "Check the innovation mechanisms, practical limits on court choices and proposed policy levers against the two industries. Distinguish proposals from existing practice.",
+      "pdf_page": 139,
+      "page_lines": [
+        15,
+        33
+      ],
+      "normalized_sha256": "6baf220079fa233db68753f4b1e59f2ff3378926268d9e752f23175affcf0f6f"
+    },
+    {
+      "source": "Q",
+      "start": 5538,
+      "end": 5555,
+      "tokens": 334,
+      "reason": "Check the innovation mechanisms, practical limits on court choices and proposed policy levers against the two industries. Distinguish proposals from existing practice.",
+      "pdf_page": 151,
+      "page_lines": [
+        8,
+        25
+      ],
+      "normalized_sha256": "7bc59eb7b31b97b7bfb248f48f832bbedab663202d9c46b926241438f0363c6d"
+    },
+    {
+      "source": "Q",
+      "start": 6042,
+      "end": 6057,
+      "tokens": 289,
+      "reason": "Check the innovation mechanisms, practical limits on court choices and proposed policy levers against the two industries. Distinguish proposals from existing practice.",
+      "pdf_page": 164,
+      "page_lines": [
+        15,
+        30
+      ],
+      "normalized_sha256": "8c5f67ac9ef9a669b2e2e80e4d0845c79d54a34cf0193a474a82cf4200b993bf"
+    },
+    {
+      "source": "Q",
+      "start": 6254,
+      "end": 6270,
+      "tokens": 312,
+      "reason": "Check the innovation mechanisms, practical limits on court choices and proposed policy levers against the two industries. Distinguish proposals from existing practice.",
+      "pdf_page": 171,
+      "page_lines": [
+        6,
+        22
+      ],
+      "normalized_sha256": "cfa3e67672f4e3c7e2fbe53528148aeda276faa61624bf5ac6499887a6e60262"
+    },
+    {
+      "source": "Q",
+      "start": 343,
+      "end": 358,
+      "tokens": 300,
+      "reason": "Distinguish a presumption for all issued patents from a proposed rule keyed to examination. Check the third institution in the conclusion and the first symptoms of an industry-specific cost.",
+      "pdf_page": 17,
+      "page_lines": [
+        8,
+        23
+      ],
+      "normalized_sha256": "e258d48e9ddf4548c0d4cb7fb2276260f2a226787a650a5c95581a42fb7925d5"
+    },
+    {
+      "source": "Q",
+      "start": 1082,
+      "end": 1102,
+      "tokens": 356,
+      "reason": "Distinguish a presumption for all issued patents from a proposed rule keyed to examination. Check the third institution in the conclusion and the first symptoms of an industry-specific cost.",
+      "pdf_page": 36,
+      "page_lines": [
+        1,
+        21
+      ],
+      "normalized_sha256": "5139c2fd63f2cbc24496c3566013f649e4b8786a27dd6c4fefdbfc6a701b38c5"
+    },
+    {
+      "source": "Q",
+      "start": 1423,
+      "end": 1435,
+      "tokens": 208,
+      "reason": "Distinguish a presumption for all issued patents from a proposed rule keyed to examination. Check the third institution in the conclusion and the first symptoms of an industry-specific cost.",
+      "pdf_page": 46,
+      "page_lines": [
+        1,
+        13
+      ],
+      "normalized_sha256": "812425d4476df2857152e3d49956ac48946b57cfff830f718706246a3c28dd55"
+    },
+    {
+      "source": "Q",
+      "start": 3316,
+      "end": 3332,
+      "tokens": 303,
+      "reason": "Distinguish a presumption for all issued patents from a proposed rule keyed to examination. Check the third institution in the conclusion and the first symptoms of an industry-specific cost.",
+      "pdf_page": 94,
+      "page_lines": [
+        4,
+        20
+      ],
+      "normalized_sha256": "75d33bcfd9349f3900ca53504160a425e64a98a37cc786add7ce012cec4adc21"
+    },
+    {
+      "source": "Q",
+      "start": 5030,
+      "end": 5058,
+      "tokens": 518,
+      "reason": "Distinguish a presumption for all issued patents from a proposed rule keyed to examination. Check the third institution in the conclusion and the first symptoms of an industry-specific cost.",
+      "pdf_page": 138,
+      "page_lines": [
+        13,
+        41
+      ],
+      "normalized_sha256": "37b0e702a72a07a973f13e5c18146d54a626b078aec860ffea6aa8827124bee7"
+    },
+    {
+      "source": "Q",
+      "start": 5059,
+      "end": 5072,
+      "tokens": 234,
+      "reason": "Distinguish a presumption for all issued patents from a proposed rule keyed to examination. Check the third institution in the conclusion and the first symptoms of an industry-specific cost.",
+      "pdf_page": 139,
+      "page_lines": [
+        1,
+        14
+      ],
+      "normalized_sha256": "e4d7eda6ee76ba4d87915d9d752c694a9f31aa3f46d5e6550dc7fa0546a9b04d"
+    },
+    {
+      "source": "Q",
+      "start": 6278,
+      "end": 6300,
+      "tokens": 398,
+      "reason": "Distinguish a presumption for all issued patents from a proposed rule keyed to examination. Check the third institution in the conclusion and the first symptoms of an industry-specific cost.",
+      "pdf_page": 172,
+      "page_lines": [
+        2,
+        24
+      ],
+      "normalized_sha256": "3ea5c8a519c74b3393a74b2290011030c15afce8104e9768104f3a278183d919"
+    },
+    {
+      "source": "Q",
+      "start": 163,
+      "end": 179,
+      "tokens": 307,
+      "reason": "Verify the sector split at the opening, account of levers and the remedy for changing legislative goals in the conclusion.",
+      "pdf_page": 12,
+      "page_lines": [
+        10,
+        26
+      ],
+      "normalized_sha256": "b996a90f77b30f20e48229d9231865689fe9e3b08b7f8fcb0f13b5a6c246bf95"
+    },
+    {
+      "source": "Q",
+      "start": 4158,
+      "end": 4170,
+      "tokens": 212,
+      "reason": "Verify the sector split at the opening, account of levers and the remedy for changing legislative goals in the conclusion.",
+      "pdf_page": 116,
+      "page_lines": [
+        1,
+        13
+      ],
+      "normalized_sha256": "c0005096307cf327eb7a13b0e33c3cebf23d8a610d0474f3440e543a188387d8"
+    },
+    {
+      "source": "Q",
+      "start": 6325,
+      "end": 6337,
+      "tokens": 237,
+      "reason": "Verify the sector split at the opening, account of levers and the remedy for changing legislative goals in the conclusion.",
+      "pdf_page": 173,
+      "page_lines": [
+        7,
+        19
+      ],
+      "normalized_sha256": "7aa182f0a87bfa07579a8bbc90ead59e93fb2df39b800b1d0dc0b74b26840d4c"
+    },
+    {
+      "source": "V",
+      "start": 590,
+      "end": 598,
+      "tokens": 146,
+      "reason": "Check individual control, outsider injury, IP claims, compelled uses and the concluding limits of the article’s analogies.",
+      "pdf_page": 14,
+      "page_lines": [
+        6,
+        14
+      ],
+      "normalized_sha256": "f853a5e9cfae5aa9c73ec1aef1d9f7ffdb0f85243aeb08155ada128068d8f310"
+    },
+    {
+      "source": "V",
+      "start": 1191,
+      "end": 1205,
+      "tokens": 277,
+      "reason": "Check individual control, outsider injury, IP claims, compelled uses and the concluding limits of the article’s analogies.",
+      "pdf_page": 27,
+      "page_lines": [
+        10,
+        24
+      ],
+      "normalized_sha256": "ff1e48b649a11adcfca77f75f9945ff925e5212f1a6ea8df4f1ebf9cce23dd93"
+    },
+    {
+      "source": "V",
+      "start": 1834,
+      "end": 1843,
+      "tokens": 181,
+      "reason": "Check individual control, outsider injury, IP claims, compelled uses and the concluding limits of the article’s analogies.",
+      "pdf_page": 41,
+      "page_lines": [
+        8,
+        17
+      ],
+      "normalized_sha256": "6d183f98579ad945e68d620355813cc0ce1a7d1debc87c36e840893b6fbccd9f"
+    },
+    {
+      "source": "V",
+      "start": 2483,
+      "end": 2498,
+      "tokens": 298,
+      "reason": "Check individual control, outsider injury, IP claims, compelled uses and the concluding limits of the article’s analogies.",
+      "pdf_page": 55,
+      "page_lines": [
+        9,
+        24
+      ],
+      "normalized_sha256": "173ef9591698e74f99866b826f3bc897b2ea7408945506fb67b825e7e50286f6"
+    },
+    {
+      "source": "V",
+      "start": 2760,
+      "end": 2774,
+      "tokens": 263,
+      "reason": "Check individual control, outsider injury, IP claims, compelled uses and the concluding limits of the article’s analogies.",
+      "pdf_page": 61,
+      "page_lines": [
+        10,
+        24
+      ],
+      "normalized_sha256": "736bac7984902673357176ca86545e7044bb58668d028e2a40c5376379a11a54"
+    },
+    {
+      "source": "V",
+      "start": 2800,
+      "end": 2814,
+      "tokens": 270,
+      "reason": "Check individual control, outsider injury, IP claims, compelled uses and the concluding limits of the article’s analogies.",
+      "pdf_page": 62,
+      "page_lines": [
+        4,
+        18
+      ],
+      "normalized_sha256": "a4926de38041d6b600381ff0961f99ad54f8360f81845735a69b8d82264ac50f"
+    },
+    {
+      "source": "V",
+      "start": 3166,
+      "end": 3180,
+      "tokens": 259,
+      "reason": "Check individual control, outsider injury, IP claims, compelled uses and the concluding limits of the article’s analogies.",
+      "pdf_page": 70,
+      "page_lines": [
+        8,
+        22
+      ],
+      "normalized_sha256": "5e6075b320bff56ac4c5fc40b67aeed760ca6dcff64948b0d7b6675b4523f32a"
+    },
+    {
+      "source": "V",
+      "start": 3429,
+      "end": 3443,
+      "tokens": 283,
+      "reason": "Check individual control, outsider injury, IP claims, compelled uses and the concluding limits of the article’s analogies.",
+      "pdf_page": 76,
+      "page_lines": [
+        4,
+        18
+      ],
+      "normalized_sha256": "912955045e20448f537b763aeaad3b2c2e140b4dd53883b904e5141d2fc0fbb2"
+    },
+    {
+      "source": "V",
+      "start": 3579,
+      "end": 3594,
+      "tokens": 303,
+      "reason": "Check individual control, outsider injury, IP claims, compelled uses and the concluding limits of the article’s analogies.",
+      "pdf_page": 79,
+      "page_lines": [
+        9,
+        24
+      ],
+      "normalized_sha256": "2dda365c21d1edcb4ef078f45b499e4f98470872dea1b8e02fe0481cd2353828"
+    },
+    {
+      "source": "V",
+      "start": 3664,
+      "end": 3678,
+      "tokens": 257,
+      "reason": "Check individual control, outsider injury, IP claims, compelled uses and the concluding limits of the article’s analogies.",
+      "pdf_page": 81,
+      "page_lines": [
+        5,
+        19
+      ],
+      "normalized_sha256": "0536225f802ede5d84440ff91f48810bc5e1567c8da2cd3526e32ce4823e90b8"
+    },
+    {
+      "source": "V",
+      "start": 3897,
+      "end": 3913,
+      "tokens": 307,
+      "reason": "Check individual control, outsider injury, IP claims, compelled uses and the concluding limits of the article’s analogies.",
+      "pdf_page": 86,
+      "page_lines": [
+        8,
+        24
+      ],
+      "normalized_sha256": "064c8a7ba69db56077510cfd79278a9b2983453060fe7f40f098f884ac76afa1"
+    },
+    {
+      "source": "V",
+      "start": 3980,
+      "end": 3991,
+      "tokens": 176,
+      "reason": "Check individual control, outsider injury, IP claims, compelled uses and the concluding limits of the article’s analogies.",
+      "pdf_page": 88,
+      "page_lines": [
+        1,
+        12
+      ],
+      "normalized_sha256": "c5ed9930ab66acbb4dd18c5e6d187dcac35c0192d1c9694b112c86e497fb2e6c"
+    },
+    {
+      "source": "V",
+      "start": 2815,
+      "end": 2837,
+      "tokens": 407,
+      "reason": "Check whether software recognizes derivative expression, how small-group sharing changes audience and the distinction between a private rule and externally imposed speech.",
+      "pdf_page": 62,
+      "page_lines": [
+        19,
+        41
+      ],
+      "normalized_sha256": "0d817c84ab8714f9a09e220c9f59cd231b9f705399ce89d79b70a741ebed8ee4"
+    },
+    {
+      "source": "V",
+      "start": 2844,
+      "end": 2860,
+      "tokens": 260,
+      "reason": "Check whether software recognizes derivative expression, how small-group sharing changes audience and the distinction between a private rule and externally imposed speech.",
+      "pdf_page": 63,
+      "page_lines": [
+        1,
+        17
+      ],
+      "normalized_sha256": "33a3adadc08e7629dcfe9fcf1043ab969586565b34485c841207637075c313c8"
+    },
+    {
+      "source": "V",
+      "start": 3201,
+      "end": 3219,
+      "tokens": 291,
+      "reason": "Check whether software recognizes derivative expression, how small-group sharing changes audience and the distinction between a private rule and externally imposed speech.",
+      "pdf_page": 71,
+      "page_lines": [
+        1,
+        19
+      ],
+      "normalized_sha256": "d05b07330472dd5e3db2b6e94406ab7f785622f05a41ad3da840830da39d318e"
+    },
+    {
+      "source": "V",
+      "start": 3617,
+      "end": 3634,
+      "tokens": 195,
+      "reason": "Check whether software recognizes derivative expression, how small-group sharing changes audience and the distinction between a private rule and externally imposed speech.",
+      "pdf_page": 80,
+      "page_lines": [
+        1,
+        18
+      ],
+      "normalized_sha256": "ce99fdb1d197981a1cd823b7771a16f2a243df06a7f3d0d9d6f668070aee3955"
+    },
+    {
+      "source": "V",
+      "start": 3845,
+      "end": 3863,
+      "tokens": 337,
+      "reason": "Check whether software recognizes derivative expression, how small-group sharing changes audience and the distinction between a private rule and externally imposed speech.",
+      "pdf_page": 85,
+      "page_lines": [
+        4,
+        22
+      ],
+      "normalized_sha256": "a777e3b991273593a7d5e7a698c832d01bb2ece6a64fc3f614367895e04b237a"
+    },
+    {
+      "source": "S",
+      "start": 2493,
+      "end": 2508,
+      "tokens": 240,
+      "reason": "Verify boundary between the survey update and recurring legal questions, contrasting state access, publication, confidence, disclosure, financial and consumer examples.",
+      "pdf_page": 44,
+      "page_lines": [
+        2,
+        17
+      ],
+      "normalized_sha256": "a9d7eef6950a8cffc162a57f1169ab33caaddc01c078351cedc95c266dabe178"
+    },
+    {
+      "source": "S",
+      "start": 2991,
+      "end": 3002,
+      "tokens": 144,
+      "reason": "Verify boundary between the survey update and recurring legal questions, contrasting state access, publication, confidence, disclosure, financial and consumer examples.",
+      "pdf_page": 57,
+      "page_lines": [
+        5,
+        16
+      ],
+      "normalized_sha256": "679e8c2196e3026d4311aefd3c9b616ed549fc16c77121ec492f88a1ea179439"
+    },
+    {
+      "source": "S",
+      "start": 4038,
+      "end": 4051,
+      "tokens": 202,
+      "reason": "Verify boundary between the survey update and recurring legal questions, contrasting state access, publication, confidence, disclosure, financial and consumer examples.",
+      "pdf_page": 80,
+      "page_lines": [
+        9,
+        22
+      ],
+      "normalized_sha256": "5dfe9ddfb412c15276b0f9bd6e7bdebbd9fa7a1ebe4f0ba86038e7eb131f2afd"
+    },
+    {
+      "source": "S",
+      "start": 4687,
+      "end": 4711,
+      "tokens": 284,
+      "reason": "Verify boundary between the survey update and recurring legal questions, contrasting state access, publication, confidence, disclosure, financial and consumer examples.",
+      "pdf_page": 96,
+      "page_lines": [
+        1,
+        25
+      ],
+      "normalized_sha256": "a074136af57d1270e9439014aaef6d3dbf9f8d6459a826cb24f8a7bc2282218f"
+    },
+    {
+      "source": "S",
+      "start": 5245,
+      "end": 5261,
+      "tokens": 248,
+      "reason": "Verify boundary between the survey update and recurring legal questions, contrasting state access, publication, confidence, disclosure, financial and consumer examples.",
+      "pdf_page": 109,
+      "page_lines": [
+        1,
+        17
+      ],
+      "normalized_sha256": "4ac51698495a9bcebd8aa50594a8c16b8a0c5ca979ef8c3adf49b4abc1152ef2"
+    },
+    {
+      "source": "S",
+      "start": 5647,
+      "end": 5662,
+      "tokens": 250,
+      "reason": "Verify boundary between the survey update and recurring legal questions, contrasting state access, publication, confidence, disclosure, financial and consumer examples.",
+      "pdf_page": 121,
+      "page_lines": [
+        2,
+        17
+      ],
+      "normalized_sha256": "e768b4dd52a37bcc367fe12072224b1955c3f5675dc7a56499c4257337fa29ff"
+    },
+    {
+      "source": "S",
+      "start": 6860,
+      "end": 6878,
+      "tokens": 297,
+      "reason": "Verify boundary between the survey update and recurring legal questions, contrasting state access, publication, confidence, disclosure, financial and consumer examples.",
+      "pdf_page": 148,
+      "page_lines": [
+        1,
+        19
+      ],
+      "normalized_sha256": "46972dbbb6f68573b7e2a72654307a742ec43998d81273bdf37a7c43ca07abad"
+    },
+    {
+      "source": "S",
+      "start": 7381,
+      "end": 7394,
+      "tokens": 175,
+      "reason": "Verify boundary between the survey update and recurring legal questions, contrasting state access, publication, confidence, disclosure, financial and consumer examples.",
+      "pdf_page": 161,
+      "page_lines": [
+        11,
+        24
+      ],
+      "normalized_sha256": "65fd9ca44cfc29e50e2248fe43c9e43c2b60647ad6b28c5a7034fce0ce7c8306"
+    },
+    {
+      "source": "S",
+      "start": 8494,
+      "end": 8508,
+      "tokens": 250,
+      "reason": "Verify boundary between the survey update and recurring legal questions, contrasting state access, publication, confidence, disclosure, financial and consumer examples.",
+      "pdf_page": 187,
+      "page_lines": [
+        1,
+        15
+      ],
+      "normalized_sha256": "57e58406eee01d89888dc95e147507671eef99e4174df97eaf6af841acb0991a"
+    },
+    {
+      "source": "S",
+      "start": 11756,
+      "end": 11777,
+      "tokens": 388,
+      "reason": "Trace safeguards, student records and subsequent uses, the public employer comparison and the historical chronology of transfers.",
+      "pdf_page": 239,
+      "page_lines": [
+        1,
+        22
+      ],
+      "normalized_sha256": "490551bbd395ff6c5f9911eceff35f1706eb45c0168ea2bb37663bc4778a9f2d"
+    },
+    {
+      "source": "S",
+      "start": 12173,
+      "end": 12199,
+      "tokens": 385,
+      "reason": "Trace safeguards, student records and subsequent uses, the public employer comparison and the historical chronology of transfers.",
+      "pdf_page": 249,
+      "page_lines": [
+        1,
+        27
+      ],
+      "normalized_sha256": "c67ba6a88fe4121950160eeee1aee393440c4e01dc66b71e17cb3132667f65f9"
+    },
+    {
+      "source": "S",
+      "start": 12200,
+      "end": 12236,
+      "tokens": 652,
+      "reason": "Trace safeguards, student records and subsequent uses, the public employer comparison and the historical chronology of transfers.",
+      "pdf_page": 250,
+      "page_lines": [
+        1,
+        37
+      ],
+      "normalized_sha256": "831a1652b8290f58b5b3edc39da10467a48f63032918ec02e7637f797000b9ef"
+    },
+    {
+      "source": "S",
+      "start": 12237,
+      "end": 12269,
+      "tokens": 590,
+      "reason": "Trace safeguards, student records and subsequent uses, the public employer comparison and the historical chronology of transfers.",
+      "pdf_page": 251,
+      "page_lines": [
+        1,
+        33
+      ],
+      "normalized_sha256": "7e65286612e7064df19f0583d2b322f0cc6d43482b4859c83b7db62fe96db194"
+    },
+    {
+      "source": "S",
+      "start": 12424,
+      "end": 12444,
+      "tokens": 398,
+      "reason": "Trace safeguards, student records and subsequent uses, the public employer comparison and the historical chronology of transfers.",
+      "pdf_page": 256,
+      "page_lines": [
+        2,
+        22
+      ],
+      "normalized_sha256": "60ffed3a42347e6f5b61a01b6b9173c26228e96cfb86e3d591075eb910aa936a"
+    },
+    {
+      "source": "S",
+      "start": 13233,
+      "end": 13251,
+      "tokens": 341,
+      "reason": "Trace safeguards, student records and subsequent uses, the public employer comparison and the historical chronology of transfers.",
+      "pdf_page": 278,
+      "page_lines": [
+        1,
+        19
+      ],
+      "normalized_sha256": "7d1a5a51821fc414f8a77ab4f3808e1cbb25e5e021c2e425d74d17ebe5ea7a31"
+    },
+    {
+      "source": "S",
+      "start": 13802,
+      "end": 13824,
+      "tokens": 316,
+      "reason": "Trace safeguards, student records and subsequent uses, the public employer comparison and the historical chronology of transfers.",
+      "pdf_page": 291,
+      "page_lines": [
+        1,
+        23
+      ],
+      "normalized_sha256": "deb8410c289e57e000a5e8292d0d6b2090397a1227a1cd86e74f73d98600a4c5"
+    },
+    {
+      "source": "S",
+      "start": 7331,
+      "end": 7352,
+      "tokens": 420,
+      "reason": "Check whether the school records case concerns a disclosure duty and whether employment standards depend on the employer rather than the device.",
+      "pdf_page": 160,
+      "page_lines": [
+        14,
+        35
+      ],
+      "normalized_sha256": "76479141c259a4f7ed13f7a5a869104c592e99f80222c6c278e802158ad41290"
+    },
+    {
+      "source": "S",
+      "start": 8474,
+      "end": 8493,
+      "tokens": 328,
+      "reason": "Check whether the school records case concerns a disclosure duty and whether employment standards depend on the employer rather than the device.",
+      "pdf_page": 186,
+      "page_lines": [
+        27,
+        46
+      ],
+      "normalized_sha256": "496e94917fbf5ee1c11789234e3d5500aa1b52a1f907afc86843dddaaecc8057"
+    },
+    {
+      "source": "S",
+      "start": 12270,
+      "end": 12277,
+      "tokens": 89,
+      "reason": "Check whether the school records case concerns a disclosure duty and whether employment standards depend on the employer rather than the device.",
+      "pdf_page": 251,
+      "page_lines": [
+        34,
+        41
+      ],
+      "normalized_sha256": "32232909f000c6d3987fdac790728e0d1602431c8b00617d10dff63686699e6b"
+    },
+    {
+      "source": "S",
+      "start": 12477,
+      "end": 12498,
+      "tokens": 366,
+      "reason": "Check whether the school records case concerns a disclosure duty and whether employment standards depend on the employer rather than the device.",
+      "pdf_page": 258,
+      "page_lines": [
+        1,
+        22
+      ],
+      "normalized_sha256": "cedf83c67322c1253136c36e67d82ebf75863dd84494024e5ccdfba45b53652b"
+    },
+    {
+      "source": "S",
+      "start": 12516,
+      "end": 12537,
+      "tokens": 339,
+      "reason": "Check whether the school records case concerns a disclosure duty and whether employment standards depend on the employer rather than the device.",
+      "pdf_page": 259,
+      "page_lines": [
+        2,
+        23
+      ],
+      "normalized_sha256": "75bafd6d0d78067468f6482c19512a5ec7b2651c44d274d3797391630246a222"
+    },
+    {
+      "source": "S",
+      "start": 12549,
+      "end": 12570,
+      "tokens": 373,
+      "reason": "Locate the employment comparison within its actual chapter. Verify the operational setting and limits in Quon.",
+      "pdf_page": 261,
+      "page_lines": [
+        1,
+        22
+      ],
+      "normalized_sha256": "de53cc0527fc4e3a3165fc486e7318e7d8883b30ca2c1502aa466e331d4ead7e"
+    },
+    {
+      "source": "S",
+      "start": 12576,
+      "end": 12595,
+      "tokens": 362,
+      "reason": "Locate the employment comparison within its actual chapter. Verify the operational setting and limits in Quon.",
+      "pdf_page": 262,
+      "page_lines": [
+        3,
+        22
+      ],
+      "normalized_sha256": "5bdb295809c374b88d2097de27a7f9fd7c250139a3dda912eeaf469bbe7f8db3"
+    },
+    {
+      "source": "S",
+      "start": 12613,
+      "end": 12629,
+      "tokens": 264,
+      "reason": "Locate the employment comparison within its actual chapter. Verify the operational setting and limits in Quon.",
+      "pdf_page": 263,
+      "page_lines": [
+        1,
+        17
+      ],
+      "normalized_sha256": "b6b3396743bbaf9a61005223462762f3cb925ef3c7e7babe9b5f0d000064ed22"
+    },
+    {
+      "source": "F",
+      "start": 386,
+      "end": 400,
+      "tokens": 254,
+      "reason": "Compare professional risk with doctrinal analysis and verify how professional custom becomes evidence, including historical attempts that did not succeed.",
+      "pdf_page": 17,
+      "page_lines": [
+        3,
+        17
+      ],
+      "normalized_sha256": "b1f120c50194b821f8ac0c0cf770e8dd6f58fd48a53dd232e5b00aaacd2b08c6"
+    },
+    {
+      "source": "F",
+      "start": 1793,
+      "end": 1806,
+      "tokens": 237,
+      "reason": "Compare professional risk with doctrinal analysis and verify how professional custom becomes evidence, including historical attempts that did not succeed.",
+      "pdf_page": 53,
+      "page_lines": [
+        3,
+        16
+      ],
+      "normalized_sha256": "20f6916d3fcbbbd94b268d8b5436e6ca38cfe1a52b78607405d8160765236292"
+    },
+    {
+      "source": "F",
+      "start": 2418,
+      "end": 2433,
+      "tokens": 272,
+      "reason": "Compare professional risk with doctrinal analysis and verify how professional custom becomes evidence, including historical attempts that did not succeed.",
+      "pdf_page": 69,
+      "page_lines": [
+        11,
+        26
+      ],
+      "normalized_sha256": "a124f7f4723cfb600e578d8e556a1c7338ae461b1a3e22ae79d183b683c502e5"
+    },
+    {
+      "source": "F",
+      "start": 3120,
+      "end": 3135,
+      "tokens": 248,
+      "reason": "Compare professional risk with doctrinal analysis and verify how professional custom becomes evidence, including historical attempts that did not succeed.",
+      "pdf_page": 87,
+      "page_lines": [
+        1,
+        16
+      ],
+      "normalized_sha256": "e911a8c28340f094f391f646c35d5a3a4f3236592997914924c6e1061fb18fa1"
+    },
+    {
+      "source": "F",
+      "start": 4001,
+      "end": 4018,
+      "tokens": 312,
+      "reason": "Compare professional risk with doctrinal analysis and verify how professional custom becomes evidence, including historical attempts that did not succeed.",
+      "pdf_page": 109,
+      "page_lines": [
+        5,
+        22
+      ],
+      "normalized_sha256": "7c91fc5071ed11ee99f7ad66c4c1ae286bfca146c699b538ec13adafb3f1c66f"
+    },
+    {
+      "source": "F",
+      "start": 4409,
+      "end": 4426,
+      "tokens": 315,
+      "reason": "Compare professional risk with doctrinal analysis and verify how professional custom becomes evidence, including historical attempts that did not succeed.",
+      "pdf_page": 120,
+      "page_lines": [
+        4,
+        21
+      ],
+      "normalized_sha256": "e43fdf413061e82bbee5efdc04a5149139c02add4ce9fc5680eec539839e57d3"
+    },
+    {
+      "source": "F",
+      "start": 5287,
+      "end": 5303,
+      "tokens": 283,
+      "reason": "Compare professional risk with doctrinal analysis and verify how professional custom becomes evidence, including historical attempts that did not succeed.",
+      "pdf_page": 142,
+      "page_lines": [
+        4,
+        20
+      ],
+      "normalized_sha256": "374739cfd35f86e0cef41190d9308cd970812832ade859a9476fac3a2287fb78"
+    },
+    {
+      "source": "F",
+      "start": 5798,
+      "end": 5815,
+      "tokens": 298,
+      "reason": "Compare professional risk with doctrinal analysis and verify how professional custom becomes evidence, including historical attempts that did not succeed.",
+      "pdf_page": 155,
+      "page_lines": [
+        1,
+        18
+      ],
+      "normalized_sha256": "2166e85ca61a9a1e6ac8f09cf93a889885f577d437da50d0c981603332ebebc0"
+    },
+    {
+      "source": "F",
+      "start": 1347,
+      "end": 1362,
+      "tokens": 264,
+      "reason": "Verify the appendices as worked practical limits, distinct international tests and circumstances that can change a use assessment.",
+      "pdf_page": 41,
+      "page_lines": [
+        12,
+        27
+      ],
+      "normalized_sha256": "32ebc76c97a164581da6387a00f4fa253f7c20c89f1ab0a2fc8f11499292a2bf"
+    },
+    {
+      "source": "F",
+      "start": 6657,
+      "end": 6673,
+      "tokens": 297,
+      "reason": "Verify the appendices as worked practical limits, distinct international tests and circumstances that can change a use assessment.",
+      "pdf_page": 177,
+      "page_lines": [
+        6,
+        22
+      ],
+      "normalized_sha256": "16472409df99a7fee019994a1edb60165d16b9100cd6346abea69bd6c659a6de"
+    },
+    {
+      "source": "F",
+      "start": 6783,
+      "end": 6799,
+      "tokens": 307,
+      "reason": "Verify the appendices as worked practical limits, distinct international tests and circumstances that can change a use assessment.",
+      "pdf_page": 180,
+      "page_lines": [
+        5,
+        21
+      ],
+      "normalized_sha256": "ff3f4aeabb06b79cf66da0afc46b544403fb797861b6d1e46a33ce28713cb12e"
+    },
+    {
+      "source": "F",
+      "start": 7377,
+      "end": 7392,
+      "tokens": 268,
+      "reason": "Verify the appendices as worked practical limits, distinct international tests and circumstances that can change a use assessment.",
+      "pdf_page": 195,
+      "page_lines": [
+        9,
+        24
+      ],
+      "normalized_sha256": "19a48e8b49c2a037fc4a7cb8166bc8ab36d4be47a9bff97a6ba903b7a6a94438"
+    },
+    {
+      "source": "F",
+      "start": 7487,
+      "end": 7499,
+      "tokens": 207,
+      "reason": "Verify the appendices as worked practical limits, distinct international tests and circumstances that can change a use assessment.",
+      "pdf_page": 198,
+      "page_lines": [
+        3,
+        15
+      ],
+      "normalized_sha256": "9ba6f303cf3c24acac5f3d7668153b41b621504222cf9c7e56bd471dd4ecf94d"
+    },
+    {
+      "source": "F",
+      "start": 7551,
+      "end": 7561,
+      "tokens": 149,
+      "reason": "Verify the appendices as worked practical limits, distinct international tests and circumstances that can change a use assessment.",
+      "pdf_page": 201,
+      "page_lines": [
+        2,
+        12
+      ],
+      "normalized_sha256": "8067fb896d2bf042352fc69f1213ace324aebf716a5a414c466fa86b1755ab57"
+    },
+    {
+      "source": "F",
+      "start": 7696,
+      "end": 7709,
+      "tokens": 211,
+      "reason": "Verify the appendices as worked practical limits, distinct international tests and circumstances that can change a use assessment.",
+      "pdf_page": 205,
+      "page_lines": [
+        9,
+        22
+      ],
+      "normalized_sha256": "d32242cf68645adad74c04136686a1d4fd396c1231297085a402861143d29168"
+    },
+    {
+      "source": "F",
+      "start": 8009,
+      "end": 8026,
+      "tokens": 301,
+      "reason": "Verify the appendices as worked practical limits, distinct international tests and circumstances that can change a use assessment.",
+      "pdf_page": 214,
+      "page_lines": [
+        4,
+        21
+      ],
+      "normalized_sha256": "6e56826353cf61580f913b1fa258ae7a2e16f0b24ccbe064fa97984a959cf38f"
+    },
+    {
+      "source": "F",
+      "start": 8147,
+      "end": 8172,
+      "tokens": 422,
+      "reason": "Verify the appendices as worked practical limits, distinct international tests and circumstances that can change a use assessment.",
+      "pdf_page": 218,
+      "page_lines": [
+        1,
+        26
+      ],
+      "normalized_sha256": "89969ebd8acbdcf8fab211a88fbc9e1a015dc70bb30a4e50f0a278154455514f"
+    },
+    {
+      "source": "F",
+      "start": 8253,
+      "end": 8276,
+      "tokens": 392,
+      "reason": "Verify the appendices as worked practical limits, distinct international tests and circumstances that can change a use assessment.",
+      "pdf_page": 221,
+      "page_lines": [
+        1,
+        24
+      ],
+      "normalized_sha256": "c0f67592d90d4afcc62c4382f56ccc350550ca7c4a959d4185930b7b89fd8d9b"
+    },
+    {
+      "source": "V",
+      "start": 2440,
+      "end": 2460,
+      "tokens": 362,
+      "reason": "Verify the outsider’s position against user and designer.",
+      "pdf_page": 54,
+      "page_lines": [
+        12,
+        32
+      ],
+      "normalized_sha256": "c1a1df985c39e764220b9192fa50baac4c4ee9f3ffb79cc34fa37f822a635ea5"
+    },
+    {
+      "source": "V",
+      "start": 2475,
+      "end": 2482,
+      "tokens": 106,
+      "reason": "Verify the outsider’s position against user and designer.",
+      "pdf_page": 55,
+      "page_lines": [
+        1,
+        8
+      ],
+      "normalized_sha256": "dd39539906187ffb45c72a359ed0552c4db3c1cd11d3110e99992b515bdba5e8"
+    },
+    {
+      "source": "R",
+      "start": 35,
+      "end": 56,
+      "tokens": 77,
+      "reason": "Distinguish the top-level chapters, their subdivisions and what belongs to the supporting apparatus.",
+      "pdf_page": 8,
+      "page_lines": [
+        1,
+        22
+      ],
+      "normalized_sha256": "4d16e2f28cf35c9b1a8bafcb67c59ad29615349ab53080bc64e75bb7022fc2f6"
+    },
+    {
+      "source": "X",
+      "start": 72,
+      "end": 149,
+      "tokens": 198,
+      "reason": "Distinguish the top-level chapters, their subdivisions and what belongs to the supporting apparatus.",
+      "pdf_page": 8,
+      "page_lines": [
+        1,
+        78
+      ],
+      "normalized_sha256": "2ffddedb16c41ddc2a220fadb525099def58a4e8e898f40c72ceffb3ee757f8d"
+    },
+    {
+      "source": "X",
+      "start": 150,
+      "end": 198,
+      "tokens": 133,
+      "reason": "Distinguish the top-level chapters, their subdivisions and what belongs to the supporting apparatus.",
+      "pdf_page": 9,
+      "page_lines": [
+        1,
+        49
+      ],
+      "normalized_sha256": "ab657ee37b256e9fd7c709c6ada997dca26b7f2e2b49360be29f1770b6f17954"
+    },
+    {
+      "source": "Y",
+      "start": 32,
+      "end": 56,
+      "tokens": 87,
+      "reason": "Distinguish the top-level chapters, their subdivisions and what belongs to the supporting apparatus.",
+      "pdf_page": 8,
+      "page_lines": [
+        1,
+        25
+      ],
+      "normalized_sha256": "f75b54399a252b84422876d6551a894cf1d58fc08c7c347339a04e48e99c6372"
+    },
+    {
+      "source": "L",
+      "start": 29,
+      "end": 81,
+      "tokens": 163,
+      "reason": "Distinguish the top-level chapters, their subdivisions and what belongs to the supporting apparatus.",
+      "pdf_page": 6,
+      "page_lines": [
+        1,
+        53
+      ],
+      "normalized_sha256": "481a591bb63529da534eb8bf4444a21bc736a3c865bae11816348774ff55e750"
+    },
+    {
+      "source": "L",
+      "start": 82,
+      "end": 94,
+      "tokens": 24,
+      "reason": "Distinguish the top-level chapters, their subdivisions and what belongs to the supporting apparatus.",
+      "pdf_page": 7,
+      "page_lines": [
+        1,
+        13
+      ],
+      "normalized_sha256": "ca16e033d58e325a4a7a6dcf16f59cae6b38590d4a12ae659f06f8ff04a4ca87"
+    },
+    {
+      "source": "R",
+      "start": 221,
+      "end": 236,
+      "tokens": 231,
+      "reason": "Identify specific alternatives to automation in each domain, the cost objection and the author’s argument for institutions of expertise.",
+      "pdf_page": 16,
+      "page_lines": [
+        2,
+        17
+      ],
+      "normalized_sha256": "4fc6cba854e5b7273e2f9dbf969b6c4d926f7a175d6716b4c174662eefe3fa2a"
+    },
+    {
+      "source": "R",
+      "start": 1715,
+      "end": 1730,
+      "tokens": 244,
+      "reason": "Identify specific alternatives to automation in each domain, the cost objection and the author’s argument for institutions of expertise.",
+      "pdf_page": 56,
+      "page_lines": [
+        11,
+        26
+      ],
+      "normalized_sha256": "6bc059b4142e5b95e8c65d766b7f8e5785058b4e4c2608c2a5bafe1163ed9e31"
+    },
+    {
+      "source": "R",
+      "start": 2547,
+      "end": 2563,
+      "tokens": 276,
+      "reason": "Identify specific alternatives to automation in each domain, the cost objection and the author’s argument for institutions of expertise.",
+      "pdf_page": 79,
+      "page_lines": [
+        6,
+        22
+      ],
+      "normalized_sha256": "222a8226c0280f4856074e62f99bf8834116cf8bc6c4507d53e5a75b06e28c0c"
+    },
+    {
+      "source": "R",
+      "start": 2787,
+      "end": 2803,
+      "tokens": 272,
+      "reason": "Identify specific alternatives to automation in each domain, the cost objection and the author’s argument for institutions of expertise.",
+      "pdf_page": 85,
+      "page_lines": [
+        17,
+        33
+      ],
+      "normalized_sha256": "91a75bc79a05225a6d8596944febbd362e9e15952b3d0a907ab2b28b7eaeec2c"
+    },
+    {
+      "source": "R",
+      "start": 3606,
+      "end": 3621,
+      "tokens": 263,
+      "reason": "Identify specific alternatives to automation in each domain, the cost objection and the author’s argument for institutions of expertise.",
+      "pdf_page": 107,
+      "page_lines": [
+        6,
+        21
+      ],
+      "normalized_sha256": "2e7c17589107054ac00573936ee9932062eb78731e16020a6a5ab12b7babf594"
+    },
+    {
+      "source": "R",
+      "start": 4679,
+      "end": 4699,
+      "tokens": 336,
+      "reason": "Identify specific alternatives to automation in each domain, the cost objection and the author’s argument for institutions of expertise.",
+      "pdf_page": 136,
+      "page_lines": [
+        3,
+        23
+      ],
+      "normalized_sha256": "16ff7b0b2d976c076e7086ecfe15af972e6468d847c35de376ecd1c572443b34"
+    },
+    {
+      "source": "R",
+      "start": 5869,
+      "end": 5885,
+      "tokens": 263,
+      "reason": "Identify specific alternatives to automation in each domain, the cost objection and the author’s argument for institutions of expertise.",
+      "pdf_page": 168,
+      "page_lines": [
+        6,
+        22
+      ],
+      "normalized_sha256": "1e7ec7a9bc0ae2ade52d0e5246187c50bcac342d2811d2e8b6efdbd6b121397a"
+    },
+    {
+      "source": "R",
+      "start": 6606,
+      "end": 6621,
+      "tokens": 273,
+      "reason": "Identify specific alternatives to automation in each domain, the cost objection and the author’s argument for institutions of expertise.",
+      "pdf_page": 188,
+      "page_lines": [
+        5,
+        20
+      ],
+      "normalized_sha256": "b56f882d5f1e07e63432c9c53ea903b9c47e0284b19e4ec62417d68c484f3b29"
+    },
+    {
+      "source": "R",
+      "start": 6986,
+      "end": 7004,
+      "tokens": 301,
+      "reason": "Identify specific alternatives to automation in each domain, the cost objection and the author’s argument for institutions of expertise.",
+      "pdf_page": 198,
+      "page_lines": [
+        3,
+        21
+      ],
+      "normalized_sha256": "f325ff557cb52e847d890e2eada4c685a0124a2c9e4e903a467ae23d49370d1e"
+    },
+    {
+      "source": "R",
+      "start": 7607,
+      "end": 7623,
+      "tokens": 294,
+      "reason": "Identify specific alternatives to automation in each domain, the cost objection and the author’s argument for institutions of expertise.",
+      "pdf_page": 215,
+      "page_lines": [
+        5,
+        21
+      ],
+      "normalized_sha256": "bca6143e70d0e209a7416ad79cbec1c1e9666ee76abc4c6fa495b03b8a55145c"
+    },
+    {
+      "source": "R",
+      "start": 8529,
+      "end": 8545,
+      "tokens": 277,
+      "reason": "Identify specific alternatives to automation in each domain, the cost objection and the author’s argument for institutions of expertise.",
+      "pdf_page": 239,
+      "page_lines": [
+        6,
+        22
+      ],
+      "normalized_sha256": "b2f982d9bd7b869eac22de7b7e5f02631e233244740171a5bfb6d95dc708d77d"
+    },
+    {
+      "source": "R",
+      "start": 1731,
+      "end": 1740,
+      "tokens": 157,
+      "reason": "Look for a specific example of acting for the wrong client and of shifting governance, then test the limits of professionalization.",
+      "pdf_page": 56,
+      "page_lines": [
+        27,
+        36
+      ],
+      "normalized_sha256": "e5535054c8044507b5a1ae9091a3e81385bac4b24f6f62df1e4dadadd963b246"
+    },
+    {
+      "source": "R",
+      "start": 1742,
+      "end": 1761,
+      "tokens": 314,
+      "reason": "Look for a specific example of acting for the wrong client and of shifting governance, then test the limits of professionalization.",
+      "pdf_page": 57,
+      "page_lines": [
+        2,
+        21
+      ],
+      "normalized_sha256": "af0f8fa0b2dae13b21ece37862f9aea4fcae3c7bde328d93f497411eb07abc45"
+    },
+    {
+      "source": "R",
+      "start": 2804,
+      "end": 2809,
+      "tokens": 106,
+      "reason": "Look for a specific example of acting for the wrong client and of shifting governance, then test the limits of professionalization.",
+      "pdf_page": 85,
+      "page_lines": [
+        34,
+        39
+      ],
+      "normalized_sha256": "142b6679a1149573b078a7200fae5176975aa0e1351f5b87df67e66dbb65e54f"
+    },
+    {
+      "source": "R",
+      "start": 2810,
+      "end": 2820,
+      "tokens": 114,
+      "reason": "Look for a specific example of acting for the wrong client and of shifting governance, then test the limits of professionalization.",
+      "pdf_page": 86,
+      "page_lines": [
+        1,
+        11
+      ],
+      "normalized_sha256": "603e66b22fb6d63ab7da282ee63f48bdbc7089f4999a9c225a63b78df18a100f"
+    },
+    {
+      "source": "R",
+      "start": 3622,
+      "end": 3635,
+      "tokens": 239,
+      "reason": "Look for a specific example of acting for the wrong client and of shifting governance, then test the limits of professionalization.",
+      "pdf_page": 107,
+      "page_lines": [
+        22,
+        35
+      ],
+      "normalized_sha256": "6fe359a3695efd31528d7704d637776fc17e876269051f2b0334a18aa287fc8f"
+    },
+    {
+      "source": "R",
+      "start": 6586,
+      "end": 6601,
+      "tokens": 278,
+      "reason": "Look for a specific example of acting for the wrong client and of shifting governance, then test the limits of professionalization.",
+      "pdf_page": 187,
+      "page_lines": [
+        24,
+        39
+      ],
+      "normalized_sha256": "d8f1184b327eb9f11cb16d4f7118f35acf2daac7263e3ac3e60bf0db924430f8"
+    },
+    {
+      "source": "R",
+      "start": 8546,
+      "end": 8560,
+      "tokens": 223,
+      "reason": "Look for a specific example of acting for the wrong client and of shifting governance, then test the limits of professionalization.",
+      "pdf_page": 239,
+      "page_lines": [
+        23,
+        37
+      ],
+      "normalized_sha256": "11f1dcbee81df4f50549a47e13ac465904fa4330aab1a2ac151bd252c27c4430"
+    },
+    {
+      "source": "R",
+      "start": 8601,
+      "end": 8615,
+      "tokens": 246,
+      "reason": "Look for a specific example of acting for the wrong client and of shifting governance, then test the limits of professionalization.",
+      "pdf_page": 241,
+      "page_lines": [
+        3,
+        17
+      ],
+      "normalized_sha256": "8d2bc6cf58e489c5d0f34426125bd60f55bc69dc511c770db52bded849f39d0a"
+    },
+    {
+      "source": "R",
+      "start": 1449,
+      "end": 1476,
+      "tokens": 491,
+      "reason": "Resolve the competing attributions of the four horsemen and check whose interests a scheduling algorithm can accommodate.",
+      "pdf_page": 49,
+      "page_lines": [
+        10,
+        37
+      ],
+      "normalized_sha256": "2dd4a03e501af81a537c40db2e8f620703fa5b054d0edaaa167a1193e46a736e"
+    },
+    {
+      "source": "R",
+      "start": 1477,
+      "end": 1510,
+      "tokens": 516,
+      "reason": "Resolve the competing attributions of the four horsemen and check whose interests a scheduling algorithm can accommodate.",
+      "pdf_page": 50,
+      "page_lines": [
+        1,
+        34
+      ],
+      "normalized_sha256": "f3133c20b3ba63ef680ba4a6b969e9ad733a53150d13eb2daad7213688e7227e"
+    },
+    {
+      "source": "R",
+      "start": 1514,
+      "end": 1542,
+      "tokens": 431,
+      "reason": "Resolve the competing attributions of the four horsemen and check whose interests a scheduling algorithm can accommodate.",
+      "pdf_page": 51,
+      "page_lines": [
+        1,
+        29
+      ],
+      "normalized_sha256": "d33dafd531485877d75380d8ef6a755c4d6c2961426b4e4d2c4f63dab9225fa2"
+    },
+    {
+      "source": "R",
+      "start": 1554,
+      "end": 1567,
+      "tokens": 198,
+      "reason": "Resolve the competing attributions of the four horsemen and check whose interests a scheduling algorithm can accommodate.",
+      "pdf_page": 52,
+      "page_lines": [
+        2,
+        15
+      ],
+      "normalized_sha256": "212ef0cbb233b63ef4583cc4144f9b59fb99be0d89f6443c429b441e8250e732"
+    },
+    {
+      "source": "R",
+      "start": 6602,
+      "end": 6605,
+      "tokens": 29,
+      "reason": "Resolve the competing attributions of the four horsemen and check whose interests a scheduling algorithm can accommodate.",
+      "pdf_page": 188,
+      "page_lines": [
+        1,
+        4
+      ],
+      "normalized_sha256": "037f9cd130936662f990a8a65d2b98f74defd6ab30ac9f132765aef3654a9515"
+    },
+    {
+      "source": "X",
+      "start": 280,
+      "end": 292,
+      "tokens": 235,
+      "reason": "Trace the incentive mechanism and counterexample in each branch of the neutrality proposal, preserving the author’s qualifications about practical alternatives.",
+      "pdf_page": 12,
+      "page_lines": [
+        6,
+        18
+      ],
+      "normalized_sha256": "27372a051579614a9dd69d74d87c5b9efa10da8bf0fcb92b636bd24a370558fe"
+    },
+    {
+      "source": "X",
+      "start": 1238,
+      "end": 1252,
+      "tokens": 277,
+      "reason": "Trace the incentive mechanism and counterexample in each branch of the neutrality proposal, preserving the author’s qualifications about practical alternatives.",
+      "pdf_page": 34,
+      "page_lines": [
+        6,
+        20
+      ],
+      "normalized_sha256": "6575f0b2549583ffc105014b1d901def839a464329fefe054f50f63201dd2d57"
+    },
+    {
+      "source": "X",
+      "start": 2181,
+      "end": 2193,
+      "tokens": 252,
+      "reason": "Trace the incentive mechanism and counterexample in each branch of the neutrality proposal, preserving the author’s qualifications about practical alternatives.",
+      "pdf_page": 56,
+      "page_lines": [
+        8,
+        20
+      ],
+      "normalized_sha256": "3910d52f1135adec03ca43075a6f3bff18d2f866cf146fc46510a6b9d812edea"
+    },
+    {
+      "source": "X",
+      "start": 2682,
+      "end": 2697,
+      "tokens": 319,
+      "reason": "Trace the incentive mechanism and counterexample in each branch of the neutrality proposal, preserving the author’s qualifications about practical alternatives.",
+      "pdf_page": 68,
+      "page_lines": [
+        6,
+        21
+      ],
+      "normalized_sha256": "6282cffac27704d5a7a2950e2edf2319495e18a9e4939a0084b96ebd40eba65e"
+    },
+    {
+      "source": "X",
+      "start": 3130,
+      "end": 3143,
+      "tokens": 271,
+      "reason": "Trace the incentive mechanism and counterexample in each branch of the neutrality proposal, preserving the author’s qualifications about practical alternatives.",
+      "pdf_page": 78,
+      "page_lines": [
+        1,
+        14
+      ],
+      "normalized_sha256": "bf49867941109260c84d65f39d404f9bf920297efb8e4135c172f3a44f7cc439"
+    },
+    {
+      "source": "X",
+      "start": 3822,
+      "end": 3838,
+      "tokens": 321,
+      "reason": "Trace the incentive mechanism and counterexample in each branch of the neutrality proposal, preserving the author’s qualifications about practical alternatives.",
+      "pdf_page": 94,
+      "page_lines": [
+        5,
+        21
+      ],
+      "normalized_sha256": "ddd1cb7356fe3ab377627eb277d8efc96acba66909d8f4130b8622cda174a532"
+    },
+    {
+      "source": "X",
+      "start": 4353,
+      "end": 4369,
+      "tokens": 40,
+      "reason": "Trace the incentive mechanism and counterexample in each branch of the neutrality proposal, preserving the author’s qualifications about practical alternatives.",
+      "pdf_page": 107,
+      "page_lines": [
+        10,
+        26
+      ],
+      "normalized_sha256": "19b1eab1e3563bbeabaa2e6c094aece716dcd405cc2ab632cd6102aabb295343"
+    },
+    {
+      "source": "X",
+      "start": 4625,
+      "end": 4640,
+      "tokens": 315,
+      "reason": "Trace the incentive mechanism and counterexample in each branch of the neutrality proposal, preserving the author’s qualifications about practical alternatives.",
+      "pdf_page": 113,
+      "page_lines": [
+        2,
+        17
+      ],
+      "normalized_sha256": "af236ef77add791810e279eae788627edf314365ff2f9847f7f6e690ce090558"
+    },
+    {
+      "source": "X",
+      "start": 5134,
+      "end": 5149,
+      "tokens": 313,
+      "reason": "Trace the incentive mechanism and counterexample in each branch of the neutrality proposal, preserving the author’s qualifications about practical alternatives.",
+      "pdf_page": 125,
+      "page_lines": [
+        4,
+        19
+      ],
+      "normalized_sha256": "3743969be506e9344806f07d4670ae4cb401ea3d6b75c23a33322a92b0e56188"
+    },
+    {
+      "source": "X",
+      "start": 5709,
+      "end": 5727,
+      "tokens": 310,
+      "reason": "Trace the incentive mechanism and counterexample in each branch of the neutrality proposal, preserving the author’s qualifications about practical alternatives.",
+      "pdf_page": 138,
+      "page_lines": [
+        2,
+        20
+      ],
+      "normalized_sha256": "7e9aa05906ef1651cb56031bb9502dbdb4f290d5c849d9f7287ef10b3d2b7fda"
+    },
+    {
+      "source": "X",
+      "start": 6253,
+      "end": 6268,
+      "tokens": 321,
+      "reason": "Trace the incentive mechanism and counterexample in each branch of the neutrality proposal, preserving the author’s qualifications about practical alternatives.",
+      "pdf_page": 151,
+      "page_lines": [
+        2,
+        17
+      ],
+      "normalized_sha256": "b175f2fe2bca576251586e054c66a8b6a1f4c9c4cf30f7e54965aebb94e17201"
+    },
+    {
+      "source": "X",
+      "start": 2219,
+      "end": 2236,
+      "tokens": 366,
+      "reason": "Check how to operationalize the inventive comparator, the strongest countercase on deterrence and the cost of implementing a tax preference correction.",
+      "pdf_page": 57,
+      "page_lines": [
+        2,
+        19
+      ],
+      "normalized_sha256": "dc1effd143eb219560559e8206cd92962541e3996b8c781185d04cedf65a45ef"
+    },
+    {
+      "source": "X",
+      "start": 4641,
+      "end": 4665,
+      "tokens": 478,
+      "reason": "Check how to operationalize the inventive comparator, the strongest countercase on deterrence and the cost of implementing a tax preference correction.",
+      "pdf_page": 113,
+      "page_lines": [
+        18,
+        42
+      ],
+      "normalized_sha256": "9f124ad9abf14ab16a6d2594e9ff304396690dfcbb20b3249771c383896dcb15"
+    },
+    {
+      "source": "X",
+      "start": 4672,
+      "end": 4693,
+      "tokens": 432,
+      "reason": "Check how to operationalize the inventive comparator, the strongest countercase on deterrence and the cost of implementing a tax preference correction.",
+      "pdf_page": 114,
+      "page_lines": [
+        3,
+        24
+      ],
+      "normalized_sha256": "c3ece8fddc8c0f65da645669141753e9e31a3dfe12e683762548cbd4090090aa"
+    },
+    {
+      "source": "X",
+      "start": 5174,
+      "end": 5195,
+      "tokens": 400,
+      "reason": "Check how to operationalize the inventive comparator, the strongest countercase on deterrence and the cost of implementing a tax preference correction.",
+      "pdf_page": 126,
+      "page_lines": [
+        1,
+        22
+      ],
+      "normalized_sha256": "9bd73b740cc5f1076ad5e784b7a05a8219238efdb1a59125e1f3a6223e42ebdc"
+    },
+    {
+      "source": "X",
+      "start": 5849,
+      "end": 5868,
+      "tokens": 381,
+      "reason": "Check how to operationalize the inventive comparator, the strongest countercase on deterrence and the cost of implementing a tax preference correction.",
+      "pdf_page": 141,
+      "page_lines": [
+        10,
+        29
+      ],
+      "normalized_sha256": "71c5d47924cb004e2c2c915cabba23e34c0cc38f7f1cbbca2aacdededb95adbb"
+    },
+    {
+      "source": "X",
+      "start": 6298,
+      "end": 6315,
+      "tokens": 290,
+      "reason": "Check how to operationalize the inventive comparator, the strongest countercase on deterrence and the cost of implementing a tax preference correction.",
+      "pdf_page": 152,
+      "page_lines": [
+        3,
+        20
+      ],
+      "normalized_sha256": "9cb73a17c20b42f8fb37de9ce5e89a8dc6956a9f833a301cdad23db195093bfe"
+    },
+    {
+      "source": "Y",
+      "start": 306,
+      "end": 318,
+      "tokens": 232,
+      "reason": "Identify the interaction of identity, freedom, protection and lawlike rules across the argument, including nonsecret information and divergent functions of trust.",
+      "pdf_page": 16,
+      "page_lines": [
+        5,
+        17
+      ],
+      "normalized_sha256": "1554b073116e0d184e56165c59d83dca79071308374995928bfb9b042df16574"
+    },
+    {
+      "source": "Y",
+      "start": 768,
+      "end": 784,
+      "tokens": 251,
+      "reason": "Identify the interaction of identity, freedom, protection and lawlike rules across the argument, including nonsecret information and divergent functions of trust.",
+      "pdf_page": 31,
+      "page_lines": [
+        11,
+        27
+      ],
+      "normalized_sha256": "d6442daec18e525886df94555475748ae78f8c6c45287bd0f2e90de070cce24a"
+    },
+    {
+      "source": "Y",
+      "start": 1463,
+      "end": 1478,
+      "tokens": 279,
+      "reason": "Identify the interaction of identity, freedom, protection and lawlike rules across the argument, including nonsecret information and divergent functions of trust.",
+      "pdf_page": 49,
+      "page_lines": [
+        13,
+        28
+      ],
+      "normalized_sha256": "f5f1066b72fb57e61c23317a587a34fee085e398c30aac328dc58de2c87fd519"
+    },
+    {
+      "source": "Y",
+      "start": 2010,
+      "end": 2026,
+      "tokens": 323,
+      "reason": "Identify the interaction of identity, freedom, protection and lawlike rules across the argument, including nonsecret information and divergent functions of trust.",
+      "pdf_page": 63,
+      "page_lines": [
+        4,
+        20
+      ],
+      "normalized_sha256": "d400e2cde8301fe3658ea2b45034f9238c00792ad6261e2738a4029a36f7af0a"
+    },
+    {
+      "source": "Y",
+      "start": 2828,
+      "end": 2843,
+      "tokens": 284,
+      "reason": "Identify the interaction of identity, freedom, protection and lawlike rules across the argument, including nonsecret information and divergent functions of trust.",
+      "pdf_page": 84,
+      "page_lines": [
+        4,
+        19
+      ],
+      "normalized_sha256": "68ab0e7f54662668a0197e0d9e867b32bfd47fd5d1b3a57669c08ec823c3b368"
+    },
+    {
+      "source": "Y",
+      "start": 3306,
+      "end": 3322,
+      "tokens": 303,
+      "reason": "Identify the interaction of identity, freedom, protection and lawlike rules across the argument, including nonsecret information and divergent functions of trust.",
+      "pdf_page": 96,
+      "page_lines": [
+        6,
+        22
+      ],
+      "normalized_sha256": "85b95a69aed8dc501e8b1e737db0e05be28caa7a7d62268a17ceff2f9462241b"
+    },
+    {
+      "source": "Y",
+      "start": 4506,
+      "end": 4522,
+      "tokens": 314,
+      "reason": "Identify the interaction of identity, freedom, protection and lawlike rules across the argument, including nonsecret information and divergent functions of trust.",
+      "pdf_page": 127,
+      "page_lines": [
+        6,
+        22
+      ],
+      "normalized_sha256": "9c64f95df93e92bc0df3738181145a9254fb02c24220dff9d0fa33acb375d1ac"
+    },
+    {
+      "source": "Y",
+      "start": 5069,
+      "end": 5083,
+      "tokens": 270,
+      "reason": "Identify the interaction of identity, freedom, protection and lawlike rules across the argument, including nonsecret information and divergent functions of trust.",
+      "pdf_page": 142,
+      "page_lines": [
+        7,
+        21
+      ],
+      "normalized_sha256": "52f560717ff73340ddbbcaeabfcf7bf626ddadd8799c3cf62fa73478c7e54580"
+    },
+    {
+      "source": "Y",
+      "start": 6334,
+      "end": 6348,
+      "tokens": 286,
+      "reason": "Identify the interaction of identity, freedom, protection and lawlike rules across the argument, including nonsecret information and divergent functions of trust.",
+      "pdf_page": 174,
+      "page_lines": [
+        16,
+        30
+      ],
+      "normalized_sha256": "d14098d576a8bb259d3acf3e3c7eb0f70d91bd053757dd6db6ed758f99e9383d"
+    },
+    {
+      "source": "Y",
+      "start": 7078,
+      "end": 7094,
+      "tokens": 288,
+      "reason": "Identify the interaction of identity, freedom, protection and lawlike rules across the argument, including nonsecret information and divergent functions of trust.",
+      "pdf_page": 193,
+      "page_lines": [
+        3,
+        19
+      ],
+      "normalized_sha256": "434995287220360b1ad1913dd4f1041344e2bc49422d180ec2d98e42833e0da9"
+    },
+    {
+      "source": "Y",
+      "start": 8085,
+      "end": 8098,
+      "tokens": 254,
+      "reason": "Identify the interaction of identity, freedom, protection and lawlike rules across the argument, including nonsecret information and divergent functions of trust.",
+      "pdf_page": 219,
+      "page_lines": [
+        8,
+        21
+      ],
+      "normalized_sha256": "7326c73cc04c16d3eb7c399911c903b727eb725deb3410cbc6a3f5c8ca31f020"
+    },
+    {
+      "source": "Y",
+      "start": 3323,
+      "end": 3337,
+      "tokens": 264,
+      "reason": "Check the boundary between adaptation and justification in the author’s discussion of Nissenbaum and the situated consumer.",
+      "pdf_page": 96,
+      "page_lines": [
+        23,
+        37
+      ],
+      "normalized_sha256": "29f164143798f156093188d226189241ca4f3f48b04c34da7004124f1ee54584"
+    },
+    {
+      "source": "Y",
+      "start": 3341,
+      "end": 3357,
+      "tokens": 281,
+      "reason": "Check the boundary between adaptation and justification in the author’s discussion of Nissenbaum and the situated consumer.",
+      "pdf_page": 97,
+      "page_lines": [
+        1,
+        17
+      ],
+      "normalized_sha256": "040fa07ed3e01c6c02d0e79f8d5ba44edcf8805f35e30800429dc5c85d7f4372"
+    },
+    {
+      "source": "Y",
+      "start": 7115,
+      "end": 7133,
+      "tokens": 326,
+      "reason": "Check the boundary between adaptation and justification in the author’s discussion of Nissenbaum and the situated consumer.",
+      "pdf_page": 194,
+      "page_lines": [
+        2,
+        20
+      ],
+      "normalized_sha256": "de2a3b9cb348f65b65291ce9487b53cc87482a8d1301755227028e9c23aff7f5"
+    },
+    {
+      "source": "Y",
+      "start": 7156,
+      "end": 7172,
+      "tokens": 312,
+      "reason": "Check the boundary between adaptation and justification in the author’s discussion of Nissenbaum and the situated consumer.",
+      "pdf_page": 195,
+      "page_lines": [
+        3,
+        19
+      ],
+      "normalized_sha256": "9b7d8c379a6ef3ed7f68adfb9b5eed9892cd8174b4fe9e2507ed82dc00463aa2"
+    },
+    {
+      "source": "Y",
+      "start": 7968,
+      "end": 7982,
+      "tokens": 280,
+      "reason": "Check the boundary between adaptation and justification in the author’s discussion of Nissenbaum and the situated consumer.",
+      "pdf_page": 216,
+      "page_lines": [
+        4,
+        18
+      ],
+      "normalized_sha256": "5d422b38ebda520fd2533dc8aa5b4e7dd0ff8dbcee0d412992b53e7deca43689"
+    },
+    {
+      "source": "Y",
+      "start": 8014,
+      "end": 8031,
+      "tokens": 346,
+      "reason": "Check the boundary between adaptation and justification in the author’s discussion of Nissenbaum and the situated consumer.",
+      "pdf_page": 217,
+      "page_lines": [
+        17,
+        34
+      ],
+      "normalized_sha256": "a2328650b8e1e0d95baff5b487c971859ea20cd0374ff05d0bec9c943c599a80"
+    },
+    {
+      "source": "L",
+      "start": 817,
+      "end": 829,
+      "tokens": 230,
+      "reason": "Recover the cost model, first publication, criticism, licensing and the distinct argument for renewals.",
+      "pdf_page": 25,
+      "page_lines": [
+        4,
+        16
+      ],
+      "normalized_sha256": "876fd64760d7072fd46355d94b8693dc142b50e8bb60a811010015072d941bfc"
+    },
+    {
+      "source": "L",
+      "start": 2244,
+      "end": 2258,
+      "tokens": 284,
+      "reason": "Recover the cost model, first publication, criticism, licensing and the distinct argument for renewals.",
+      "pdf_page": 58,
+      "page_lines": [
+        12,
+        26
+      ],
+      "normalized_sha256": "ccd8119bff5a8366678428fa0b27cdb66dcd7b253a0a42ceaeff7b209eee0a2f"
+    },
+    {
+      "source": "L",
+      "start": 3294,
+      "end": 3309,
+      "tokens": 292,
+      "reason": "Recover the cost model, first publication, criticism, licensing and the distinct argument for renewals.",
+      "pdf_page": 83,
+      "page_lines": [
+        2,
+        17
+      ],
+      "normalized_sha256": "4c2525b66088e96027d92d8335207273e6743f9000a06758be0e866286c29c6c"
+    },
+    {
+      "source": "L",
+      "start": 4210,
+      "end": 4222,
+      "tokens": 245,
+      "reason": "Recover the cost model, first publication, criticism, licensing and the distinct argument for renewals.",
+      "pdf_page": 103,
+      "page_lines": [
+        9,
+        21
+      ],
+      "normalized_sha256": "d20486e36d5c1e147846dcae8ea110f511fac716306269e2eb47b01c3728ec57"
+    },
+    {
+      "source": "L",
+      "start": 5578,
+      "end": 5593,
+      "tokens": 288,
+      "reason": "Recover the cost model, first publication, criticism, licensing and the distinct argument for renewals.",
+      "pdf_page": 135,
+      "page_lines": [
+        12,
+        27
+      ],
+      "normalized_sha256": "d3171722869d786e63aeee6e65c9d02efeeed7cc3fbdd9375806a1d72d9ad42a"
+    },
+    {
+      "source": "L",
+      "start": 5833,
+      "end": 5849,
+      "tokens": 323,
+      "reason": "Recover the cost model, first publication, criticism, licensing and the distinct argument for renewals.",
+      "pdf_page": 141,
+      "page_lines": [
+        4,
+        20
+      ],
+      "normalized_sha256": "a83d01ea82092b33cf5089d68a434cf056cdf3197feb402174ac8ecf44486034"
+    },
+    {
+      "source": "L",
+      "start": 6624,
+      "end": 6639,
+      "tokens": 291,
+      "reason": "Recover the cost model, first publication, criticism, licensing and the distinct argument for renewals.",
+      "pdf_page": 160,
+      "page_lines": [
+        3,
+        18
+      ],
+      "normalized_sha256": "e7c040caefb5a102de6ec559d8672921191b7ce683c11be741ea68429cc9c3dd"
+    },
+    {
+      "source": "L",
+      "start": 8248,
+      "end": 8262,
+      "tokens": 279,
+      "reason": "Recover the cost model, first publication, criticism, licensing and the distinct argument for renewals.",
+      "pdf_page": 198,
+      "page_lines": [
+        2,
+        16
+      ],
+      "normalized_sha256": "6a17b939d5ff2d7352341e19b869e6aee378f78e9e91c7fba562b79eb0de1baf"
+    },
+    {
+      "source": "L",
+      "start": 9139,
+      "end": 9157,
+      "tokens": 347,
+      "reason": "Recover the cost model, first publication, criticism, licensing and the distinct argument for renewals.",
+      "pdf_page": 219,
+      "page_lines": [
+        4,
+        22
+      ],
+      "normalized_sha256": "aec5316de7c698b7d0b505f32e34ba77893f8c921fce43101816c843494ed421"
+    },
+    {
+      "source": "L",
+      "start": 11104,
+      "end": 11120,
+      "tokens": 315,
+      "reason": "Identify distinct marginal arguments for art, patent, secrecy and antitrust, with the limits on inference from the trends studied in chapter 12.",
+      "pdf_page": 263,
+      "page_lines": [
+        3,
+        19
+      ],
+      "normalized_sha256": "b235e0889f7a193c68177381ab87ce4e40b0f71f4e477027413b690d6917c33f"
+    },
+    {
+      "source": "L",
+      "start": 11890,
+      "end": 11907,
+      "tokens": 342,
+      "reason": "Identify distinct marginal arguments for art, patent, secrecy and antitrust, with the limits on inference from the trends studied in chapter 12.",
+      "pdf_page": 281,
+      "page_lines": [
+        1,
+        18
+      ],
+      "normalized_sha256": "1d7fda5c37800752928b948317dc6c0c8e7455b960644f52f3a2de4ed34434c6"
+    },
+    {
+      "source": "L",
+      "start": 13308,
+      "end": 13326,
+      "tokens": 357,
+      "reason": "Identify distinct marginal arguments for art, patent, secrecy and antitrust, with the limits on inference from the trends studied in chapter 12.",
+      "pdf_page": 311,
+      "page_lines": [
+        3,
+        21
+      ],
+      "normalized_sha256": "6d0d149e322b5b027040dff3d7830758754f76cb9c2450a34d1a6d99bf4136cd"
+    },
+    {
+      "source": "L",
+      "start": 15197,
+      "end": 15212,
+      "tokens": 113,
+      "reason": "Identify distinct marginal arguments for art, patent, secrecy and antitrust, with the limits on inference from the trends studied in chapter 12.",
+      "pdf_page": 352,
+      "page_lines": [
+        8,
+        23
+      ],
+      "normalized_sha256": "39a55eb5d568a402d4cce31e612c40c119161af95626cfb0e8ebf4e0b3a88e44"
+    },
+    {
+      "source": "L",
+      "start": 16180,
+      "end": 16196,
+      "tokens": 312,
+      "reason": "Identify distinct marginal arguments for art, patent, secrecy and antitrust, with the limits on inference from the trends studied in chapter 12.",
+      "pdf_page": 372,
+      "page_lines": [
+        7,
+        23
+      ],
+      "normalized_sha256": "bf98e57764d39d763c15a7f14dc8320d83d24b7c137f554ccc0e38f32b662ce1"
+    },
+    {
+      "source": "L",
+      "start": 17000,
+      "end": 17015,
+      "tokens": 297,
+      "reason": "Identify distinct marginal arguments for art, patent, secrecy and antitrust, with the limits on inference from the trends studied in chapter 12.",
+      "pdf_page": 391,
+      "page_lines": [
+        3,
+        18
+      ],
+      "normalized_sha256": "9023bad164800051f3b51ffbc9f8f834f4ef71b28551e39c45a5b84995360052"
+    },
+    {
+      "source": "L",
+      "start": 17965,
+      "end": 17981,
+      "tokens": 314,
+      "reason": "Identify distinct marginal arguments for art, patent, secrecy and antitrust, with the limits on inference from the trends studied in chapter 12.",
+      "pdf_page": 414,
+      "page_lines": [
+        4,
+        20
+      ],
+      "normalized_sha256": "a306ee8133687e58b387040b2ec310ea2128c992427f518b3de3d3085b3fe18c"
+    },
+    {
+      "source": "L",
+      "start": 18520,
+      "end": 18539,
+      "tokens": 354,
+      "reason": "Identify distinct marginal arguments for art, patent, secrecy and antitrust, with the limits on inference from the trends studied in chapter 12.",
+      "pdf_page": 427,
+      "page_lines": [
+        1,
+        20
+      ],
+      "normalized_sha256": "64b3da587ce63e47064fbc4fc6afdb248591f573e60098647cdadb4355fe640e"
+    },
+    {
+      "source": "L",
+      "start": 5850,
+      "end": 5866,
+      "tokens": 286,
+      "reason": "Check the other side of the letter illustration, attribution of damage to art, regression result and concluding caution.",
+      "pdf_page": 141,
+      "page_lines": [
+        21,
+        37
+      ],
+      "normalized_sha256": "220e67dcfeb78e9a9ec91a92b34a0251f6d0b6d179fdd207c041f12835d4baf7"
+    },
+    {
+      "source": "L",
+      "start": 5873,
+      "end": 5890,
+      "tokens": 286,
+      "reason": "Check the other side of the letter illustration, attribution of damage to art, regression result and concluding caution.",
+      "pdf_page": 142,
+      "page_lines": [
+        1,
+        18
+      ],
+      "normalized_sha256": "4869b44215f715708f7ce83eacf6ae5a1a5c21ab0e639f89437175457e0e7ff8"
+    },
+    {
+      "source": "L",
+      "start": 12248,
+      "end": 12264,
+      "tokens": 316,
+      "reason": "Check the other side of the letter illustration, attribution of damage to art, regression result and concluding caution.",
+      "pdf_page": 289,
+      "page_lines": [
+        4,
+        20
+      ],
+      "normalized_sha256": "0b21c707c51b65a5e6a45b2f3561432767a842c2bb2ab8458bea3748e0dcc48f"
+    },
+    {
+      "source": "L",
+      "start": 15293,
+      "end": 15312,
+      "tokens": 162,
+      "reason": "Check the other side of the letter illustration, attribution of damage to art, regression result and concluding caution.",
+      "pdf_page": 354,
+      "page_lines": [
+        7,
+        26
+      ],
+      "normalized_sha256": "517023259e873e666db4684f3d66fece97ac6dd3a83156002b3d3ee1eceac085"
+    },
+    {
+      "source": "L",
+      "start": 18605,
+      "end": 18619,
+      "tokens": 280,
+      "reason": "Check the other side of the letter illustration, attribution of damage to art, regression result and concluding caution.",
+      "pdf_page": 429,
+      "page_lines": [
+        9,
+        23
+      ],
+      "normalized_sha256": "52f73d1b84718c8c2ecbb2aa1f8232536f26147f1d9341a193c691e6f070c129"
+    },
+    {
+      "source": "L",
+      "start": 18687,
+      "end": 18708,
+      "tokens": 398,
+      "reason": "Check the other side of the letter illustration, attribution of damage to art, regression result and concluding caution.",
+      "pdf_page": 431,
+      "page_lines": [
+        3,
+        24
+      ],
+      "normalized_sha256": "8f1442018f5471a4daae6d36b4202b76d0b7d19760ded0abeed45300132a8636"
+    },
+    {
+      "source": "A",
+      "start": 68,
+      "end": 89,
+      "tokens": 84,
+      "reason": "Confirm chapters, original part boundaries, closing discussion and the purpose of any appendix.",
+      "pdf_page": 8,
+      "page_lines": [
+        1,
+        22
+      ],
+      "normalized_sha256": "a2f9e4db5198ec7d91b83f5c75f7412adc72a4a09079710e40c2b341efc06c04"
+    },
+    {
+      "source": "A",
+      "start": 101,
+      "end": 112,
+      "tokens": 38,
+      "reason": "Confirm chapters, original part boundaries, closing discussion and the purpose of any appendix.",
+      "pdf_page": 9,
+      "page_lines": [
+        1,
+        12
+      ],
+      "normalized_sha256": "61a92b54c8dfb71df2c650a924aefafbf485df287449d5ec1c3644544e5e45cf"
+    },
+    {
+      "source": "B",
+      "start": 23,
+      "end": 51,
+      "tokens": 174,
+      "reason": "Confirm chapters, original part boundaries, closing discussion and the purpose of any appendix.",
+      "pdf_page": 6,
+      "page_lines": [
+        1,
+        29
+      ],
+      "normalized_sha256": "588908b6ca81190223d12e690fe6cacbeaa31fec2a695e5180feaba5f5c351b9"
+    },
+    {
+      "source": "C",
+      "start": 64,
+      "end": 98,
+      "tokens": 218,
+      "reason": "Confirm chapters, original part boundaries, closing discussion and the purpose of any appendix.",
+      "pdf_page": 8,
+      "page_lines": [
+        1,
+        35
+      ],
+      "normalized_sha256": "378f6c27fbd36759bde4ca0d65a8a8f9fa6a4af6bdf6d7423b4bb7f8822ab307"
+    },
+    {
+      "source": "C",
+      "start": 99,
+      "end": 127,
+      "tokens": 93,
+      "reason": "Confirm chapters, original part boundaries, closing discussion and the purpose of any appendix.",
+      "pdf_page": 9,
+      "page_lines": [
+        1,
+        29
+      ],
+      "normalized_sha256": "7f16466aaaa2fafd5e3bda57044435ad0b6ca93a0816218f9f227d2ea148b219"
+    },
+    {
+      "source": "J",
+      "start": 68,
+      "end": 96,
+      "tokens": 119,
+      "reason": "Confirm chapters, original part boundaries, closing discussion and the purpose of any appendix.",
+      "pdf_page": 8,
+      "page_lines": [
+        1,
+        29
+      ],
+      "normalized_sha256": "fc9b931e61d3cc7267c1e23609c69f78c762800e1ea9bec61444e68abe886991"
+    },
+    {
+      "source": "N",
+      "start": 35,
+      "end": 65,
+      "tokens": 108,
+      "reason": "Confirm chapters, original part boundaries, closing discussion and the purpose of any appendix.",
+      "pdf_page": 8,
+      "page_lines": [
+        1,
+        31
+      ],
+      "normalized_sha256": "25eacfad7a2790c2a59adca3f639e34b3d25f7424e60a1bbe74f3d519a8131ae"
+    },
+    {
+      "source": "N",
+      "start": 66,
+      "end": 88,
+      "tokens": 71,
+      "reason": "Confirm chapters, original part boundaries, closing discussion and the purpose of any appendix.",
+      "pdf_page": 9,
+      "page_lines": [
+        1,
+        23
+      ],
+      "normalized_sha256": "cd69da11056f1cb2b5cbfd0196a4c201f664012a295852025a2d09362c90afb6"
+    },
+    {
+      "source": "A",
+      "start": 915,
+      "end": 929,
+      "tokens": 285,
+      "reason": "Check the institutional preconditions, industry contrasts across the four case chapters, and the limits of extrapolation or welfare inference.",
+      "pdf_page": 31,
+      "page_lines": [
+        14,
+        28
+      ],
+      "normalized_sha256": "d2192419a44de480510ed6b6880b7cbf474cb1441664f1b48087b7fc1c16e29d"
+    },
+    {
+      "source": "A",
+      "start": 1673,
+      "end": 1686,
+      "tokens": 277,
+      "reason": "Check the institutional preconditions, industry contrasts across the four case chapters, and the limits of extrapolation or welfare inference.",
+      "pdf_page": 49,
+      "page_lines": [
+        8,
+        21
+      ],
+      "normalized_sha256": "cbc801d110e789e0cc73c1e053a594d9d01da04b4334b507f08021cade3bfaf3"
+    },
+    {
+      "source": "A",
+      "start": 3402,
+      "end": 3413,
+      "tokens": 221,
+      "reason": "Check the institutional preconditions, industry contrasts across the four case chapters, and the limits of extrapolation or welfare inference.",
+      "pdf_page": 91,
+      "page_lines": [
+        6,
+        17
+      ],
+      "normalized_sha256": "245deb77533cf96e9ddc7fb2be30ab75ab2adc1d5c7f445529c74da12ad1227f"
+    },
+    {
+      "source": "A",
+      "start": 4901,
+      "end": 4914,
+      "tokens": 253,
+      "reason": "Check the institutional preconditions, industry contrasts across the four case chapters, and the limits of extrapolation or welfare inference.",
+      "pdf_page": 129,
+      "page_lines": [
+        3,
+        16
+      ],
+      "normalized_sha256": "6e29dcc3827a5099c92170c3821b445ac97edb3d4cb21733ce9dc468acc12e30"
+    },
+    {
+      "source": "A",
+      "start": 7150,
+      "end": 7163,
+      "tokens": 258,
+      "reason": "Check the institutional preconditions, industry contrasts across the four case chapters, and the limits of extrapolation or welfare inference.",
+      "pdf_page": 182,
+      "page_lines": [
+        8,
+        21
+      ],
+      "normalized_sha256": "543a2607b000a7d026f188c00c68e670e5f7cdc7f0b9b86a3e581ef6446d878e"
+    },
+    {
+      "source": "A",
+      "start": 7904,
+      "end": 7921,
+      "tokens": 351,
+      "reason": "Check the institutional preconditions, industry contrasts across the four case chapters, and the limits of extrapolation or welfare inference.",
+      "pdf_page": 201,
+      "page_lines": [
+        19,
+        36
+      ],
+      "normalized_sha256": "62ed81176159233e03ab24dcfda6aa1c11ceca30a5806a4c4e9623430fd1dee3"
+    },
+    {
+      "source": "A",
+      "start": 7951,
+      "end": 7966,
+      "tokens": 313,
+      "reason": "Check the institutional preconditions, industry contrasts across the four case chapters, and the limits of extrapolation or welfare inference.",
+      "pdf_page": 202,
+      "page_lines": [
+        23,
+        38
+      ],
+      "normalized_sha256": "38b3e5157261eceef2abe5d15cd2ba033c80c5773cf1eb365f3171d6bd16da0d"
+    },
+    {
+      "source": "A",
+      "start": 9197,
+      "end": 9212,
+      "tokens": 307,
+      "reason": "Check the institutional preconditions, industry contrasts across the four case chapters, and the limits of extrapolation or welfare inference.",
+      "pdf_page": 232,
+      "page_lines": [
+        6,
+        21
+      ],
+      "normalized_sha256": "92bfc82b7ccea338633bde0db833d406579c81f6e991ba00a1d6b7f6de74c552"
+    },
+    {
+      "source": "A",
+      "start": 10414,
+      "end": 10429,
+      "tokens": 254,
+      "reason": "Check the institutional preconditions, industry contrasts across the four case chapters, and the limits of extrapolation or welfare inference.",
+      "pdf_page": 262,
+      "page_lines": [
+        3,
+        18
+      ],
+      "normalized_sha256": "6f9319070fc2bf14307be73509fccff3bb464c8e5f127fe21f6492f67b60a952"
+    },
+    {
+      "source": "A",
+      "start": 11663,
+      "end": 11676,
+      "tokens": 266,
+      "reason": "Check the institutional preconditions, industry contrasts across the four case chapters, and the limits of extrapolation or welfare inference.",
+      "pdf_page": 292,
+      "page_lines": [
+        6,
+        19
+      ],
+      "normalized_sha256": "e7151a0177c98f5eeba8a289e27950f4685ad41f2aa2d602ba3b525dc80bc811"
+    },
+    {
+      "source": "A",
+      "start": 12353,
+      "end": 12367,
+      "tokens": 260,
+      "reason": "Check the institutional preconditions, industry contrasts across the four case chapters, and the limits of extrapolation or welfare inference.",
+      "pdf_page": 308,
+      "page_lines": [
+        3,
+        17
+      ],
+      "normalized_sha256": "5531eb0c4f16f7770223218e1f0726357aadc580f8ab188f897e40208499d95e"
+    },
+    {
+      "source": "A",
+      "start": 10460,
+      "end": 10476,
+      "tokens": 314,
+      "reason": "Check the author’s response to the protectionism objection and whether the forecast treats all challenges as fatal.",
+      "pdf_page": 263,
+      "page_lines": [
+        7,
+        23
+      ],
+      "normalized_sha256": "33d0f4432939636b418f4806523e96ce22d24e4c7c6ac3e1ed2cd24e5e64cfa5"
+    },
+    {
+      "source": "A",
+      "start": 10498,
+      "end": 10511,
+      "tokens": 217,
+      "reason": "Check the author’s response to the protectionism objection and whether the forecast treats all challenges as fatal.",
+      "pdf_page": 264,
+      "page_lines": [
+        2,
+        15
+      ],
+      "normalized_sha256": "cfb3d915c010381a38ae2e0690db7a225da4677277de27935accda56e5a627ed"
+    },
+    {
+      "source": "A",
+      "start": 12368,
+      "end": 12387,
+      "tokens": 392,
+      "reason": "Check the author’s response to the protectionism objection and whether the forecast treats all challenges as fatal.",
+      "pdf_page": 308,
+      "page_lines": [
+        18,
+        37
+      ],
+      "normalized_sha256": "0261a56f9171cc8b46aebda9d6bdd708bb674f9001e72292b9d4ee934bb991df"
+    },
+    {
+      "source": "A",
+      "start": 9324,
+      "end": 9346,
+      "tokens": 390,
+      "reason": "Verify how the distinction between mobile plants and consumer-facing goods changes the scope inference and when international bargaining enters aviation.",
+      "pdf_page": 235,
+      "page_lines": [
+        2,
+        24
+      ],
+      "normalized_sha256": "2df95b10270bbb5a921d235e0737e96fea110c6639083ba84df67def322507dd"
+    },
+    {
+      "source": "A",
+      "start": 9588,
+      "end": 9612,
+      "tokens": 467,
+      "reason": "Verify how the distinction between mobile plants and consumer-facing goods changes the scope inference and when international bargaining enters aviation.",
+      "pdf_page": 241,
+      "page_lines": [
+        10,
+        34
+      ],
+      "normalized_sha256": "c483b1e47a814146714aec8f14d05d204a53fe78f58e04815abdd276b8c40d8e"
+    },
+    {
+      "source": "A",
+      "start": 9624,
+      "end": 9638,
+      "tokens": 239,
+      "reason": "Verify how the distinction between mobile plants and consumer-facing goods changes the scope inference and when international bargaining enters aviation.",
+      "pdf_page": 242,
+      "page_lines": [
+        3,
+        17
+      ],
+      "normalized_sha256": "43634e1541d9faa3dbcf1b7c3977948c6b027d1ab9f0f9b299d2ffb7732fbcc5"
+    },
+    {
+      "source": "B",
+      "start": 2076,
+      "end": 2089,
+      "tokens": 240,
+      "reason": "Check a contested choice in each model, the two axes of rivalry and distinct paths for expansion. Verify the direction and limits of the concluding forecast.",
+      "pdf_page": 65,
+      "page_lines": [
+        6,
+        19
+      ],
+      "normalized_sha256": "1c2d4103da4827cd4a5d3a090dbb2742acdba9df17fae0c0fbc1631718954e36"
+    },
+    {
+      "source": "B",
+      "start": 3531,
+      "end": 3545,
+      "tokens": 269,
+      "reason": "Check a contested choice in each model, the two axes of rivalry and distinct paths for expansion. Verify the direction and limits of the concluding forecast.",
+      "pdf_page": 106,
+      "page_lines": [
+        2,
+        16
+      ],
+      "normalized_sha256": "dc1908f78902ee3658ba30cb9590224df445df6da4ff0235a7cf4d589b08bfc4"
+    },
+    {
+      "source": "B",
+      "start": 5149,
+      "end": 5163,
+      "tokens": 258,
+      "reason": "Check a contested choice in each model, the two axes of rivalry and distinct paths for expansion. Verify the direction and limits of the concluding forecast.",
+      "pdf_page": 152,
+      "page_lines": [
+        7,
+        21
+      ],
+      "normalized_sha256": "86f46bf0a746e4e0251d1dfcc0b46cb363e8414f0fb5090eaf58dcdba8983a05"
+    },
+    {
+      "source": "B",
+      "start": 6629,
+      "end": 6643,
+      "tokens": 269,
+      "reason": "Check a contested choice in each model, the two axes of rivalry and distinct paths for expansion. Verify the direction and limits of the concluding forecast.",
+      "pdf_page": 194,
+      "page_lines": [
+        11,
+        25
+      ],
+      "normalized_sha256": "f0b0cc8eb66c27333d08c41c17e839825706cdb8ae138a1df1b7a5f1f77b3f70"
+    },
+    {
+      "source": "B",
+      "start": 7784,
+      "end": 7798,
+      "tokens": 255,
+      "reason": "Check a contested choice in each model, the two axes of rivalry and distinct paths for expansion. Verify the direction and limits of the concluding forecast.",
+      "pdf_page": 227,
+      "page_lines": [
+        2,
+        16
+      ],
+      "normalized_sha256": "8111e90f9ce79583544ce9a778ef82a9b6fe3e162e27648e36bc027fa4b5d1a1"
+    },
+    {
+      "source": "B",
+      "start": 9007,
+      "end": 9022,
+      "tokens": 281,
+      "reason": "Check a contested choice in each model, the two axes of rivalry and distinct paths for expansion. Verify the direction and limits of the concluding forecast.",
+      "pdf_page": 261,
+      "page_lines": [
+        8,
+        23
+      ],
+      "normalized_sha256": "7d231612b893628dd3b1a236bc9818f8188d3ccf767af09f9f4240b426f5dc5d"
+    },
+    {
+      "source": "B",
+      "start": 10519,
+      "end": 10532,
+      "tokens": 253,
+      "reason": "Check a contested choice in each model, the two axes of rivalry and distinct paths for expansion. Verify the direction and limits of the concluding forecast.",
+      "pdf_page": 305,
+      "page_lines": [
+        9,
+        22
+      ],
+      "normalized_sha256": "2f898c4f1bdc4c11fa344cd2f8d01e1fcf92557c008e57bf489ebee136f8eb09"
+    },
+    {
+      "source": "B",
+      "start": 11983,
+      "end": 11998,
+      "tokens": 285,
+      "reason": "Check a contested choice in each model, the two axes of rivalry and distinct paths for expansion. Verify the direction and limits of the concluding forecast.",
+      "pdf_page": 347,
+      "page_lines": [
+        2,
+        17
+      ],
+      "normalized_sha256": "b646ebda3f7463b870ffcb2dc479d4f2f32475edd1eda7c94cc0a03cf083e2eb"
+    },
+    {
+      "source": "B",
+      "start": 13232,
+      "end": 13246,
+      "tokens": 256,
+      "reason": "Check a contested choice in each model, the two axes of rivalry and distinct paths for expansion. Verify the direction and limits of the concluding forecast.",
+      "pdf_page": 382,
+      "page_lines": [
+        10,
+        24
+      ],
+      "normalized_sha256": "85d8bfc5d3921464ced90b71a0983324f59e8219ccb2e22a5c3bd74ebe35a507"
+    },
+    {
+      "source": "B",
+      "start": 14700,
+      "end": 14713,
+      "tokens": 242,
+      "reason": "Check a contested choice in each model, the two axes of rivalry and distinct paths for expansion. Verify the direction and limits of the concluding forecast.",
+      "pdf_page": 424,
+      "page_lines": [
+        3,
+        16
+      ],
+      "normalized_sha256": "38d69682b863af7217f683cfc62a4b481c1015cb08b0c6761ac377875d2d8ee4"
+    },
+    {
+      "source": "B",
+      "start": 15418,
+      "end": 15435,
+      "tokens": 321,
+      "reason": "Check a contested choice in each model, the two axes of rivalry and distinct paths for expansion. Verify the direction and limits of the concluding forecast.",
+      "pdf_page": 444,
+      "page_lines": [
+        5,
+        22
+      ],
+      "normalized_sha256": "c255a86b913adc5a107eccb9dc58b9c2a12956fdc4ced48ef3a0b41e4f5dd6c1"
+    },
+    {
+      "source": "A",
+      "start": 7114,
+      "end": 7136,
+      "tokens": 402,
+      "reason": "Verify which voluntary instrument and whose pressure count as an enforcement mechanism.",
+      "pdf_page": 181,
+      "page_lines": [
+        14,
+        36
+      ],
+      "normalized_sha256": "dfe40c89099bc8f20a24fc19f0441563f4c4775080d7a6527cdc93d032fda290"
+    },
+    {
+      "source": "B",
+      "start": 11602,
+      "end": 11618,
+      "tokens": 313,
+      "reason": "Check the role of recipient choice and infrastructure financing, then separate the author’s own conclusion from proposals attributed to other writers.",
+      "pdf_page": 336,
+      "page_lines": [
+        11,
+        27
+      ],
+      "normalized_sha256": "e0e0ea53561964411aecb1da59fc4a3ba7ad90d7dfebb4c237084b01efcd04d0"
+    },
+    {
+      "source": "B",
+      "start": 12427,
+      "end": 12445,
+      "tokens": 321,
+      "reason": "Check the role of recipient choice and infrastructure financing, then separate the author’s own conclusion from proposals attributed to other writers.",
+      "pdf_page": 359,
+      "page_lines": [
+        12,
+        30
+      ],
+      "normalized_sha256": "c900143fcf5f7ecab9cceeecc6681bb3b388f62f440dac9d2bdd6c272d4799a8"
+    },
+    {
+      "source": "B",
+      "start": 12494,
+      "end": 12511,
+      "tokens": 325,
+      "reason": "Check the role of recipient choice and infrastructure financing, then separate the author’s own conclusion from proposals attributed to other writers.",
+      "pdf_page": 361,
+      "page_lines": [
+        6,
+        23
+      ],
+      "normalized_sha256": "06e66c815530a705c19435dd35e61764486d47cb1fa335358ea3a27b24781362"
+    },
+    {
+      "source": "B",
+      "start": 15576,
+      "end": 15594,
+      "tokens": 350,
+      "reason": "Check the role of recipient choice and infrastructure financing, then separate the author’s own conclusion from proposals attributed to other writers.",
+      "pdf_page": 448,
+      "page_lines": [
+        16,
+        34
+      ],
+      "normalized_sha256": "be84e173944423bf729a3cca2e73b7207157a157df1ff10fcfb9afdf0b3d7c1e"
+    },
+    {
+      "source": "B",
+      "start": 15597,
+      "end": 15610,
+      "tokens": 252,
+      "reason": "Check the role of recipient choice and infrastructure financing, then separate the author’s own conclusion from proposals attributed to other writers.",
+      "pdf_page": 449,
+      "page_lines": [
+        1,
+        14
+      ],
+      "normalized_sha256": "3badae30bfe9f8d037700ece462cdb9d89152aec24ff5a7a6f20ac18fcbc498a"
+    },
+    {
+      "source": "C",
+      "start": 1565,
+      "end": 1592,
+      "tokens": 527,
+      "reason": "Test hidden agency and exceptionalism against the historical baseline, institutional action, and definitions that affect foreseeability.",
+      "pdf_page": 41,
+      "page_lines": [
+        3,
+        30
+      ],
+      "normalized_sha256": "841fd7052da8665010cf01e60b2d82b5f4003d5a878248e08779e2430084a6ae"
+    },
+    {
+      "source": "C",
+      "start": 2364,
+      "end": 2383,
+      "tokens": 360,
+      "reason": "Test hidden agency and exceptionalism against the historical baseline, institutional action, and definitions that affect foreseeability.",
+      "pdf_page": 58,
+      "page_lines": [
+        4,
+        23
+      ],
+      "normalized_sha256": "09a8cfd3e43e78cc7a62b07827489ee633fe4bd3442192181ec485482bc817b1"
+    },
+    {
+      "source": "C",
+      "start": 3173,
+      "end": 3195,
+      "tokens": 405,
+      "reason": "Test hidden agency and exceptionalism against the historical baseline, institutional action, and definitions that affect foreseeability.",
+      "pdf_page": 74,
+      "page_lines": [
+        2,
+        24
+      ],
+      "normalized_sha256": "164c4ead4dbd9931d16a2730983802f676d2db840d523b1f5e1faa482c59ed62"
+    },
+    {
+      "source": "C",
+      "start": 3739,
+      "end": 3760,
+      "tokens": 373,
+      "reason": "Test hidden agency and exceptionalism against the historical baseline, institutional action, and definitions that affect foreseeability.",
+      "pdf_page": 86,
+      "page_lines": [
+        1,
+        22
+      ],
+      "normalized_sha256": "666d33489624be5841a09982b72c97d4468389b77086d5db25f11871dc503506"
+    },
+    {
+      "source": "C",
+      "start": 4659,
+      "end": 4679,
+      "tokens": 394,
+      "reason": "Test hidden agency and exceptionalism against the historical baseline, institutional action, and definitions that affect foreseeability.",
+      "pdf_page": 103,
+      "page_lines": [
+        3,
+        23
+      ],
+      "normalized_sha256": "a5ef2864bd49ac10a4f0e8da66d0e4caedd2d0ea955376b89da6a25fbe3703f6"
+    },
+    {
+      "source": "C",
+      "start": 5206,
+      "end": 5228,
+      "tokens": 392,
+      "reason": "Test hidden agency and exceptionalism against the historical baseline, institutional action, and definitions that affect foreseeability.",
+      "pdf_page": 115,
+      "page_lines": [
+        1,
+        23
+      ],
+      "normalized_sha256": "11a030fdf87923d915b109befbe4b7e1b54036b0cb5d6ba9d659a7fca8c49c38"
+    },
+    {
+      "source": "C",
+      "start": 1608,
+      "end": 1624,
+      "tokens": 285,
+      "reason": "Check the rejoinder to the adaptive-car hypothetical, treatment of uncertainty and comparison of institutional roles in a second application and conclusion.",
+      "pdf_page": 42,
+      "page_lines": [
+        1,
+        17
+      ],
+      "normalized_sha256": "92c7ec349bf99ea1a7e163b5d2feca2a2b87feaa218fcdac2da47d7e27ae084b"
+    },
+    {
+      "source": "C",
+      "start": 5529,
+      "end": 5547,
+      "tokens": 335,
+      "reason": "Check the rejoinder to the adaptive-car hypothetical, treatment of uncertainty and comparison of institutional roles in a second application and conclusion.",
+      "pdf_page": 122,
+      "page_lines": [
+        6,
+        24
+      ],
+      "normalized_sha256": "8793a6429d7512ef3e94a6094fe11c5401e56eea0828ef8506d581976edad850"
+    },
+    {
+      "source": "C",
+      "start": 5623,
+      "end": 5649,
+      "tokens": 491,
+      "reason": "Check the rejoinder to the adaptive-car hypothetical, treatment of uncertainty and comparison of institutional roles in a second application and conclusion.",
+      "pdf_page": 124,
+      "page_lines": [
+        5,
+        31
+      ],
+      "normalized_sha256": "0906cbbd5b389347b92903c91763de4db65975fc346c3804cb0e23c3ebc3292e"
+    },
+    {
+      "source": "C",
+      "start": 6442,
+      "end": 6471,
+      "tokens": 543,
+      "reason": "Check the rejoinder to the adaptive-car hypothetical, treatment of uncertainty and comparison of institutional roles in a second application and conclusion.",
+      "pdf_page": 140,
+      "page_lines": [
+        8,
+        37
+      ],
+      "normalized_sha256": "3a6b9eee3be93b12d9cd64d3830c6f7fbed863a17579f1b6e9e87d934bb3acd6"
+    },
+    {
+      "source": "C",
+      "start": 6481,
+      "end": 6510,
+      "tokens": 517,
+      "reason": "Check the rejoinder to the adaptive-car hypothetical, treatment of uncertainty and comparison of institutional roles in a second application and conclusion.",
+      "pdf_page": 141,
+      "page_lines": [
+        2,
+        31
+      ],
+      "normalized_sha256": "b4cd345c1e19ae2cb7aa71b0c1084423b24510b6cd0ef268a363c43010814349"
+    },
+    {
+      "source": "C",
+      "start": 6773,
+      "end": 6794,
+      "tokens": 364,
+      "reason": "Check the rejoinder to the adaptive-car hypothetical, treatment of uncertainty and comparison of institutional roles in a second application and conclusion.",
+      "pdf_page": 147,
+      "page_lines": [
+        2,
+        23
+      ],
+      "normalized_sha256": "ab2a7f026d254789efdaa72d5bccd592f1ae94e51e311bf7ca82946acd99b7ee"
+    },
+    {
+      "source": "C",
+      "start": 6960,
+      "end": 6974,
+      "tokens": 270,
+      "reason": "Check the rejoinder to the adaptive-car hypothetical, treatment of uncertainty and comparison of institutional roles in a second application and conclusion.",
+      "pdf_page": 151,
+      "page_lines": [
+        8,
+        22
+      ],
+      "normalized_sha256": "43220052f5f072e00d8b06553cf62ddf03470e36eb2c54eb7aea4ee1c0d6b7d2"
+    },
+    {
+      "source": "J",
+      "start": 692,
+      "end": 712,
+      "tokens": 301,
+      "reason": "Distinguish how procedures construct expertise, risk, professional self-regulation and legal issues in new fields. Focus on jurisdiction and evidence.",
+      "pdf_page": 28,
+      "page_lines": [
+        2,
+        22
+      ],
+      "normalized_sha256": "9a2a7659408ca45acc81296285a5941d0847b6033fb8535eba5ec8552a85e93d"
+    },
+    {
+      "source": "J",
+      "start": 1548,
+      "end": 1570,
+      "tokens": 327,
+      "reason": "Distinguish how procedures construct expertise, risk, professional self-regulation and legal issues in new fields. Focus on jurisdiction and evidence.",
+      "pdf_page": 49,
+      "page_lines": [
+        1,
+        23
+      ],
+      "normalized_sha256": "6d2b6d548abd56f1f574e70e5564ce0e99e3a13a76b4ad63d9ba63e277f650e7"
+    },
+    {
+      "source": "J",
+      "start": 2524,
+      "end": 2544,
+      "tokens": 261,
+      "reason": "Distinguish how procedures construct expertise, risk, professional self-regulation and legal issues in new fields. Focus on jurisdiction and evidence.",
+      "pdf_page": 73,
+      "page_lines": [
+        13,
+        33
+      ],
+      "normalized_sha256": "8e2c386c7d3cb4059c028157f69da966be948daa9d3c32c00418bcd6cebc7078"
+    },
+    {
+      "source": "J",
+      "start": 3563,
+      "end": 3583,
+      "tokens": 292,
+      "reason": "Distinguish how procedures construct expertise, risk, professional self-regulation and legal issues in new fields. Focus on jurisdiction and evidence.",
+      "pdf_page": 99,
+      "page_lines": [
+        1,
+        21
+      ],
+      "normalized_sha256": "6e1604f6d5cc6a485ff0f6e7dd9b2053e4c167a1edd4b6fdecd9042a9986a12b"
+    },
+    {
+      "source": "J",
+      "start": 4467,
+      "end": 4488,
+      "tokens": 332,
+      "reason": "Distinguish how procedures construct expertise, risk, professional self-regulation and legal issues in new fields. Focus on jurisdiction and evidence.",
+      "pdf_page": 121,
+      "page_lines": [
+        3,
+        24
+      ],
+      "normalized_sha256": "8ef06eaa162cb49d41e0798c6777af460b13713ab620c60f8b105c6f39b4d1ce"
+    },
+    {
+      "source": "J",
+      "start": 5436,
+      "end": 5458,
+      "tokens": 339,
+      "reason": "Distinguish how procedures construct expertise, risk, professional self-regulation and legal issues in new fields. Focus on jurisdiction and evidence.",
+      "pdf_page": 145,
+      "page_lines": [
+        5,
+        27
+      ],
+      "normalized_sha256": "1706ac3fe7d5e35943edbed9f85dfb07377a6430fa1bea570458c29317442086"
+    },
+    {
+      "source": "J",
+      "start": 5920,
+      "end": 5939,
+      "tokens": 277,
+      "reason": "Distinguish how procedures construct expertise, risk, professional self-regulation and legal issues in new fields. Focus on jurisdiction and evidence.",
+      "pdf_page": 157,
+      "page_lines": [
+        2,
+        21
+      ],
+      "normalized_sha256": "b7bea8cc7fc9f5615cecf907f8f538325ecff2a17a1de13d4128ab9fd60846a7"
+    },
+    {
+      "source": "J",
+      "start": 5459,
+      "end": 5470,
+      "tokens": 180,
+      "reason": "Check remedy and inference against review on appeal, a procedural intervention in public oversight, definitions of family and death and the limits of independent expert panels.",
+      "pdf_page": 145,
+      "page_lines": [
+        28,
+        39
+      ],
+      "normalized_sha256": "55318fad9e11ec65fb7d3f6d8e783d2abd4c29db9bdebf9be26c8e3a3bea9042"
+    },
+    {
+      "source": "J",
+      "start": 5471,
+      "end": 5486,
+      "tokens": 223,
+      "reason": "Check remedy and inference against review on appeal, a procedural intervention in public oversight, definitions of family and death and the limits of independent expert panels.",
+      "pdf_page": 146,
+      "page_lines": [
+        1,
+        16
+      ],
+      "normalized_sha256": "2ed03f6acff8d0a234deb30cda96bef74fa801d45fbae6f24dc61289d620a952"
+    },
+    {
+      "source": "J",
+      "start": 6649,
+      "end": 6672,
+      "tokens": 347,
+      "reason": "Check remedy and inference against review on appeal, a procedural intervention in public oversight, definitions of family and death and the limits of independent expert panels.",
+      "pdf_page": 175,
+      "page_lines": [
+        2,
+        25
+      ],
+      "normalized_sha256": "a1d257ba6d7401ef2e435d0bcba78a9e71f9fe3b02a5bae109812540cd96c5ab"
+    },
+    {
+      "source": "J",
+      "start": 6781,
+      "end": 6802,
+      "tokens": 308,
+      "reason": "Check remedy and inference against review on appeal, a procedural intervention in public oversight, definitions of family and death and the limits of independent expert panels.",
+      "pdf_page": 178,
+      "page_lines": [
+        1,
+        22
+      ],
+      "normalized_sha256": "d9a0d922bb56b41f4fffe2f13cd3ac12b87248ae718bf9d6efdc29f199720cce"
+    },
+    {
+      "source": "J",
+      "start": 7387,
+      "end": 7407,
+      "tokens": 295,
+      "reason": "Check remedy and inference against review on appeal, a procedural intervention in public oversight, definitions of family and death and the limits of independent expert panels.",
+      "pdf_page": 193,
+      "page_lines": [
+        12,
+        32
+      ],
+      "normalized_sha256": "1290c0734029d9339aa8751ceb95a04ffe29ae05fa47d95de27cbd0d6c111322"
+    },
+    {
+      "source": "J",
+      "start": 8000,
+      "end": 8021,
+      "tokens": 218,
+      "reason": "Check remedy and inference against review on appeal, a procedural intervention in public oversight, definitions of family and death and the limits of independent expert panels.",
+      "pdf_page": 209,
+      "page_lines": [
+        2,
+        23
+      ],
+      "normalized_sha256": "26b68dc1ee7d3fbf2863b34fbc28494e73f0387948384a6d3cd30214977d0810"
+    },
+    {
+      "source": "J",
+      "start": 8719,
+      "end": 8739,
+      "tokens": 319,
+      "reason": "Check remedy and inference against review on appeal, a procedural intervention in public oversight, definitions of family and death and the limits of independent expert panels.",
+      "pdf_page": 227,
+      "page_lines": [
+        3,
+        23
+      ],
+      "normalized_sha256": "e64a13cb306da45a85059832f65daff4014f869baaef0cc9fca96b7b5afa6cbb"
+    },
+    {
+      "source": "J",
+      "start": 9223,
+      "end": 9241,
+      "tokens": 292,
+      "reason": "Check remedy and inference against review on appeal, a procedural intervention in public oversight, definitions of family and death and the limits of independent expert panels.",
+      "pdf_page": 239,
+      "page_lines": [
+        7,
+        25
+      ],
+      "normalized_sha256": "adbaca2e45ba171b05a2e4a45f72f9d29e51380c42ba958f0f71f7623765193a"
+    },
+    {
+      "source": "J",
+      "start": 9461,
+      "end": 9462,
+      "tokens": 2,
+      "reason": "Check remedy and inference against review on appeal, a procedural intervention in public oversight, definitions of family and death and the limits of independent expert panels.",
+      "pdf_page": 246,
+      "page_lines": [
+        2,
+        3
+      ],
+      "normalized_sha256": "9aa334069357708bdf5b9a3e85db6f8838aa9d39464357b2820803a8c5654a71"
+    },
+    {
+      "source": "J",
+      "start": 6803,
+      "end": 6807,
+      "tokens": 77,
+      "reason": "Resolve the qualification on public participation and the conclusion’s treatment of institutional reform.",
+      "pdf_page": 178,
+      "page_lines": [
+        23,
+        27
+      ],
+      "normalized_sha256": "3b37065b66b930052982217f90e4ae9ec666a1d24169479b767322c9dfbef44f"
+    },
+    {
+      "source": "J",
+      "start": 9379,
+      "end": 9396,
+      "tokens": 276,
+      "reason": "Resolve the qualification on public participation and the conclusion’s treatment of institutional reform.",
+      "pdf_page": 243,
+      "page_lines": [
+        6,
+        23
+      ],
+      "normalized_sha256": "95a2b6ce09746de0de0f48e4f492b46b3e4d02ac4ca8ca9e1503232bda0a66fa"
+    },
+    {
+      "source": "J",
+      "start": 9456,
+      "end": 9459,
+      "tokens": 40,
+      "reason": "Resolve the qualification on public participation and the conclusion’s treatment of institutional reform.",
+      "pdf_page": 245,
+      "page_lines": [
+        2,
+        5
+      ],
+      "normalized_sha256": "997b20ec33541ff4905c7dee8824e13c7fe008be1330dc56befa5f6588c9db10"
+    },
+    {
+      "source": "N",
+      "start": 1220,
+      "end": 1237,
+      "tokens": 340,
+      "reason": "Distinguish growth of tracking, inference and distribution from the value of privacy, contested categories, public surveillance and recipient roles.",
+      "pdf_page": 45,
+      "page_lines": [
+        6,
+        23
+      ],
+      "normalized_sha256": "be1ff1008c6f64824002e97c3e28526431565da61317ffe7b73056630bb60937"
+    },
+    {
+      "source": "N",
+      "start": 1815,
+      "end": 1830,
+      "tokens": 302,
+      "reason": "Distinguish growth of tracking, inference and distribution from the value of privacy, contested categories, public surveillance and recipient roles.",
+      "pdf_page": 61,
+      "page_lines": [
+        8,
+        23
+      ],
+      "normalized_sha256": "7351d0d50a8ec5ddac18b60cca36b3883607a0b7c907cab608575979e520a3b6"
+    },
+    {
+      "source": "N",
+      "start": 2462,
+      "end": 2479,
+      "tokens": 334,
+      "reason": "Distinguish growth of tracking, inference and distribution from the value of privacy, contested categories, public surveillance and recipient roles.",
+      "pdf_page": 78,
+      "page_lines": [
+        14,
+        31
+      ],
+      "normalized_sha256": "9d3e65f47f4c54c0eec4faa69857b342d50c1e8d4164eccf91e09b54c741eb65"
+    },
+    {
+      "source": "N",
+      "start": 2901,
+      "end": 2922,
+      "tokens": 413,
+      "reason": "Distinguish growth of tracking, inference and distribution from the value of privacy, contested categories, public surveillance and recipient roles.",
+      "pdf_page": 91,
+      "page_lines": [
+        4,
+        25
+      ],
+      "normalized_sha256": "490ccdefe0153132c53ffb4feecaec3b710250f5fe012cab7da85e4f502c5198"
+    },
+    {
+      "source": "N",
+      "start": 3904,
+      "end": 3926,
+      "tokens": 410,
+      "reason": "Distinguish growth of tracking, inference and distribution from the value of privacy, contested categories, public surveillance and recipient roles.",
+      "pdf_page": 118,
+      "page_lines": [
+        3,
+        25
+      ],
+      "normalized_sha256": "84f94d91f2ef9c706bb5488108932092aec45047cb8eae55152d7bcd96cbfc2b"
+    },
+    {
+      "source": "N",
+      "start": 4345,
+      "end": 4371,
+      "tokens": 482,
+      "reason": "Distinguish growth of tracking, inference and distribution from the value of privacy, contested categories, public surveillance and recipient roles.",
+      "pdf_page": 130,
+      "page_lines": [
+        2,
+        28
+      ],
+      "normalized_sha256": "7ae341d4868dd4b0eb962bb068f78ba385f8c328fccbbc59f75f755afa5e88cc"
+    },
+    {
+      "source": "N",
+      "start": 5460,
+      "end": 5481,
+      "tokens": 418,
+      "reason": "Distinguish growth of tracking, inference and distribution from the value of privacy, contested categories, public surveillance and recipient roles.",
+      "pdf_page": 160,
+      "page_lines": [
+        4,
+        25
+      ],
+      "normalized_sha256": "0280b406f7caf7d44a1dfe3226c6658c78fc648fe099f2481c88a43044ffee4e"
+    },
+    {
+      "source": "N",
+      "start": 6271,
+      "end": 6295,
+      "tokens": 445,
+      "reason": "Compare distribution of power, effects on context and the concluding account of legal innovation. Test the limits of consent and custom.",
+      "pdf_page": 182,
+      "page_lines": [
+        2,
+        26
+      ],
+      "normalized_sha256": "d410c3bee8d13e77f113672e67ddf000b97799dc160c261fc371e04d2ca1365a"
+    },
+    {
+      "source": "N",
+      "start": 7048,
+      "end": 7055,
+      "tokens": 113,
+      "reason": "Compare distribution of power, effects on context and the concluding account of legal innovation. Test the limits of consent and custom.",
+      "pdf_page": 202,
+      "page_lines": [
+        2,
+        9
+      ],
+      "normalized_sha256": "7381c5997226c6647b9a1011ab8381db48153e24f79123ca12601de2d70554be"
+    },
+    {
+      "source": "N",
+      "start": 7901,
+      "end": 7918,
+      "tokens": 351,
+      "reason": "Compare distribution of power, effects on context and the concluding account of legal innovation. Test the limits of consent and custom.",
+      "pdf_page": 225,
+      "page_lines": [
+        5,
+        22
+      ],
+      "normalized_sha256": "be3ae09c9b921b48c94e06a99f1c5366e054a4757b968f429e654677d209bfbe"
+    },
+    {
+      "source": "N",
+      "start": 8758,
+      "end": 8772,
+      "tokens": 267,
+      "reason": "Compare distribution of power, effects on context and the concluding account of legal innovation. Test the limits of consent and custom.",
+      "pdf_page": 247,
+      "page_lines": [
+        1,
+        15
+      ],
+      "normalized_sha256": "c8357cc336627f2adce384e16c0a95088a4245820c6fb2a37739389ee0b699d7"
+    },
+    {
+      "source": "N",
+      "start": 9038,
+      "end": 9063,
+      "tokens": 439,
+      "reason": "Compare distribution of power, effects on context and the concluding account of legal innovation. Test the limits of consent and custom.",
+      "pdf_page": 255,
+      "page_lines": [
+        10,
+        35
+      ],
+      "normalized_sha256": "4dce092dd73978b9eedf8d02fabfefff37c2978abdd909cd6b42073eaf4031db"
+    },
+    {
+      "source": "N",
+      "start": 9216,
+      "end": 9223,
+      "tokens": 115,
+      "reason": "Compare distribution of power, effects on context and the concluding account of legal innovation. Test the limits of consent and custom.",
+      "pdf_page": 260,
+      "page_lines": [
+        2,
+        9
+      ],
+      "normalized_sha256": "2ce66c75e9bf00c396b42687676de02aa4a91cf9953927595ebe1d163e7e2954"
+    },
+    {
+      "source": "N",
+      "start": 6909,
+      "end": 6925,
+      "tokens": 284,
+      "reason": "Test the nine steps against the actual CASSIE example and the limits acknowledged when contexts conflict.",
+      "pdf_page": 198,
+      "page_lines": [
+        22,
+        38
+      ],
+      "normalized_sha256": "8d53224f541810e2c59058c08540aa632b86c81724e7a79e59dddd97571ff3b3"
+    },
+    {
+      "source": "N",
+      "start": 6931,
+      "end": 6963,
+      "tokens": 434,
+      "reason": "Test the nine steps against the actual CASSIE example and the limits acknowledged when contexts conflict.",
+      "pdf_page": 199,
+      "page_lines": [
+        6,
+        38
+      ],
+      "normalized_sha256": "df326e91368399d6ff32a9a56c496558db9cf081607a6a3a519a246d95110b13"
+    },
+    {
+      "source": "N",
+      "start": 6973,
+      "end": 7008,
+      "tokens": 594,
+      "reason": "Test the nine steps against the actual CASSIE example and the limits acknowledged when contexts conflict.",
+      "pdf_page": 200,
+      "page_lines": [
+        2,
+        37
+      ],
+      "normalized_sha256": "b68e89cdb7cd8353b63ae7cf1d2f972e31b78cb21715383dde5e7c1a05150ac7"
+    },
+    {
+      "source": "N",
+      "start": 7009,
+      "end": 7037,
+      "tokens": 497,
+      "reason": "Test the nine steps against the actual CASSIE example and the limits acknowledged when contexts conflict.",
+      "pdf_page": 201,
+      "page_lines": [
+        1,
+        29
+      ],
+      "normalized_sha256": "e9f4aac15488e7614c80e8a10fe9fb020bdb9dbc0dcbbc9ba12ae80e4fd06a02"
+    },
+    {
+      "source": "N",
+      "start": 9065,
+      "end": 9085,
+      "tokens": 372,
+      "reason": "Test the nine steps against the actual CASSIE example and the limits acknowledged when contexts conflict.",
+      "pdf_page": 256,
+      "page_lines": [
+        2,
+        22
+      ],
+      "normalized_sha256": "0dc650530d368fc4cb483745a42b8d3aaa2e5ae82a3ff29703830ff5351f0be8"
+    }
+  ]
+}

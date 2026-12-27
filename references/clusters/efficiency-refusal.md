@@ -68,13 +68,13 @@ Create an **accountability map**:
 | owner/beneficiary | Who captures revenue, savings, strategic advantage, or data? |
 | professional/institution | Who owes duties to the affected person independent of the vendor contract? |
 
-Contractual allocation does not settle public responsibility. Reject four recurring “horsemen” of irresponsibility: the maker calls the tool a neutral blank slate; the deployer blames the model; the professional claims compelled reliance; and every actor points to unpredictable autonomy. Assign duties to the actor best positioned to manage each risk while preserving joint responsibility where choices compound.
+Two metaphors deflect blame. Four legal routes can offer immunity or reduce oversight (Pasquale, pp. 39–41, below). Which decision about data or deployment remains attributable to each participant?
 
 ## II. Professionalism and the two crises of expertise
 
-Expertise is not possession of facts alone. It operates where science and technology meet law, democratic contestation, and local knowledge. Professional judgment translates general knowledge into particular circumstances, recognizes what is missing, and remains answerable for a decision.
+Workers can organize to defend those they serve. Teachers resisting excessive automated drilling illustrate why professional authority can extend beyond a credential (Pasquale, p. 5).
 
-The first crisis is technocratic overreach: experts can become insulated, self-serving, unequal, or blind to affected communities. The second is indiscriminate anti-expert reaction: distrust of institutions becomes a warrant to replace accountable professions with proprietary systems that are even less contestable. The response is **democratized and accountable expertise**, not expert abolition.
+Insulated experts can disregard affected communities. Wholesale distrust can instead hand their authority to less contestable proprietary systems. The proposed response is **democratized and accountable expertise**.
 
 Evaluate a professional system by whether it:
 
@@ -84,13 +84,13 @@ Evaluate a professional system by whether it:
 - distributes high-quality service rather than reserving human expertise for elites and automated substitutes for everyone else;
 - develops institutional memory and future practitioners.
 
-Variation is neither automatically wisdom nor automatically bias. Extreme divergence can reveal poor practice; standardized metrics can also erase relevant difference. Compare reasons, not uniformity alone.
+Compare the reasons for professional variation with the local differences a standard might erase.
 
 ## III. Domain modules
 
 ### 1. Healing humans
 
-AI's core competence in medicine is often narrow pattern recognition that can help avoid common errors. Treat it as one component of a **learning health-care system**, not an autonomous diagnostician detached from clinicians, patients, and institutions.
+In the **learning health-care system**, pattern recognition is one contribution to diagnosis. Pasquale’s example of a score using expenditure as a proxy for need shows how less costly care could make a group appear less in need (p. 38).
 
 Audit:
 
@@ -101,7 +101,7 @@ Audit:
 - whether personalization expands care or fragments responsibility;
 - the therapy app's business model, confidentiality, evidence base, escalation path, and true client.
 
-“Better on average” does not mean appropriate for every patient. Unequal data can reproduce disparities, and a low-cost automated service can become a lower tier offered to people denied access to professionals. In care work, presence, touch, conversation, and noticing changes are productive activities even when throughput metrics classify them as delay.
+Compare a log a person can discuss with a therapist and a stand-alone service unable to recognize a disclosure requiring intervention. Preserving a friendly conversation can coexist with failure of a professional duty (pp. 45–46).
 
 ### 2. Beyond machine learners: education
 
@@ -115,11 +115,11 @@ Ask who gains authority when instruction becomes a set of measurable responses.
 - Who may inspect, correct, transfer, and delete the learner model?
 - Does the system create time for teachers to teach, or convert them into proctors for a vendor's metrics?
 
-Prefer robotic helpers that remove unsafe or mechanical burdens, make disability accommodations, support practice, and return interpretable information to educators. Resist the **new behaviorism** in which every action becomes a measurable stimulus-response opportunity and education's unquantified ends disappear.
+A voiceprint used to establish identity could feed a later classification of children. The proposal would keep educational data in that setting, with an exception for immediate danger (Pasquale, pp. 74–75).
 
 ### 3. The alien intelligence of automated media
 
-Automated media systems are not neutral mirrors of audience preference. Ranking, recommendation, advertising, and moderation create an attention environment optimized for platform objectives. Scale and opacity let owners disclaim responsibility for outcomes their architecture predictably amplifies.
+A familiar cartoon can lead by autoplay to disturbing parody. The ranking and sequence change the audience and context even when a platform creates neither video (p. 96).
 
 The diagnosis has three parts:
 
@@ -127,11 +127,11 @@ The diagnosis has three parts:
 2. **Wrecking ball of online attention** — optimization for engagement can reward outrage, manipulation, and compulsive use.
 3. **Algorithmic-governance limit** — legitimate public-sphere judgments require contestable standards, institutions, and professional responsibility; no ranking metric can settle inclusion and justice by itself.
 
-Restore responsibility through transparency about objectives and sponsorship, auditable processes, meaningful appeals, limits on behavioral targeting, and professional editorial commitments. The goal is not nostalgia for infallible gatekeepers, but accountable mediation.
+Identify who can change ranking objectives, disclose sponsorship and hear challenges to editorial choices.
 
 ### 4. Machines judging humans
 
-Scores promise consistency, speed, and inclusion but can convert partial proxies into total judgments. **Misrecognition as disrespect** occurs when a system assigns an identity, risk, merit, or intention that the person cannot meaningfully contest. The injury is not exhausted by statistical error; it includes being governed through an alien and reductive representation.
+**Misrecognition as disrespect.** An accurate face match cannot justify the category searched. The questions include why peaceful protesters are in a database at all and who authorized matching it against a crowd (p. 125).
 
 For credit, employment, insurance, education, welfare, policing, or sentencing, ask:
 
@@ -148,29 +148,29 @@ Improved accuracy is only one possible response. Compare limits on use, a ban wi
 
 Automation can make force easier to initiate, faster to escalate, and harder to attribute. The pro-automation case—precision, force protection, consistent compliance—must be weighed against identification error, context loss, proliferation, cyber vulnerability, lowered political cost of violence, and arms-race dynamics.
 
-Preserve meaningful human control where legal and moral judgment cannot be reduced to target recognition. Responsibility must include commanders, procuring institutions, designers, operators, and political leaders. The **logic of cooperation** asks how reciprocal restraint can be stabilized despite mistrust; barriers to bans are reasons to design verification and narrower agreements, not reasons to abandon restraint.
+The **logic of cooperation** asks what could sustain reciprocal restraint. The author’s mine-talks example contrasts a technical assurance of remote shutdown with a negotiated prohibition. A reversible intervention supplies a different guarantee (p. 157).
 
 ### 6. Political economy of automation
 
-Firm-level incentives favor labor substitution because wages appear as costs. At the social level, income from work sustains demand and gives people standing, security, and participation. “What consumers spend, workers earn” captures the macro connection that a balance sheet omits.
+Wages appear as costs to a firm and income sustaining demand and participation elsewhere. Worker representation could make scheduling respond to family or study time alongside cost (pp. 176–177).
 
 Policy must move from job training alone to **innovation governance**: shape which technologies receive finance, tax preference, procurement, infrastructure, and legal permission. Apply **subsidiarity** by locating decisions at the most local level capable of handling them while supporting public capacity above it.
 
-Do not assume universal basic income answers the loss of work, services, bargaining power, and social infrastructure. A **job guarantee** is a distinct proposal to finance needed work, especially care, education, maintenance, and ecological service. The point is not that one instrument always wins; it is that cash compensation cannot by itself govern the direction of innovation.
+Cash transfers and a **job guarantee** address different losses. Financing work in care, teaching or maintenance can build service capacity alongside income.
 
-Challenge the **cost disease** frame when rising expenditure in labor-intensive services reflects higher wages, better access, or more care rather than waste. Purposeful inefficiency—the caregiver who stays, listens, and notices—is sometimes the service's substance. Public finance is constrained by real resources, institutional capacity, inflation, and distribution, not a household-budget metaphor alone.
+**Cost disease.** A consultation about the goals of care or a student’s search for a vocation can take time because the desired outcome is itself unsettled (p. 187).
 
 ### 7. Computational power and human wisdom
 
-Automation ideology is cultural as well as economic. Narratives of interchangeability and machine superiority can make replacement appear natural before institutions choose it. Embodied human minds bring vulnerability, context, ambiguity, and social history that abstract information processors do not reproduce simply by generating persuasive outputs.
+Repetition can start with management. Executives routinely copying tactics rewarded by short-term market reactions make their own decisions look programmable (p. 228).
 
-Authenticity in art, care, and judgment concerns more than the artifact's surface. It includes a creator's situation, struggle, intention, relationships, and the audience's participation in a social practice. This does not deny machine-assisted creativity; it rejects the inference that behavioral similarity erases provenance and power.
+An apparent companion can reflect the priorities of investors and designers (p. 204). In care or art, the maker’s commitments and relationships matter even when an imitation persuades.
 
-Choose **more AI** versus **better AI** deliberately. Better AI supports maintenance, accountable institutions, shared capability, and human purposes. More AI merely increases scale, prediction, and substitution.
+The case for **better AI** turns on whose capacity and whose purposes an additional system serves.
 
 ## IV. The benefit of cost
 
-Cost is not automatically waste. Payment for a service is also income, capability, and social investment. Time spent explaining, deliberating, checking, teaching, or caring may be the mechanism that produces trust and quality. The relevant distinction is between avoidable burden and constitutive human effort.
+Time spent explaining, checking or caring can produce the very quality a service promises. Payment can sustain future capacity.
 
 Use a cost ledger:
 
@@ -188,7 +188,7 @@ Concede genuine savings explicitly. Then decide whether the saved resource was w
 
 ### AI legal neutrality · Abbott, introduction and chs. 1, 7
 
-The object of comparison is behavior in a defined activity. Accountability or human welfare can outweigh neutrality, and distinctive risks may call for AI-specific regulation. Legal advantages and penalties attached to the identity of the performer can distort the choice between human and machine. Remove that distortion where it improves the law’s underlying human purposes. A difference in capacity, risk or the operation of a remedy can justify different rules. A machine without human interests has no independent claim to moral desert. A useful legal fiction needs its own instrumental justification. (Introduction, pp. 3–4 and ch. 7, pp. 136–143.)
+Abbott compares behavior in a defined activity, drawing on the shift from inner thought to observable performance. A machine has no independent claim to desert. Removing a legal preference for either performer needs a human benefit. Distinctive hazards and accountability can justify special rules for AI (pp. 3–4, 25, 85, 142–143).
 
 **Compare actual alternatives.** An opaque system can reproduce human discrimination. A human decision-maker can also rationalize bias and resist correction. Compare what can be detected and changed on each side. Different error rates across groups can coexist with similar outcomes among equally scored people. The chosen measure affects the apparent comparison. Transparency can itself expose private records or confidential information. (Ch. 7, pp. 136–138.)
 
@@ -200,13 +200,17 @@ The object of comparison is behavior in a defined activity. Accountability or hu
 | Obviousness, ch. 5, pp. 101–104 | Include tools routinely used by practitioners. Shift to an inventive-AI comparator when that becomes standard for the field or problem. An exceptional laboratory system cannot establish ordinary practice by its mere existence. The proposed general comparator depends on a further speculative capability. |
 | Crime, ch. 6, pp. 129–133 | Distinguish an intentional human use of a machine from a hard-to-attribute autonomous harm. Compare direct punishment with civil liability or duties imposed on responsible people for their own failures. The case for criminalizing the machine weakens where alternatives achieve the benefit without the costly fiction. |
 
+A levy on firms with high profits and few workers might recover avoided payroll revenue. It could also penalize useful automation and businesses that employ little labor for other reasons (pp. 47–48). In the punishment debate, public condemnation might vindicate a victim even where deterrence is doubtful. Conversely, relying on ordinary civil remedies assumes that someone can show carelessness, a product defect or a relevant contract. These limits motivate a separate proposal to define a responsible person’s duties (pp. 116–117, 129–132).
+
+**Two possible comparators (pp. 104–105).** In the catalyst hypothetical, a tool that checks a researcher’s proposals changes what the skilled person can do. Routine machine generation of designs could instead shift the comparator. Choosing the most widely used system risks disadvantaging its own inventions. With two representative systems, excluding anything obvious to either would reject more applications than requiring obviousness to both. Which technology is typical and how multiple benchmarks combine are separate decisions.
+
 **Credit for creative work.** In the historical copyright discussion, treating the operator as author left minimal human input unresolved. The later US technology assessment entertained a computer's creative contribution while recognizing a separate difficulty in assigning authorship. Keep the incentive to protect a work separate from who could claim it (ch. 4, p. 81).
 
 **Black ice** tests the timing of the negligence comparison. A generally safer vehicle can be worse on ice. A blanket duty to automate based on fleet averages can penalize preferable human conduct. The performance question concerns what a reasonable system would have done in the conditions of this accident. The earlier decision to activate automation may require unavailable foresight. (Abbott, p. 69.)
 
 ### Complementarity and responsibility · Pasquale, chs. 1–2, 6–7
 
-**The work itself matters.** Replacement can be warranted for dangerous or degrading labor, with fair compensation and a transition for displaced workers. The case for retaining professional authority is strongest when meaningful work, the development of expertise and obligations to the community are part of the good being produced. Giving workers authority in return for public duties can strengthen distributed expertise. Preserving an insulated professional caste defeats that rationale. (P. 4.)
+Pasquale allows replacement of dangerous or degrading labor with compensation and support for transition. The case for professional authority is strongest where meaningful work, training successors and public duties help constitute the good produced (p. 4).
 
 **Radiology** separates sorting images from integrating findings across imaging, laboratory results and changing treatment possibilities. Remote outsourcing that began as night coverage can turn daytime consultation into a commodity. Moving lower-paying patients to a cheaper automated tier can also impoverish the evidence from which the whole learning system benefits. Higher per-image throughput may obscure both effects. (Ch. 2, pp. 42–44.)
 
@@ -220,11 +224,15 @@ The prospect of punishment after a military mistake offers little assurance if r
 
 **Privacy as rules** concerns how far human information is known and used. Information gives its holders power. A regime of unrestricted collection still allocates that power. A reaction of creepiness, a desire for secrecy or an opportunity to click a control captures only part of the stakes. (Richards, chs. 1–3 and conclusion, pp. 207–211.)
 
+Richards objects to reducing context to individual comfort. In his Target example, unrelated offers placed among baby coupons concealed the inference used to time the campaign. An apparent reduction in discomfort could accompany more effective manipulation. The *situated consumer* has competing demands on attention, tends to accept defaults and discounts remote risks. Giving that person another setting to manage leaves the retailer’s informational advantage intact. The objection to a diluted version of contextual integrity differs from the full normative assessment in the institutional module (pp. 87–88, 184–186).
+
 - **Identity.** Intellectual privacy gives people room to try out beliefs and develop identities. A profile that persistently feeds a prior preference back to its subject can narrow exploration. Identifiability sufficient for targeting matters even without a legal name. (Ch. 4.)
 - **Freedom.** Surveillance can deter the reading and association through which unpopular ideas develop, before any sanction. Sorting can also allocate opportunities. Compare a shopper's coupon with lighter scrutiny for a wealthy frequent flier. Ask what burden the classification shifts to others and whether it enables discrimination, blackmail or manipulation. (Ch. 5, pp. 143, 158.)
 - **Protection.** An institution needs information to serve someone, which creates a relationship of vulnerability. Trust can enable disclosure and cooperation. Placing the monitoring burden on each consumer overlooks both dependence and design choices that impede effective choice. (Ch. 6, especially pp. 196–205.)
 
 Four conditions for trust distinguish failures that a single privacy notice cannot cure. **Discretion** limits voluntary onward sharing. **Honesty** requires correcting misunderstandings about use. **Protection** guards against hostile third parties and limits damage after failure. **Loyalty** resists exploiting the person’s vulnerabilities for the institution’s short-term benefit within the relationship. A secure, accurately described practice can still manipulate the people it serves. These are normative criteria for information relationships, including work with Woodrow Hartzog, separate from any finding of an enforceable fiduciary duty. (Richards, pp. 202–203.)
+
+Connection and useful disclosure matter too. Before weighing privacy against innovation, identify the actual interest in identity, freedom or protection and the concrete benefit said to justify the incursion. These examples leave room for equality and deliberation (Richards, pp. 207–210).
 
 ## VII. What additional exclusion buys
 
@@ -232,15 +240,21 @@ Four conditions for trust distinguish failures that a single privacy notice cann
 
 **Two markets.** In the market for copies, greater protection can increase a creator’s return. In the market for new works, it can simultaneously increase the cost of expression for people building on earlier material. In the model, output rises when the revenue effect dominates and eventually falls if the input-cost effect takes over. Even the protection level maximizing the number of works need not maximize social surplus. (Ch. 3, especially pp. 73–76, figs. 3.1–3.2.)
 
+**A biographer’s problem (ch. 5, pp. 128, 134–135).** Giving an author control can spare the cost of bargaining with every recipient of a letter, though a two-sided correspondence complicates that saving. It may encourage candor and preserve a richer record. Hold the record fixed and restricting quotation makes it harder to convey the subject’s personality or show an inconsistency accurately. An unwilling writer also challenges the assumption that only bargaining costs prevented a license.
+
 **Criticism and substitution.** Licensing criticism can invite suppression or make criticism seem bought. Targeting the borrowed work gives parody a rationale that borrowing merely to mock something else lacks. A humorous retelling can still replace demand for the original. Amount is evidence about that risk. A reduction in demand because criticism persuades an audience operates differently from lost sales because viewers have received the original’s entertainment value. This economic argument for a narrower privilege leaves less room for satire than the transformative-purpose account in *Reclaiming Fair Use*. (Ch. 6, especially pp. 150–154.) Readers may recognize a borrowing even without express credit. Deception and infringement require separate inquiries (ch. 2, p. 61).
 
 **Alternative mechanisms.** Reliable marks lower search costs. If a mark moves without the assets that sustained quality, uninformed buyers may keep paying for the old product. A licensor sharing the reputation has a reason to monitor quality that a seller exiting the market can lose (pp. 184–185). Control of an older work may encourage maintenance, though new contributions may already earn protection. Damage to art can harm the artist's reputation, less plausibly when viewers know who altered it. (Chs. 7–10.)
+
+The distinctions matter at the margin. Capturing a generic term burdens rivals who must describe the product indirectly. A short initial term and renewal fee might release more works while leaving unusually valuable works protected longer. A reproduction can publicize a scarce original or diminish its appeal to collectors. Control of a commissioned sculpture’s design and evidence of employment can also point in different directions (pp. 191, 212, 256, 282).
 
 **Invention and disclosure.** Compare patenting with secrecy, independent competition and public funding. Disclosure can help rivals design around a process, weakening appropriation while spreading cost savings. Keeping useful inventions secret can lock out follow-on researchers. Patent protection can mitigate some costs of secrecy even if stronger rights have a small marginal effect on research spending. Protection against forcible or fraudulent appropriation can itself avoid wasteful defensive and acquisition costs. (Chs. 11 and 13, especially fig. 11.1 and pp. 306, 327, 354.)
 
 - A broad prospect may coordinate costly commercialization, but the initial holder may pursue the wrong research path. A larger prize can move wasteful racing upstream. Failed research alone cannot distinguish socially valuable search from rent seeking. (Ch. 11, pp. 315–320.)
 - Pooling truly blocking rights can reduce bargaining costs. Cross-licensing can preserve competing research centers. Combining substitutes can suppress competition, and a pool can reduce incentives to challenge weak patents. Concentrated producer interests may organize more effectively than dispersed buyers. A legislative victory is poor evidence of net benefit. (Chs. 14–15, especially pp. 382–384, 404.)
 - Litigation outcomes, patenting and research are distinct measures. The historical Federal Circuit analysis separates a change in **level** of R&D from a change in **growth rate**. Some specifications support an upward shift in level without a significant acceleration. The validity figures concern selected litigated cases. Neither result establishes the social return to broader coverage in a particular industry. (Ch. 12, tables 12.1 and 12.4 and pp. 346–347.)
+
+The concluding argument leaves the political mechanism unresolved. Examples of efficient legislation do not explain the overall expansion. The authors also find organized interests insufficient as a general explanation (pp. 422–424).
 
 ## VIII. Operational review protocol
 
