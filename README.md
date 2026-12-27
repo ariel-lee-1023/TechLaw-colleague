@@ -244,7 +244,7 @@ Run `python3 tools/validate_distillation.py` to reproduce the measurement. CI al
 versus maintainer-documentation boundary. See `fidelity-ledger/provenance.md` for corpus and method,
 and `fidelity-ledger/coverage.md` for the source-to-module acceptance ledger.
 
-The core costs about 3,583 estimated tokens. The optional crosswalk adds about 3,133. The hard cap still governs where a computed upper bound exceeds it. The general Books-to-Skill-Refs validator expects a flat, per-book layout and a slug-matched alias. Its layout check fails on this legacy package. The native validator checks the actual cluster contract. Separate content scans and link checks address different risks. The [evaluation scenarios](fidelity-ledger/acceptance-suite.json) are frozen. No controlled model comparison has been run.
+The core costs about 3,739 estimated tokens. The optional crosswalk adds about 3,133. The hard cap still governs where a computed upper bound exceeds it. The general Books-to-Skill-Refs validator expects a flat, per-book layout and a slug-matched alias. Its layout check fails on this legacy package. The native validator checks the actual cluster contract. Separate content scans and link checks address different risks. The [evaluation scenarios](fidelity-ledger/acceptance-suite.json) are frozen. No controlled model comparison has been run.
 
 ### Contributing
 
