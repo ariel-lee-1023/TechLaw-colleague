@@ -137,8 +137,11 @@ technology-law-expert-colleague/
 │   ├── provenance.md                     # corpus, method, budget record, boundaries
 │   ├── coverage.md                       # source responsibilities and exclusions
 │   ├── coverage-audit.md                 # evidence checks and limitations
-│   ├── reading-ledger.json               # source spans
-│   ├── reading-report.json               # reading expenditure
+│   ├── source-review-2026-12-27.md       # comparisons across thirteen works
+│   ├── allocation-2026-12-27.md          # module sizes and selection rationale
+│   ├── review-2026-12-27/                # dated reading ledger and report
+│   ├── reading-ledger.json               # earlier source spans
+│   ├── reading-report.json               # earlier reading expenditure
 │   └── acceptance-suite.json             # frozen evaluation scenarios
 ├── tools/
 │   └── validate_distillation.py          # stdlib budget/boundary validator
@@ -221,8 +224,9 @@ AI legal neutrality tests legal bias between comparable performers. Complementar
 
 ### Distillation quality and budgets
 
-This repository uses the Books-to-Skill-Refs discipline while preserving its pre-existing
-three-cluster architecture. The unit of loading is one analytical move. The latest revision used targeted source reading with checks of the original PDFs, including tables and figures. The [evidence audit](fidelity-ledger/coverage-audit.md) records selection limits and OCR risks.
+A merger remedy can change the assets available to a firm worldwide. A factory may be able to vary its product by changing a design file. The difference matters when deciding whether a local rule will travel. The [27 December 2026 source review](fidelity-ledger/source-review-2026-12-27.md) checks this and other contrasts against selected English PDF passages from all thirteen works. The [earlier evidence audit](fidelity-ledger/coverage-audit.md) records the original figure checks and OCR risks.
+
+The [allocation review](fidelity-ledger/allocation-2026-12-27.md) explains what each analytical move needs to preserve and measures the separate crosswalk. The local validator still applies its own cluster totals and limits.
 
 Each cluster is measured as a whole-load, text-heavy, `reference`-depth unit. The budget scales with
 the total number of source chapters or major sections feeding that cluster:
@@ -232,19 +236,19 @@ budget = 1,700 + (1,050 + 1,500 × sqrt(sections)) × 0.55
 acceptance band = budget ±10%          hard cap = 8,500 tokens
 ```
 
-Current realized sizes:
+The native validator measures each complete cluster in estimated tokens.
 
 | Runtime cluster | Source sections | Target | Allowed band | Realized |
 | --- | ---: | ---: | ---: | ---: |
-| institutional-reflex | 41 | 7,560 | 6,804–8,316 | 8,073 |
-| efficiency-refusal | 36 | 7,228 | 6,506–7,950 | 7,908 |
-| doctrinal-mechanics | 44 | 7,750 | 6,975–8,525 | 8,370 |
+| institutional-reflex | 41 | 7,560 | 6,804–8,316 | 8,068 |
+| efficiency-refusal | 36 | 7,228 | 6,506–7,950 | 7,852 |
+| doctrinal-mechanics | 44 | 7,750 | 6,975–8,525 | 8,239 |
 
 Run `python3 tools/validate_distillation.py` to reproduce the measurement. CI also checks the runtime
 versus maintainer-documentation boundary. See `fidelity-ledger/provenance.md` for corpus and method,
 and `fidelity-ledger/coverage.md` for the source-to-module acceptance ledger.
 
-The core costs about 3,739 estimated tokens. The optional crosswalk adds about 3,133. The hard cap still governs where a computed upper bound exceeds it. The general Books-to-Skill-Refs validator expects a flat, per-book layout and a slug-matched alias. Its layout check fails on this legacy package. The native validator checks the actual cluster contract. Separate content scans and link checks address different risks. The [evaluation scenarios](fidelity-ledger/acceptance-suite.json) are frozen. No controlled model comparison has been run.
+The core costs about 3,739 estimated tokens. The optional crosswalk adds about 3,312. The hard cap still governs where a computed upper bound exceeds it. The general Books-to-Skill-Refs validator expects a flat, per-book layout and a slug-matched alias. Its layout check fails on this legacy package. The native validator checks the actual cluster contract. Separate content scans and link checks address different risks. The [evaluation scenarios](fidelity-ledger/acceptance-suite.json) are frozen. No controlled model comparison has been run.
 
 ### Contributing
 

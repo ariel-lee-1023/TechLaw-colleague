@@ -2,42 +2,25 @@
 
 **Sources**: Dan L. Burk & Mark A. Lemley, *The Patent Crisis and How the Courts Can Solve It* (2009); Mark A. Lemley & Eugene Volokh, “Law, Virtual Reality, and Augmented Reality” (2018). Daniel J. Solove & Paul M. Schwartz, *Privacy Law Fundamentals* (2017), and Patricia Aufderheide & Peter Jaszi, *Reclaiming Fair Use* (2nd ed., 2018).
 **Coverage basis**: 44 source chapters/major sections | **Depth**: reference | **Budget**: 7,750 tokens (±10%)
-**Load when**: novel facts strain an existing legal category; a technology-specific statute is proposed; a court must choose among analogies or rationales; platform liability, virtual conduct, consent, privacy, or patent tailoring is at issue. Map a privacy dispute or assess a specific reuse. The 2017 privacy taxonomy supplies no current authority.
+**Load when**: compare legal analogies, operator duties, consent, proposed legislation or patent policy. Trace privacy issues or a specific reuse. The privacy survey is historical.
 
 ## Mental model: find the joint before designing a new building
 
-Start with the nearest existing doctrine. Break it into elements, rationales, administrability assumptions, and remedial consequences. Then identify the technical fact that changes one of those components. The central question is not whether the technology is unprecedented. It is whether the doctrine's **load-bearing rationale** still supports the same result.
-
-Novel technology usually presents several plausible analogies. Compare what each makes legally relevant, where it fits, where it breaks, and what consequence follows. Prefer an existing **policy lever** when a standard permits fact-sensitive tailoring. New legislation is justified only after showing that the doctrinal toolkit lacks an adequate lever.
+Which technical fact changes the **load-bearing rationale** for the nearest rule? Test competing analogies. Identify any authorized **policy lever** and the remaining gap a new statute would address.
 
 ## I. General diagnostic method
 
 ### 1. Frame at the right level
 
-Avoid “How should the law regulate VR/AI/software?” Identify actor, act, object, injury, jurisdiction, existing claim or defense, and requested remedy. Separate:
-
-- conduct from representation of conduct;
-- direct actor from intermediary;
-- physical injury from dignitary, informational, economic, and experiential harm;
-- factual impossibility from absence of intent;
-- legal scope from practical enforceability;
-- liability from remedy.
+Fix the actor, act, injury, forum, claim and remedy. Separate representation from conduct, intermediary from actor, intent from practical possibility, enforceability from legal scope and remedy from liability. Distinguish physical, dignitary, informational, financial and experiential harms.
 
 ### 2. Decompose the doctrine
 
-For each candidate rule, write:
-
-`elements → underlying rationales → assumptions about the world → institutional competence → remedy`
-
-An element may textually apply while its rationale does not; a rationale may survive while proof or remedy becomes impractical. State which problem exists. “The doctrine does not fit” is too coarse.
+Trace the elements to their purposes, factual assumptions, institutional authority and remedies. The text may reach conduct beyond the rationale. The rationale may survive where proof or relief becomes impractical.
 
 ### 3. Identify the load-bearing rationale
 
-A rule often rests on several stories. Determine which one actually explains the boundary at issue.
-
-Example: virtual indecent exposure. If the rule principally responds to observers' unwilling exposure and resulting unease, immersive presence can preserve the rationale. If public nudity functions chiefly as a proxy for feared physical attack, a remote avatar weakens it. The same statutory words can produce different results depending on the rationale carrying the weight.
-
-Use legislative text and history, precedent, protected interest, element structure, and remedial design. Do not invent a rationale solely to obtain the desired outcome.
+Virtual exposure could preserve the harm of an unwanted sight while diminishing the fear of physical attack. Which concern explains the rule's boundary? Check the text, history, precedent, elements, protected interest and remedy before selecting a rationale.
 
 ### 4. Build an analogy matrix
 
@@ -57,7 +40,7 @@ The **aeronautical chart versus Mushroom Encyclopedia** contrast illustrates cau
 
 ### 5. Locate the factual switch
 
-State the smallest fact that changes the result: haptic feedback rather than audiovisual display; default exposure rather than chosen content; platform creation rather than user content; technical indivisibility rather than cheap geofencing; a product containing one patent rather than thousands. A useful analysis tells the reader what additional fact to investigate.
+Identify the smallest fact that changes the result and how to verify it. Check haptic contact, exposure by default, platform authorship, feasible geofencing or the number of component patents as relevant.
 
 ### 6. Separate first exposure from future avoidance
 
@@ -74,7 +57,7 @@ A claim may exist but be unusable because the offender is anonymous, foreign, ju
 - **Distraction**: AR information competes with physical-world attention and can contribute to collision or injury.
 - **Immersion**: VR can produce physiological and emotional effects more like presence than observation, while remaining mediated representation.
 - **Image**: avatars separate displayed identity from physical appearance and permit alteration, impersonation, anonymity, and selective perception.
-- **Data**: systems must capture motion, gaze, voice, surroundings, interaction, and inferred reaction; the environment is simultaneously an experience and a record controlled by private entities.
+- **Data**. Motion, gaze, voice or surroundings may be recorded. Identify who controls the resulting record and the inferences drawn from it.
 
 Never reason from “virtual” alone. Identify which feature changes the doctrinal analysis.
 
@@ -115,7 +98,7 @@ The **magic circle** describes the bounded play context in which participants ac
 
 Consent varies by environment, rules, role, identity, sensation, and time. Entering a combat game may authorize simulated attack under known mechanics; it does not necessarily authorize sexualized contact, undisclosed haptics, doxxing, theft of externally valuable assets, or harm after withdrawal. When play produces real financial, bodily, or reputational consequences, distinguish consent to game mechanics from consent to those consequences.
 
-Impersonation can vitiate or alter consent when identity is material to the interaction. Ask what representation was false, whether the law treats that fact as material, who created it, and whether the participant reasonably relied.
+Impersonation can vitiate or alter consent when identity is material to the interaction. Ask what representation was false, whether the law treats that fact as material, who created it, and whether the participant reasonably relied. An applicant using a neutral avatar in an interview might instead conceal an irrelevant trait, much as a screen can in an audition. Ask what the other party was entitled to know. The discussion proposes a reduction in bias as a possibility for interviews (pp. 1068–1069).
 
 ### 5. Direct tort and criminal liability
 
@@ -131,7 +114,7 @@ Pressure to sue identifiable, solvent operators arises when direct actors are un
 - **negligent design or undertaking**: operator controls could foreseeably reduce harm, subject to burden and liberty costs;
 - **negligent entrustment/supervision**: operator gives access or fails to respond despite relevant knowledge, where doctrine recognizes a duty;
 - **vicarious or direct content liability**: depends on operator participation and intermediary-immunity rules;
-- **contract**: terms may allocate risk but face assent, unconscionability, public-policy, and necessity limits.
+- **contract**: terms may allocate risk but face assent, unconscionability, public-policy, and necessity limits. A waiver for negligent physical injury in voluntary recreation could face a different objection if access becomes practically necessary to work. Identify alternatives to acceptance and the provider's ability to prevent injury (pp. 1116–1117).
 
 Under the law discussed in the source, **47 U.S.C. § 230** generally limits claims that treat an interactive computer service as publisher or speaker of user-provided information. Do not state current scope without checking current law. Intellectual-property claims have distinct statutory treatment. Ask whether the operator materially created the actionable content, whether the duty is independent of publication, and what relief is sought.
 
@@ -171,7 +154,7 @@ Key mechanisms:
 - **patent holdup** — a right discovered after investment can extract value created by switching costs or product integration rather than by the invention;
 - **rational ignorance** — firms in dense patent fields may innovate first because clearance is infeasible, then bargain or litigate later.
 
-Do not conclude that patents are uniformly harmful. Compare benefits and costs within the relevant innovation ecology.
+The same reform can help an inventor obtain a patent and leave that inventor less free to operate. Lowering the obviousness threshold can give improvers more claims on which an earlier inventor now depends. Count the rights others obtain as well as the one acquired (Burk & Lemley, p. 64).
 
 ### 2. Diversity of innovation
 
@@ -214,7 +197,7 @@ The theories conflict when treated as universal accounts. Treat each as a model 
 
 Industry-specific legislation appears direct but invites boundary disputes, lobbying, rent-seeking, ossification, and **balkanization** of a nominally general system. Technological categories change faster than statutes and firms can characterize inventions strategically to enter favorable regimes. Broad legislative reform can also stall because industries need opposing prescriptions.
 
-This does not mean courts are always superior. Congress should set distributional choices, create new institutions, or alter clear statutory commands. The narrower claim is that flexible standards often already authorize courts to respond to technology-specific facts without separate codes.
+**Institutional disagreement.** The book contrasts special legislation, including both pharmaceutical term extensions and protection for some generic experimentation, with adjustment through common standards (pp. 95–96). Its argument assigns courts the unique flexibility and competence to revise assessments as industries change. Its own sector portraits are provisional, down to differences among inventions within one sector (pp. 164–165). For application here, identify actual judicial authority separately. A change to a clear statutory command needs a legislative route.
 
 ### 2. Rules, standards, and institutional competence
 
@@ -264,14 +247,14 @@ Remedy tailoring can address holdup without denying validity. Keep the liability
 
 | Setting | Distinction that changes the research path |
 | --- | --- |
-| Media, ch. 3 | Intrusion concerns obtaining information. Publication of private facts, false light and appropriation raise different questions about dissemination, impression and use of identity. Test speech protections separately. |
+| Media, ch. 3 | In the account of *Nader*, a search for confidential information could exceed ordinary observation even in public. Intrusion can occur without publication. For disclosure, false light or appropriation examine dissemination, impression or use of identity and speech protection separately (PDF pp. 72–73). |
 | State access, chs. 4–5, 7 | Separate domestic investigation from foreign intelligence and public-records access. Distinguish a constitutional search, interception, stored material and dialing or routing data. A disclosure request raises exemptions distinct from obligations governing an agency’s own record system. |
 | Health, ch. 6 | Identify the covered entity or business associate, the information and the relationship. Health content alone leaves coverage open. Separate confidentiality, legally compelled disclosures, warning duties, breach response and state protections. Regulatory enforcement does not itself give a patient a private claim. |
 | Financial and consumer data, chs. 8–9 | Distinguish the role of a consumer reporting agency furnishing a consumer report from the status of a financial institution. For FTC theories, compare a material misleading practice with substantial injury that a consumer cannot reasonably avoid and that countervailing benefits do not outweigh. The two can overlap. |
 | Education and work, chs. 11–12 | Identify who maintains a record and why. Treatment and law-enforcement records can raise different coverage questions from ordinary education records. Distinguish public from private employers, then test monitoring, consent and protections for collective activity separately. |
 | International flows, ch. 13 | Distinguish general information principles, territorial coverage and a legal basis for transfer. A country list or an old adequacy or contractual mechanism cannot establish a present route. |
 
-**Enforcement and preemption matrices** (ch. 9, pp. 185–192). Test private standing and a statutory cause of action separately. Identify the authorized enforcer, monetary or equitable relief, fee provisions, possible criminal exposure and the reach of any preemption clause. Federal coverage alone cannot resolve overlapping state protections.
+**Enforcement and preemption matrices** (ch. 9, pp. 185–192). Test private standing and a statutory cause of action separately. Identify the authorized enforcer, monetary or equitable relief, fee provisions, possible criminal exposure and the reach of any preemption clause. Federal coverage alone cannot resolve overlapping state protections. In the airline privacy-policy examples (PDF p. 182), examine whether the notice supports a contractual promise, whether reliance was alleged and whether compensable loss was shown. A regulatory deception theory answers none of these by itself.
 
 **Breach chart** (ch. 10, pp. 205–207). Keep safeguards and notice apart. Compare access, acquisition, misuse and risk of harm as possible triggers. A threshold for notice differs from an exception based on an assessment of harm. Check required consultations, then distinguish notices to people, data owners, regulators and reporting agencies. The chart’s private-action column is independent of the recipient column. Rebuild the affected jurisdictions’ rows from current primary sources before relying on any of them.
 
@@ -283,20 +266,16 @@ Remedy tailoring can address holdup without denying validity. Keep the liability
 2. Justify how much the purpose requires, including the importance of what was taken. Proportionality is relative to that use and the practices of the field. A short excerpt can supply the main attraction. A longer use can be necessary to make a point.
 3. Test the explanation against purpose and character, the nature of the source, amount and substantiality, and effects on markets for the work and derivatives. Distinguish the practical two-question heuristic from the analysis of all four factors. A community code supplies reasons and limits grounded in practice. It creates no safe harbor. (Chs. 6–10, especially pp. 91–92, 165–166.)
 
+**Which custom?** The negotiated classroom photocopying guidelines identified a narrow area of agreement. Treating their numerical limits as the boundary of lawful teaching turned that agreement into a restriction. Later multimedia guidance won official endorsement despite disagreement among educators and librarians. Check who agreed, on what uses, and with what authority (pp. 24, 121–123).
+
 **Documentary limits** (appendix B, pp. 188–195). Incidental material should be integral to the recorded scene, credited and undirected. Editing to the beat of captured music or carrying it over a cut can turn environmental sound into a substitute soundtrack. For indispensable historical illustration, the statement separately considers suitable substitutes, licensing availability on reasonable terms, necessity and disproportionate reliance on one source. Those conditions belong to that category. They do not impose a universal duty to ask first.
 
 The practical account allows a different critical or illustrative purpose to matter beyond parody, including some satire. The narrower economic case asks why this particular target had to be borrowed and whether amusement substitutes for the original. Identify what each account treats as the cost of insisting on permission. Both are analytical aids. Verify the governing law for the specific use. (Ch. 10 and Landes & Posner, ch. 6.)
 
 ## VII. Decision rules
 
-- When a novel artifact carries information into physical action, compare its causal integration with a chart and with an encyclopedia.
-- When immersive conduct is vivid, identify whether the claimed harm is bodily, experiential, dignitary, informational, economic, or reputational before classifying it.
-- When filtering is offered as the answer, test default settings, first exposure, informed choice, unequal burden, and harms filtering cannot prevent.
-- When game participation is called consent, define the magic circle's scope, rules, identity conditions, exit, and real-world spillovers.
-- When a direct wrongdoer is hard to reach, do not leap to platform liability; map duty, control, knowledge, immunity, privacy, speech, and design alternatives.
-- When digital identity is altered, separate private perception, publication, impersonation, commercial use, and source confusion.
-- When a patent dispute is framed as industry-specific, replace the label with an innovation profile.
-- When patent theories conflict, test their factual predicates rather than selecting one as universally correct.
-- When a general standard contains a policy lever, tailor transparently through the relevant fact and limiting principle before seeking a specialty statute.
-- When holdup drives concern, keep validity, scope, injunction, royalty base, and apportionment analytically separate.
-- When current law matters, verify statutes and precedent; these sources supply analytical structure, not a 2026 authority update.
+- Compare information integrated into an act with information a reader independently applies. Identify the injury and its causal path before choosing an analogy.
+- For filters, check defaults, first exposure and who bears the burden. For play, check consent to the specific act, identity, withdrawal and effects beyond the game.
+- For a distant wrongdoer, identify a separate ground for operator responsibility and its costs for privacy and speech. Distinguish perception, publication, impersonation and source confusion.
+- For patents, test rival theories against how the invention is made and commercialized. Tie an available standard to the fact that warrants adjustment. For holdup, separate validity, scope, injunction, royalty base and apportionment.
+- Check primary authority for the relevant place and date before drawing a legal conclusion.

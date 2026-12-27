@@ -1,0 +1,510 @@
+{
+  "sources": {
+    "A": {
+      "title": "Anu Bradford — The Brussels Effect (2020)",
+      "language": "English",
+      "pdf": "The Brussels Effect How the European Union Rules the World (Anu Bradford).pdf",
+      "pdf_sha256": "882429b89b56df4670bc1cb2d43ad64fa601d30fea1f5990810944f921e7ead0",
+      "pages": 425,
+      "lines": 19829,
+      "output_budget": 1100,
+      "identity": "Original PDF located by title and edition"
+    },
+    "B": {
+      "title": "Anu Bradford — Digital Empires (2023)",
+      "language": "English",
+      "pdf": "Digital Empires The Global Battle to Regulate Technology (Anu Bradford).pdf",
+      "pdf_sha256": "80b03cbf60d592060706a6b7d49048b6703033b696d6a417028e9d8ef9a3a4eb",
+      "pages": 653,
+      "lines": 29587,
+      "output_budget": 1100,
+      "identity": "Original PDF located by title and edition"
+    },
+    "C": {
+      "title": "Ryan Calo — Law and Technology: A Methodical Approach (2025)",
+      "language": "English",
+      "pdf": "Law and Technology. A Methodical Approach (Ryan Calo).pdf",
+      "pdf_sha256": "a76e9902447ea2449d86490bc6e4e4b14fd46ca55faafc3dd79bcf31597550c0",
+      "pages": 160,
+      "lines": 7586,
+      "output_budget": 1100,
+      "identity": "Matches historical PDF digest"
+    },
+    "J": {
+      "title": "Sheila Jasanoff — Science at the Bar: Law, Science, and Technology in America (1995)",
+      "language": "English",
+      "pdf": "Science at the Bar Law, Science, and Technology in America (Sheila Jasanoff).pdf",
+      "pdf_sha256": "0cc844117945a562b4d17b831594c1f2a3ecf0d52cddec5c0bf1d50b726b06bf",
+      "pages": 304,
+      "lines": 12364,
+      "output_budget": 1100,
+      "identity": "Matches historical PDF digest"
+    },
+    "N": {
+      "title": "Helen Nissenbaum — Privacy in Context: Technology, Policy, and the Integrity of Social Life (2010)",
+      "language": "English",
+      "pdf": "Privacy in Context Technology, Policy, and the Integrity of Social Life (Helen Nissenbaum).pdf",
+      "pdf_sha256": "3085f37ef5db35180e68749ca9f77c944b736f7d731ad6ca91e3d868e7442706",
+      "pages": 305,
+      "lines": 11317,
+      "output_budget": 1100,
+      "identity": "Matches historical PDF digest"
+    },
+    "R": {
+      "title": "Frank Pasquale — New Laws of Robotics: Defending Human Expertise in the Age of AI (2020)",
+      "language": "English",
+      "pdf": "New Laws of Robotics Defending Human Expertise in the Age of AI (Frank Pasquale).pdf",
+      "pdf_sha256": "7f1c138ac135b714595aba985c23511dd159a49744e5dfa8b8b039467ee670c1",
+      "pages": 341,
+      "lines": 13765,
+      "output_budget": 1100,
+      "identity": "Matches historical PDF digest"
+    },
+    "X": {
+      "title": "Ryan Abbott — The Reasonable Robot: Artificial Intelligence and the Law (2020)",
+      "language": "English",
+      "pdf": "The reasonable robot (Ryan Abbot).pdf",
+      "pdf_sha256": "551b152ace0541088371dce4958af74f7cc3acf3904e70d0ac7b4c6b20c8071f",
+      "pages": 165,
+      "lines": 6994,
+      "output_budget": 1100,
+      "identity": "Matches historical PDF digest"
+    },
+    "Y": {
+      "title": "Neil Richards — Why Privacy Matters (2022)",
+      "language": "English",
+      "pdf": "Why Privacy Matters (Neil Richards).pdf",
+      "pdf_sha256": "4dc9012cc8f762e4379c85ee64c0591e552b5bec9e518171622efddf08e9b277",
+      "pages": 305,
+      "lines": 11823,
+      "output_budget": 1100,
+      "identity": "Matches historical PDF digest"
+    },
+    "L": {
+      "title": "William M. Landes & Richard A. Posner — The Economic Structure of Intellectual Property Law (2003)",
+      "language": "English",
+      "pdf": "The Economic Structure of Intellectual Property Law (William M. Landes, WILLIAM M AUTOR LANDES etc.).pdf",
+      "pdf_sha256": "37ece3f9d5c55379ff7f127e315a30705ddce20de01b70c5241a34565dc4a679",
+      "pages": 449,
+      "lines": 20214,
+      "output_budget": 1100,
+      "identity": "Matches historical PDF digest"
+    },
+    "Q": {
+      "title": "Dan L. Burk & Mark A. Lemley — The Patent Crisis and How the Courts Can Solve It (2009)",
+      "language": "English",
+      "pdf": "The Patent Crisis and How the Courts Can Solve It (Dan L. Burk Mark A. Lemley).pdf",
+      "pdf_sha256": "cada2cc19dda059ea094372bb0655525586ce2b5c0fbc222eaf026f765a373ce",
+      "pages": 224,
+      "lines": 9209,
+      "output_budget": 1100,
+      "identity": "Matches historical PDF digest"
+    },
+    "V": {
+      "title": "Mark A. Lemley & Eugene Volokh — Law, Virtual Reality, and Augmented Reality (article, 2018)",
+      "language": "English",
+      "pdf": "Law, Virtual Reality, and Augmented Reality (Mark A. Lemley and Eugene Volokh).pdf",
+      "pdf_sha256": "4558932a753e88c07ffbc2f101ea9ae1041d55acbdc23dd54af320555a1154b8",
+      "pages": 88,
+      "lines": 4016,
+      "output_budget": 1100,
+      "identity": "Original PDF located by title and edition"
+    },
+    "S": {
+      "title": "Daniel J. Solove & Paul M. Schwartz — Privacy Law Fundamentals (2017)",
+      "language": "English",
+      "pdf": "Privacy Law Fundamentals (Daniel J. Solove, Paul M. Schwartz).pdf",
+      "pdf_sha256": "243a89e5a754bc1bae9fd58ee6fb34011cfe36601a86ec10a7f97aadcc6a6c6c",
+      "pages": 322,
+      "lines": 14954,
+      "output_budget": 1100,
+      "identity": "Matches historical PDF digest"
+    },
+    "F": {
+      "title": "Patricia Aufderheide & Peter Jaszi — Reclaiming Fair Use: How to Put Balance Back in Copyright (2nd ed., 2018)",
+      "language": "English",
+      "pdf": "Reclaiming Fair Use How to Put Balanc....pdf",
+      "pdf_sha256": "3e5d3861e1d1bc68bdd0f816a2678033288563f6194b37c39bc0dc7048454c9e",
+      "pages": 254,
+      "lines": 10547,
+      "output_budget": 1100,
+      "identity": "Matches historical PDF digest"
+    }
+  },
+  "reads": [
+    {
+      "source": "A",
+      "start": 2876,
+      "end": 2905,
+      "tokens": 580,
+      "reason": "Review argument and qualifications against references/clusters/institutional-reflex.md",
+      "pdf": [
+        77,
+        77
+      ]
+    },
+    {
+      "source": "A",
+      "start": 11774,
+      "end": 11801,
+      "tokens": 458,
+      "reason": "Review argument and qualifications against references/clusters/institutional-reflex.md",
+      "pdf": [
+        294,
+        295
+      ]
+    },
+    {
+      "source": "B",
+      "start": 6331,
+      "end": 6357,
+      "tokens": 337,
+      "reason": "Review argument and qualifications against references/clusters/institutional-reflex.md",
+      "pdf": [
+        186,
+        186
+      ]
+    },
+    {
+      "source": "B",
+      "start": 10728,
+      "end": 10756,
+      "tokens": 496,
+      "reason": "Review argument and qualifications against references/clusters/institutional-reflex.md",
+      "pdf": [
+        310,
+        311
+      ]
+    },
+    {
+      "source": "C",
+      "start": 3276,
+      "end": 3301,
+      "tokens": 436,
+      "reason": "Review argument and qualifications against references/clusters/institutional-reflex.md",
+      "pdf": [
+        76,
+        76
+      ]
+    },
+    {
+      "source": "C",
+      "start": 5034,
+      "end": 5064,
+      "tokens": 538,
+      "reason": "Review argument and qualifications against references/clusters/institutional-reflex.md",
+      "pdf": [
+        111,
+        111
+      ]
+    },
+    {
+      "source": "C",
+      "start": 5065,
+      "end": 5084,
+      "tokens": 207,
+      "reason": "Review argument and qualifications against references/clusters/institutional-reflex.md",
+      "pdf": [
+        111,
+        112
+      ]
+    },
+    {
+      "source": "J",
+      "start": 3683,
+      "end": 3712,
+      "tokens": 435,
+      "reason": "Review argument and qualifications against references/clusters/institutional-reflex.md",
+      "pdf": [
+        101,
+        102
+      ]
+    },
+    {
+      "source": "J",
+      "start": 5552,
+      "end": 5574,
+      "tokens": 297,
+      "reason": "Review argument and qualifications against references/clusters/institutional-reflex.md",
+      "pdf": [
+        148,
+        148
+      ]
+    },
+    {
+      "source": "J",
+      "start": 5575,
+      "end": 5593,
+      "tokens": 266,
+      "reason": "Review argument and qualifications against references/clusters/institutional-reflex.md",
+      "pdf": [
+        148,
+        148
+      ]
+    },
+    {
+      "source": "N",
+      "start": 8137,
+      "end": 8161,
+      "tokens": 478,
+      "reason": "Review argument and qualifications against references/clusters/institutional-reflex.md",
+      "pdf": [
+        231,
+        231
+      ]
+    },
+    {
+      "source": "N",
+      "start": 8259,
+      "end": 8289,
+      "tokens": 544,
+      "reason": "Review argument and qualifications against references/clusters/institutional-reflex.md",
+      "pdf": [
+        234,
+        235
+      ]
+    },
+    {
+      "source": "N",
+      "start": 8290,
+      "end": 8311,
+      "tokens": 415,
+      "reason": "Review argument and qualifications against references/clusters/institutional-reflex.md",
+      "pdf": [
+        235,
+        235
+      ]
+    },
+    {
+      "source": "R",
+      "start": 2252,
+      "end": 2271,
+      "tokens": 325,
+      "reason": "Review argument and qualifications against references/clusters/efficiency-refusal.md",
+      "pdf": [
+        71,
+        71
+      ]
+    },
+    {
+      "source": "R",
+      "start": 4494,
+      "end": 4523,
+      "tokens": 493,
+      "reason": "Review argument and qualifications against references/clusters/efficiency-refusal.md",
+      "pdf": [
+        131,
+        131
+      ]
+    },
+    {
+      "source": "R",
+      "start": 4524,
+      "end": 4545,
+      "tokens": 316,
+      "reason": "Review argument and qualifications against references/clusters/efficiency-refusal.md",
+      "pdf": [
+        131,
+        132
+      ]
+    },
+    {
+      "source": "X",
+      "start": 2020,
+      "end": 2054,
+      "tokens": 608,
+      "reason": "Review argument and qualifications against references/clusters/efficiency-refusal.md",
+      "pdf": [
+        52,
+        53
+      ]
+    },
+    {
+      "source": "X",
+      "start": 3642,
+      "end": 3662,
+      "tokens": 403,
+      "reason": "Review argument and qualifications against references/clusters/efficiency-refusal.md",
+      "pdf": [
+        90,
+        90
+      ]
+    },
+    {
+      "source": "X",
+      "start": 2055,
+      "end": 2069,
+      "tokens": 292,
+      "reason": "Review argument and qualifications against references/clusters/efficiency-refusal.md",
+      "pdf": [
+        53,
+        53
+      ]
+    },
+    {
+      "source": "Y",
+      "start": 5456,
+      "end": 5487,
+      "tokens": 547,
+      "reason": "Review argument and qualifications against references/clusters/efficiency-refusal.md",
+      "pdf": [
+        151,
+        152
+      ]
+    },
+    {
+      "source": "Y",
+      "start": 6058,
+      "end": 6083,
+      "tokens": 478,
+      "reason": "Review argument and qualifications against references/clusters/efficiency-refusal.md",
+      "pdf": [
+        167,
+        167
+      ]
+    },
+    {
+      "source": "L",
+      "start": 2681,
+      "end": 2704,
+      "tokens": 439,
+      "reason": "Review argument and qualifications against references/clusters/efficiency-refusal.md",
+      "pdf": [
+        68,
+        68
+      ]
+    },
+    {
+      "source": "L",
+      "start": 7941,
+      "end": 7973,
+      "tokens": 555,
+      "reason": "Review argument and qualifications against references/clusters/efficiency-refusal.md",
+      "pdf": [
+        191,
+        191
+      ]
+    },
+    {
+      "source": "L",
+      "start": 7986,
+      "end": 8025,
+      "tokens": 727,
+      "reason": "Review argument and qualifications against references/clusters/efficiency-refusal.md",
+      "pdf": [
+        192,
+        192
+      ]
+    },
+    {
+      "source": "Q",
+      "start": 2366,
+      "end": 2397,
+      "tokens": 578,
+      "reason": "Review argument and qualifications against references/clusters/doctrinal-mechanics.md",
+      "pdf": [
+        70,
+        70
+      ]
+    },
+    {
+      "source": "Q",
+      "start": 3530,
+      "end": 3567,
+      "tokens": 653,
+      "reason": "Review argument and qualifications against references/clusters/doctrinal-mechanics.md",
+      "pdf": [
+        99,
+        100
+      ]
+    },
+    {
+      "source": "Q",
+      "start": 6217,
+      "end": 6247,
+      "tokens": 526,
+      "reason": "Review argument and qualifications against references/clusters/doctrinal-mechanics.md",
+      "pdf": [
+        168,
+        169
+      ]
+    },
+    {
+      "source": "V",
+      "start": 807,
+      "end": 838,
+      "tokens": 555,
+      "reason": "Review argument and qualifications against references/clusters/doctrinal-mechanics.md",
+      "pdf": [
+        18,
+        19
+      ]
+    },
+    {
+      "source": "V",
+      "start": 3010,
+      "end": 3037,
+      "tokens": 421,
+      "reason": "Review argument and qualifications against references/clusters/doctrinal-mechanics.md",
+      "pdf": [
+        66,
+        67
+      ]
+    },
+    {
+      "source": "S",
+      "start": 3652,
+      "end": 3682,
+      "tokens": 326,
+      "reason": "Review argument and qualifications against references/clusters/doctrinal-mechanics.md",
+      "pdf": [
+        72,
+        73
+      ]
+    },
+    {
+      "source": "S",
+      "start": 8259,
+      "end": 8292,
+      "tokens": 361,
+      "reason": "Review argument and qualifications against references/clusters/doctrinal-mechanics.md",
+      "pdf": [
+        182,
+        182
+      ]
+    },
+    {
+      "source": "F",
+      "start": 1212,
+      "end": 1246,
+      "tokens": 577,
+      "reason": "Review argument and qualifications against references/clusters/doctrinal-mechanics.md",
+      "pdf": [
+        37,
+        38
+      ]
+    },
+    {
+      "source": "F",
+      "start": 5040,
+      "end": 5068,
+      "tokens": 494,
+      "reason": "Review argument and qualifications against references/clusters/doctrinal-mechanics.md",
+      "pdf": [
+        135,
+        136
+      ]
+    },
+    {
+      "source": "F",
+      "start": 5089,
+      "end": 5108,
+      "tokens": 345,
+      "reason": "Review argument and qualifications against references/clusters/doctrinal-mechanics.md",
+      "pdf": [
+        137,
+        137
+      ]
+    }
+  ]
+}

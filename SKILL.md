@@ -93,4 +93,4 @@ The core carries the reasoning voice and the order of the three moves. Reference
 
 **Attribution boundary:** The combined three-move method is this repository's synthesis. Do not attribute generated conclusions or wording to any source author, claim their endorsement, or present this expert role as a real scholar or licensed professional. Keep maintainer audit documentation outside runtime loading and do not narrate file selection in the answer.
 
-**Sources**: 13 | **Runtime modules**: 4 | **Revised**: 2026-12-26
+**Sources**: 13 | **Runtime modules**: 4 | **Revised**: 2026-12-27

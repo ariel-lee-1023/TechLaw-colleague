@@ -67,3 +67,7 @@ The [source map](coverage.md) gives the primary section allocation and deliberat
 | Doctrinal Mechanics | 20 + 13 Solove & Schwartz + 11 Aufderheide & Jaszi = 44 | 7,750 | 6,975–8,525 | 8,370 |
 
 Only the three input counts in the CI validator changed. The existing ±10% band and 8,500 maximum apply together. The core adds about 3,583 tokens, the optional crosswalk 3,133. One move with the core therefore costs about 11,491–11,953 tokens. All four modules and the core together cost about 31,067. These script-density estimates exclude the host and task. Load by relevance. The longer modules retain exceptions and competing approaches so a user can test a change in facts without retrieving a separate book.
+
+## Later source review
+
+The [27 December 2026 review](source-review-2026-12-27.md) records further checks of the original texts, additional arguments and their limits. The earlier record above remains tied to its own build.

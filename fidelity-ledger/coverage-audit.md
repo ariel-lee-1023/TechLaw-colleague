@@ -32,3 +32,7 @@ Reviewed the revised passages in all three clusters and the frameworks crosswalk
 - Native validator, core and reference injection scans, relative links, heading anchors, discovery target, and routing to all four modules passed. Three README diagrams rendered locally in Mermaid 11 and were visually inspected. GitHub display was not tested.
 - The generic published-repository check rejects the legacy tools directory, nested clusters, lack of per-book filenames and the historical discovery-name difference. The native check remains authoritative for the requested layout. The alias points to the canonical root.
 - Ten [acceptance scenarios](acceptance-suite.json) and their criteria were frozen before extraction, five in each partition. The runner’s minimal baseline prompt was added afterward without changing cases or criteria. No controlled independent model prediction or grading run was available. No baseline gain or behavioral acceptance is claimed.
+
+## Later source review
+
+The [27 December 2026 review](source-review-2026-12-27.md) records further checks of the original texts, additional arguments and their limits. The earlier record above remains tied to its own build.

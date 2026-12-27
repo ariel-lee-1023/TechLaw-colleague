@@ -86,3 +86,7 @@ The first five entries above describe the previous build. These additions use se
 | 3 VI | Aufderheide & Jaszi, chs. 1–11 and supporting appendices | Clearance culture, court factors, codes, purpose and proportionality, incidental capture, historical illustration, contracts and territorial limits | No reproduction of codes, categorical safe harbor or claim of current case law. |
 
 The framework crosswalk and core synthesize these distinctions without introducing an extra move. Cross-move uses of an economic argument do not count its source chapters twice.
+
+## Later source review
+
+The [27 December 2026 review](source-review-2026-12-27.md) records further checks of the original texts, additional arguments and their limits. The earlier record above remains tied to its own build.

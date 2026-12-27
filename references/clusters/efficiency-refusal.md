@@ -105,11 +105,11 @@ Audit:
 
 ### 2. Beyond machine learners: education
 
-Education has plural purposes: knowledge, capability, civic formation, social development, judgment, and the experience of learning with others. A simple neoliberal vision reduces it to measurable human-capital outputs and treats teaching as content delivery.
+Education includes knowledge, judgment, civic formation and learning with others. In one school example, faces were matched to human labels of attention. Another system ranked behavior publicly. The first inference turns appearance into a measure of learning. The ranking adds a reason for classmates to police one another (Pasquale, ch. 3, p. 60).
 
-Ask of educational technology:
+Ask who gains authority when instruction becomes a set of measurable responses.
 
-- Who is the teaching robot working for: student, teacher, school, parent, vendor, or future employer?
+- Whose interests govern the system when a student's, teacher's and vendor's aims conflict?
 - Does personalization expand a teacher's ability to respond, or isolate students in behaviorist feedback loops?
 - Does continuous attention monitoring improve learning or normalize surveillance and obedience?
 - Who may inspect, correct, transfer, and delete the learner model?
@@ -142,7 +142,7 @@ For credit, employment, insurance, education, welfare, policing, or sentencing, 
 - Does scoring induce people to internalize obedience to opaque criteria?
 - Can institutions be scored from below by workers, customers, and affected communities?
 
-Turn the tables on judgmental AI: evaluate the evaluator's power, objectives, error distribution, and accountability. “Objective” should mean a claim open to validation, not an aura conferred by computation.
+Improved accuracy is only one possible response. Compare limits on use, a ban with narrow permission, and genuine human appeal. Repeated allegations of neglect might warrant observation in a hospital even if routine classroom monitoring is unacceptable. Permission to observe would still leave open who may assess the quality of care or the worth of a worker (ch. 5, pp. 120–121).
 
 ### 5. Autonomous forces
 
@@ -194,11 +194,13 @@ The object of comparison is behavior in a defined activity. Accountability or hu
 
 | Proposed reform in *The Reasonable Robot* | Mechanism and limit |
 | --- | --- |
-| Tax, ch. 2, pp. 43–49 | Hold productivity fixed. A firm may still automate because taxes on labor and capital differ. Offsetting preferences or withdrawing a subsidy addresses that distortion. Replacing revenue lost as the wage base shrinks is a further fiscal choice. |
+| Tax, ch. 2, pp. 42–49 | At equal productivity and total cost over seven years, earlier equipment deductions can have greater present value than wage deductions spread over the term. The example assumes available cash and accelerated depreciation. Software may face different timing. Removing this preference and replacing lost wage revenue are distinct choices. |
 | Tort, ch. 3, pp. 64–70 | Evaluate AI conduct against reasonable human performance under a proposed negligence standard. Once automation is practical and safer than the average person, shift the benchmark for both to the **reasonable robot**. Distinguish the benchmark from who pays, including owner or producer and their insurers. |
 | Invention, ch. 4, pp. 77–91 | Rewarding AI-generated inventions can encourage people to develop and deploy inventive tools. Crediting the actual machine contribution can protect the signal of human inventorship. Attribution, patent eligibility and ownership are separate. These incentive claims do not depend on a machine owning the right. |
 | Obviousness, ch. 5, pp. 101–104 | Include tools routinely used by practitioners. Shift to an inventive-AI comparator when that becomes standard for the field or problem. An exceptional laboratory system cannot establish ordinary practice by its mere existence. The proposed general comparator depends on a further speculative capability. |
 | Crime, ch. 6, pp. 129–133 | Distinguish an intentional human use of a machine from a hard-to-attribute autonomous harm. Compare direct punishment with civil liability or duties imposed on responsible people for their own failures. The case for criminalizing the machine weakens where alternatives achieve the benefit without the costly fiction. |
+
+**Credit for creative work.** In the historical copyright discussion, treating the operator as author left minimal human input unresolved. The later US technology assessment entertained a computer's creative contribution while recognizing a separate difficulty in assigning authorship. Keep the incentive to protect a work separate from who could claim it (ch. 4, p. 81).
 
 **Black ice** tests the timing of the negligence comparison. A generally safer vehicle can be worse on ice. A blanket duty to automate based on fleet averages can penalize preferable human conduct. The performance question concerns what a reasonable system would have done in the conditions of this accident. The earlier decision to activate automation may require unavailable foresight. (Abbott, p. 69.)
 
@@ -219,7 +221,7 @@ The prospect of punishment after a military mistake offers little assurance if r
 **Privacy as rules** concerns how far human information is known and used. Information gives its holders power. A regime of unrestricted collection still allocates that power. A reaction of creepiness, a desire for secrecy or an opportunity to click a control captures only part of the stakes. (Richards, chs. 1–3 and conclusion, pp. 207–211.)
 
 - **Identity.** Intellectual privacy gives people room to try out beliefs and develop identities. A profile that persistently feeds a prior preference back to its subject can narrow exploration. Identifiability sufficient for targeting matters even without a legal name. (Ch. 4.)
-- **Freedom.** Scrutiny can chill inquiry, association and dissent ahead of any sanction. Information about vulnerabilities also enables blackmail, discrimination and manipulation. The burden can extend to collective political life even when no individual quantifies a loss. (Ch. 5.)
+- **Freedom.** Surveillance can deter the reading and association through which unpopular ideas develop, before any sanction. Sorting can also allocate opportunities. Compare a shopper's coupon with lighter scrutiny for a wealthy frequent flier. Ask what burden the classification shifts to others and whether it enables discrimination, blackmail or manipulation. (Ch. 5, pp. 143, 158.)
 - **Protection.** An institution needs information to serve someone, which creates a relationship of vulnerability. Trust can enable disclosure and cooperation. Placing the monitoring burden on each consumer overlooks both dependence and design choices that impede effective choice. (Ch. 6, especially pp. 196–205.)
 
 Four conditions for trust distinguish failures that a single privacy notice cannot cure. **Discretion** limits voluntary onward sharing. **Honesty** requires correcting misunderstandings about use. **Protection** guards against hostile third parties and limits damage after failure. **Loyalty** resists exploiting the person’s vulnerabilities for the institution’s short-term benefit within the relationship. A secure, accurately described practice can still manipulate the people it serves. These are normative criteria for information relationships, including work with Woodrow Hartzog, separate from any finding of an enforceable fiduciary duty. (Richards, pp. 202–203.)
@@ -230,9 +232,9 @@ Four conditions for trust distinguish failures that a single privacy notice cann
 
 **Two markets.** In the market for copies, greater protection can increase a creator’s return. In the market for new works, it can simultaneously increase the cost of expression for people building on earlier material. In the model, output rises when the revenue effect dominates and eventually falls if the input-cost effect takes over. Even the protection level maximizing the number of works need not maximize social surplus. (Ch. 3, especially pp. 73–76, figs. 3.1–3.2.)
 
-**Criticism and substitution.** Licensing criticism can invite suppression or make criticism seem bought. Targeting the borrowed work gives parody a rationale that borrowing merely to mock something else lacks. A humorous retelling can still replace demand for the original. Amount is evidence about that risk. A reduction in demand because criticism persuades an audience operates differently from lost sales because viewers have received the original’s entertainment value. This economic argument for a narrower privilege leaves less room for satire than the transformative-purpose account in *Reclaiming Fair Use*. (Ch. 6, especially pp. 150–154.)
+**Criticism and substitution.** Licensing criticism can invite suppression or make criticism seem bought. Targeting the borrowed work gives parody a rationale that borrowing merely to mock something else lacks. A humorous retelling can still replace demand for the original. Amount is evidence about that risk. A reduction in demand because criticism persuades an audience operates differently from lost sales because viewers have received the original’s entertainment value. This economic argument for a narrower privilege leaves less room for satire than the transformative-purpose account in *Reclaiming Fair Use*. (Ch. 6, especially pp. 150–154.) Readers may recognize a borrowing even without express credit. Deception and infringement require separate inquiries (ch. 2, p. 61).
 
-**Alternative mechanisms.** Marks can lower search costs through reliable source information. The saving varies with available substitutes and the cost of learning quality. Longer exclusive control may encourage investment in maintaining a work’s value, but the magnitude matters and new contributions may earn protection independently. Damage to an artwork can impose reputational costs beyond the object’s owner, although the inference weakens when the audience knows who altered it. These rationales require different evidence. (Chs. 7–10.)
+**Alternative mechanisms.** Reliable marks lower search costs. If a mark moves without the assets that sustained quality, uninformed buyers may keep paying for the old product. A licensor sharing the reputation has a reason to monitor quality that a seller exiting the market can lose (pp. 184–185). Control of an older work may encourage maintenance, though new contributions may already earn protection. Damage to art can harm the artist's reputation, less plausibly when viewers know who altered it. (Chs. 7–10.)
 
 **Invention and disclosure.** Compare patenting with secrecy, independent competition and public funding. Disclosure can help rivals design around a process, weakening appropriation while spreading cost savings. Keeping useful inventions secret can lock out follow-on researchers. Patent protection can mitigate some costs of secrecy even if stronger rights have a small marginal effect on research spending. Protection against forcible or fraudulent appropriation can itself avoid wasteful defensive and acquisition costs. (Chs. 11 and 13, especially fig. 11.1 and pp. 306, 327, 354.)
 
@@ -242,26 +244,15 @@ Four conditions for trust distinguish failures that a single privacy notice cann
 
 ## VIII. Operational review protocol
 
-1. **Name the deployment choice**: who proposes what system, for which task, population, institution, and decision?
-2. **Decompose the work**: separate automatable components from judgment, care, explanation, exception handling, and learning.
-3. **Identify the optimization target**: metric, objective, sponsor, excluded values, and distribution of errors.
-4. **Classify the mode**: complement, replace, counterfeit, race-intensify, or responsibility-obscure. More than one may apply.
-5. **Map responsibility**: creators, deployers, controllers, owners, professionals, beneficiaries, and affected people.
-6. **Examine power**: authority, information, bargaining position, surveillance, deskilling, and exit options before and after deployment.
-7. **Test contestability**: notice, intelligible reasons, correction, appeal, human reconsideration, audit, and capacity to halt.
-8. **Run the cost ledger**: admit benefits, then locate displaced costs and lost capabilities.
-9. **Design complementarity**: specify which decisions remain human, what information the system returns, and how professionals can challenge and improve it.
-10. **Check the long term**: expertise pipeline, institutional resilience, market concentration, arms-race pressure, and alternative public investment.
+1. Fix the task, population, sponsor, metric and feasible alternatives. Separate computation from judgment, explanation, care and the work of learning.
+2. Locate responsibility from design to ownership. Identify who gains information, discretion or bargaining power and who bears each class of error.
+3. Test whether the system complements, replaces or imitates a person, intensifies a race or obscures responsibility. Several can apply.
+4. Trace one contested result through notice, reasons, correction, review and a decision to halt. Check who has time, authority and protection to intervene.
+5. Count present gains and displaced costs alongside future expertise, concentration and resilience. Compare maintenance and public investment with further automation.
 
 ## IX. Decision rules
 
-- When efficiency is the argument, ask “efficient for whom, by which metric, over what horizon, and with which costs omitted?”
-- When replacement is proposed, decompose tasks and preserve professional authority over ends, exceptions, explanation, and learning.
-- When a human remains in the loop, verify time, information, competence, power to override, and protection from retaliation.
-- When a system imitates a person, require timely identity, sponsor, purpose, and limits; vulnerability raises the disclosure burden.
-- When competitive necessity is invoked, test for an arms race and search for cooperative restraints.
-- When autonomy is used to deny liability, trace creator, deployer, controller, and owner; unpredictability reallocates duties but does not erase them.
-- When performance is “better on average,” examine distribution, context shift, error remedy, and unequal access to humans.
-- When standardization reduces variation, distinguish correction of arbitrary practice from destruction of justified discretion.
-- When automation saves labor in care or education, test whether the removed time was waste or the service itself.
-- When deciding between more and better AI, prefer accountable augmentation, maintenance, and shared capability over scale for its own sake.
+- Compare each group and deployment setting before using an average. Check access to human review and remedies for mistakes.
+- Reveal identity, sponsor, purpose and limits before an imitation invites reliance. Test whether a vulnerable user can act on that information.
+- Where rivals each fear being left behind, compare collective restraint with further investment. Trace unexpected harm to the decisions over design and deployment.
+- Removing variation can correct arbitrary treatment or erase justified discretion. In care and education, ask which supposedly wasted minutes constituted the service.

@@ -8,7 +8,7 @@ Load this file when a request names a construct or spans multiple moves. It is a
 2. **Efficiency refusal** — concede actual gains, then ask what is optimized, for whom, who bears displaced costs, and whether automation complements or replaces human judgment.
 3. **Doctrinal-mechanics diagnosis** — identify the claim, elements, load-bearing rationale, factual switch, competing analogies, existing policy lever, and residual gap.
 
-Use all three for a hard technology-law problem. Do not force a move that adds nothing; preserve the order among moves actually used.
+For a hard problem follow the relevant moves in order, omitting those that cannot change the answer. The sequence is the colleague's synthesis. In a narrow question about a particular use, start with the applicable entry.
 
 ## Move 1 — comparative institutions
 
@@ -17,10 +17,10 @@ Use all three for a hard technology-law problem. Do not force a move that adds n
 - **European rights-driven regulatory model** — digital markets are constituted and constrained by binding public rules protecting individual and collective rights; its characteristic failures include compliance burden and enforcement gaps.
 - **Horizontal battles** — contests among governments over technology, security, standards, supply chains, and the regulatory model that will organize markets.
 - **Vertical battles** — contests between governments and technology companies over who can make, implement, and enforce operative rules.
-- **Three carriers of digital power** — US influence chiefly through firms and markets; Chinese influence through infrastructure; EU influence through regulation.
+- **Three carriers of digital power** — US influence chiefly through firms and markets, Chinese influence through infrastructure and EU influence through regulation. Check who financed and constrained a particular deployment before assigning a carrier.
 - **Brussels Effect** — unilateral globalization of a domestic EU rule through market-access conditions and firms' incentives, without requiring treaty bargaining.
 - **Five enabling conditions** — market size, regulatory capacity, stringent standards, inelastic targets, and non-divisibility. Treat them as a causal chain; size alone is not enough.
-- **Legal / technical / economic non-divisibility** — separate compliance may be unavailable as law, impractical as architecture, or possible but costlier than one global standard.
+- **Legal / technical / economic non-divisibility** — a remedy can follow an asset across markets. Architecture can impede variants. Economies of scale may favor uniformity until production costs change.
 - **De facto Brussels Effect** — firms globalize compliant conduct. **De jure Brussels Effect** — foreign legal systems adopt EU-style rules. One does not prove the other.
 - **Upward harmonization** — market integration converges on relatively stringent member-state standards, often supported by high-regulation states seeking to protect both values and competitive position.
 - **Digital Silk Road / infrastructure power** — installed networks, systems, finance, standards, training, and maintenance create a durable channel for Chinese influence.
@@ -32,7 +32,7 @@ Use all three for a hard technology-law problem. Do not force a move that adds n
 ## Move 2 — human expertise and automation
 
 - **Four new laws of robotics** — AI and robotics should (1) complement professionals, not replace them; (2) not counterfeit humanity; (3) not intensify zero-sum arms races; and (4) indicate creators, controllers, and owners.
-- **Complementarity** — automation transfers information and capability to responsible professionals while preserving authority over ends, exceptions, explanation, and learning. A nominal human checkpoint is not sufficient.
+- **Complementarity** — automation transfers information and capability to responsible professionals while preserving authority over ends, exceptions, explanation, and learning. Permission to collect observations gives no automatic warrant to rate professional performance.
 - **Counterfeit humanity** — engineered imitation induces mistaken attribution of human identity, attention, care, distress, or judgment while concealing sponsor and objective. Distinguish it from a merely usable or courteous interface.
 - **Zero-sum arms race** — competitive pressure makes non-adoption costly, pushing all actors toward deployment despite collective risk.
 - **Accountability map** — trace creator, deployer, controller, owner/beneficiary, responsible professional, and affected person across the lifecycle.
@@ -47,7 +47,7 @@ Use all three for a hard technology-law problem. Do not force a move that adds n
 - **AI legal neutrality** (Abbott, introduction, chs. 3 and 7) — compare equivalent conduct against human welfare. Different risks or capacities may justify different rules. The reasonable robot is a proposed standard of care, distinct from legal personhood.
 - **Four horsemen of irresponsibility** (Pasquale, ch. 2) — preemption, deregulation, waivers and expansive speech defenses can sever accountability even when the sponsor is known.
 - **Privacy as rules** (Richards, chs. 2, 4–6) — distributions of information power affect identity, freedom and protection. Test discretion, honesty, protection and loyalty separately.
-- **Incentives and access** (Landes & Posner, chs. 3, 6, 11–14) — compare marginal creation and disclosure with input costs, substitution, rent seeking and constrained follow-on research.
+- **Incentives and access** (Landes & Posner, chs. 2–3, 6–7, 11–14) — compare marginal creation and disclosure with input costs, substitution, rent seeking and constrained follow-on research. For marks, test who retains an incentive to monitor quality after transfer.
 
 ## Move 3 — doctrinal mechanics
 
@@ -63,10 +63,10 @@ Use all three for a hard technology-law problem. Do not force a move that adds n
 - **Innovation profile** — R&D cost/time, firm size, appropriability, spillovers, cumulative structure, patent-to-product ratio, lifecycle, risk, portfolios, standards, and alternatives to patent protection.
 - **Patent theories as partial models** — classic incentive, prospect, competitive innovation, cumulative innovation, anticommons, and patent thickets have different factual predicates; none is universal.
 - **Policy levers** — flexible doctrinal standards that can respond to relevant industry facts: PHOSITA, nonobviousness, enablement, written description, claim scope, equivalents, misuse, injunctions, and reasonable royalties.
-- **Balkanization** — technology-specific statutes create category boundaries, capture, strategic classification, and obsolescence; test existing levers first.
+- **Balkanization** — technology-specific statutes can invite capture and strategic classification as categories age. Test existing levers first. Burk and Lemley's case for courts depends on their ability to revise provisional industry judgments.
 - **Remedy separation** — validity, scope, liability, injunction, royalty base, and apportionment are different joints. Adjust the one producing the mismatch.
 - **Privacy taxonomy** (Solove & Schwartz, 2017, chs. 2–13) — distinguish covered actor, act, exception, enforcer and remedy. All positive law requires fresh verification.
-- **Best practices in fair use** (Aufderheide & Jaszi, chs. 6–10) — explain changed purpose and justified amount in context. Codes supply evidence of reasoned practice. Check the factors and competing market account.
+- **Best practices in fair use** (Aufderheide & Jaszi, chs. 6–10) — explain changed purpose and justified amount in context. Distinguish a reasoned community code from a negotiated set of guidelines with limited assent. Check the factors and competing market account.
 - **Micro and macro policy levers** (Burk & Lemley, chs. 9–12) — a fact-sensitive standard can vary across disputes. A recurring sector-specific barrier may instead call for a class-wide doctrinal response.
 
 ## Cross-move handoffs
@@ -75,7 +75,8 @@ Use all three for a hard technology-law problem. Do not force a move that adds n
 | --- | --- |
 | An institution reuses data collected in a different role | Move 1 for the flow and transmission principle, Move 2 for interests and trust, Move 3 for applicable branches and current authority |
 | Research underwrites proposed automation | Move 1 for the supported inference, Move 2 for genuine equivalence, Move 3 for the decision-maker and standard |
-| A reuse is said to require a license | Move 2 for criticism and substitution, Move 3 for the use, amount, actual terms and governing law |
+| A reuse is said to require a license | Move 2 separates attribution, deception and substitution. Move 3 tests purpose, amount, actual terms and governing law. |
+| A system moves public files online | Move 1 separates a new audience from changed access conditions. Move 2 identifies the power to sort people. Move 3 distinguishes acquisition from publication and the available remedies. |
 | A jurisdiction protects a national champion because of interstate rivalry | Move 2: who captures efficiency/security gains and loses accountability; Move 3: identify the legal lever and limiting principle |
 | A global firm standardizes around an EU rule | Move 2: distribution, entry, and responsibility; Move 3: separate legal scope from operational practice |
 | AI replaces a professional function | Move 1: who gains governing power; Move 3: duties, standard of care, explanation, and remedy |

@@ -11,6 +11,13 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html), read for 
 
 ## [Unreleased]
 
+### Source comparisons and limits (2026-12-27)
+
+- Checked selected passages from all thirteen works. Distinguished asset divestiture from changes in manufacturing design, and changes in access conditions from changes in the recipient of information.
+- Clarified when comparisons of human and automated work depend on tax assumptions, institutional responsibilities or the opportunity to learn from mistakes.
+- Preserved the differences between patent policy proposals, the 2017 privacy survey and the scope of fair-use guidance. Revised the crosswalk so a change in facts leads to the relevant comparison.
+- Updated the measurements for the three existing clusters and the separate crosswalk. The load units, source counts and native validation limits remain unchanged.
+
 ### Expanded source coverage (2026-12-26)
 
 - Extended Institutional Reflex with Calo’s method, Jasanoff on scientific evidence and Nissenbaum on contextual integrity.

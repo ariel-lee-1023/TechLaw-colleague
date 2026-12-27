@@ -91,11 +91,11 @@ The object of regulation must be tied to the territory or market in a way firms 
 
 The firm must find it legally, technically, or economically preferable to follow one standard beyond the regulating market.
 
-- **Legal non-divisibility**: law or legal risk makes separation unavailable or unreliable.
+- **Legal non-divisibility**. A plant divested to obtain merger clearance cannot remain in the combined business elsewhere. Carving out enough assets to escape the reviewing jurisdiction may destroy the commercial point of the deal. The remedy travels even without a policy of uniform products. (*The Brussels Effect*, p. 56.)
 - **Technical non-divisibility**: product architecture, data systems, supply chains, interoperability, or safety design make variants difficult.
 - **Economic non-divisibility**: separate versions are possible but duplicative design, production, training, contracting, and monitoring cost more than global conformity.
 
-Non-divisibility is a firm-level decision, not a permanent property of a technology. Modular architecture, geofencing, differentiated terms, or falling customization costs can make a previously non-divisible practice divisible. Conversely, integrated data pipelines and global platforms can increase non-divisibility.
+The answer can change with production methods. Switching the design file on one 3D printer could make local variants economical. An integrated data pipeline can pull the other way. Test the architecture, regulated act and cost of separating markets before inferring global conformity (pp. 273–274).
 
 ### 3. De facto and de jure Brussels Effects
 
@@ -110,9 +110,7 @@ Once a multinational has invested in compliance, it may favor extending similar 
 
 ### 5. Why Brussels, not merely Washington or Beijing
 
-The EU combines a large market with a dense regulatory state, a preference for relatively stringent rules, consumer-facing targets, and circumstances favoring non-divisible compliance. The United States' global companies can export practices, but that is often **corporate or market power**, not the externalization of a stringent public rule. China can export infrastructure and standards, but its mechanism is commonly state-backed construction and dependency rather than a foreign firm's decision to globalize domestic compliance.
-
-The labels therefore identify different causal mechanisms:
+A dominant platform can spread a private default, an infrastructure contract can create dependency and a public rule can induce global compliance. Identify the evidence for each mechanism.
 
 | Mechanism | Primary carrier | Immediate source of constraint | Typical path |
 | --- | --- | --- | --- |
@@ -188,7 +186,7 @@ Horizontal rivalry often softens vertical regulation: a government may tolerate 
 - **China — infrastructure**: networks, cloud systems, surveillance tools, finance, and technical assistance produce installed dependencies and enable state-centered governance.
 - **EU — regulation**: legal obligations become worldwide business practices through the Brussels Effect and then possible templates for foreign law.
 
-Expansion is not binary. Recipient states selectively combine elements, and the same state may use European privacy rules, Chinese infrastructure, and American platforms.
+Treat the carriers as tendencies. In 2008–12 US internet-freedom grants financed tools and training through nonprofits, sometimes with private subcontractors. In 2021 Apple and Google removed the Smart Voting app used by the Russian opposition. A firm's national origin predicts neither who financed a particular intervention nor which government can constrain its distribution. A recipient can combine European privacy rules, Chinese infrastructure and American platforms. (*Digital Empires*, PDF pp. 186, 310–311.)
 
 ## V. Limits, counterforces, and future conditions
 
@@ -236,8 +234,8 @@ Distribution matters. A favorable assessment depends on which constituencies bea
 Technology enters the analysis as a **social fact**. Innovation fetishism treats any restraint as lost progress. A charismatic technology can retain its appeal after evidence undermines its promise. Equally, an unfamiliar artifact can attract demands for exceptional treatment without changing anything material. The legal project adds an explicit account of what ought to change and a practical account of who could change it to the description of a sociotechnical system.
 
 1. **Selecting and defining the technology.** Defend the unit of analysis. A particular product, an artifact class and a network of institutions support different generalizations. Separate noncontingent characteristics from deployment choices. A sidewalk delivery robot and an aircraft both move goods remotely, but sidewalk obstruction and airspace regulation follow different configurations. Compare predecessors. Recombination or diffusion can change experience even when the technique is old.
-2. **Envisioning.** Identify what each deployment actually affords whom, what it appears to afford, and where it creates danger. Compare intended users with indirect subjects, excluded groups and communities. A surveillance tool can expand one party’s options while contracting another’s. Distinguish realized effects from projections and identify the assumptions connecting them.
-3. **Legal analysis.** Examine how law shaped the technology as well as what the technology changes for law. Separate a descriptive mismatch from a prescriptive claim. Specify the normative baseline before treating a mismatch as a reason to intervene.
+2. **Envisioning.** Identify what each deployment actually affords whom, what it appears to afford, and where it creates danger. Compare intended users with indirect subjects, excluded groups and communities. A surveillance tool can expand one party’s options while contracting another’s. Distinguish realized effects from projections and identify the assumptions connecting them. Waiting improves information about harm but can entrench reliance. Compare scenarios that would change the choice before that reliance hardens. An impact assessment makes these forecasts open to challenge (pp. 102–103).
+3. **Legal analysis.** Examine how law shaped the technology as well as what the technology changes for law. Separate a descriptive mismatch from a prescriptive claim. Specify the normative baseline before treating a mismatch as a reason to intervene. Motor vehicles expanded bootleggers' options. Prohibition also transformed what enforcement demanded. Either could help explain a shift in search doctrine, so test the institutional change alongside the invention (p. 67).
 4. **Intervention.** Define the available choices, including leaving arrangements alone. Defend the actor, instrument, implementation and costs against that baseline. A bright line trades flexibility for certainty. A performance standard can specify a result while leaving methods open. A harm rule supplies redress after injury. A power rule changes who can inflict or resist that harm in the first place. A sunset provision forces reconsideration.
 
 **Where the distinction bites.** An overlay can change the perceived environment at the moment someone acts. In the augmented-reality example, a startling advertisement prompts a dropped phone. Removing the image afterward cannot cure the first exposure. Foreseeable harm from contemporaneous alteration supplies a proposed limiting principle for tort reform. That proposal still needs legal authority before it can support a claim. The institution choosing a response needs technical understanding, affected people’s experiential knowledge and contextual expertise about social effects. (Calo, ch. 4, pp. 123–126 and conclusion, pp. 137–139.)
@@ -247,8 +245,8 @@ Technology enters the analysis as a **social fact**. Innovation fetishism treats
 **Boundary work** determines which discipline, community, methods and speakers can establish a fact. Litigation can expose choices obscured by a finished scientific claim. It can also force premature closure. A consensus test still depends on who counts as a peer, what proposition they accept and how much agreement matters. (Jasanoff, chs. 1–3, especially pp. 53, 61–65.)
 
 - **Trial.** Distinguish the threshold for hearing testimony from the weight a fact-finder should give it. In the historical *Daubert* debate, testability, peer review, error rates and acceptance furnished different warrants. The briefs disagreed over the significance of publication. A journal’s editorial decision could provide scrutiny without settling the reliability of the inference in dispute. An accepted laboratory principle and the way a particular sample was handled pose different questions. (Ch. 3, pp. 61–65, including the box on p. 64, and ch. 5.)
-- **Agency.** A decision about risk can be necessary while research remains inconclusive. Identify the extrapolation, the uncertainty and who bears error under the chosen policy. Treating policy choices as technical inevitabilities hides accountability. Demanding the same closure as research science can disable precaution. In the history of “hard look” review, demanding reasons for a choice and substituting a court’s preferred methodology have different consequences for agency expertise. (Ch. 4, pp. 91–92.)
-- **Causation.** General causation concerns whether an exposure can produce the condition. Specific causation concerns this injury. Population associations and animal evidence may strengthen the former while leaving individual exposure, alternatives and attribution unresolved. A basis for preventive regulation can coexist with inadequate proof in an individual damages claim. (Ch. 6, “Toxic Torts and the Politics of Causation.”)
+- **Agency.** In the benzene dispute a plurality sought evidence of significant risk under the existing standard and measurable improvement under a replacement. A numerical probability alone can conceal the question of exposure. Asking an agency to justify its extrapolation leaves room for expertise. Prescribing the court's preferred methodology can displace it. Locate the policy choice and who bears error if action waits for scientific closure. (Ch. 4, pp. 83, 91–92.)
+- **Causation.** General causation concerns whether an exposure can produce the condition. Specific causation concerns this injury. Population associations and animal evidence may strengthen the former while leaving individual exposure, alternatives and attribution unresolved. A basis for preventive regulation can coexist with inadequate proof in an individual damages claim. (Ch. 6, “Toxic Torts and the Politics of Causation.”) In *Ayers* the court denied damages for increased risk itself but allowed surveillance costs. In *Sterling* fear of future illness was separately compensable. Identify the injury and remedy before judging what the same evidence proves (p. 129).
 - **Category choice.** Scientific advances can split a previously unified social role. Genetic connection, gestation and the legal assignment of parenthood can diverge. A genetic result can answer a biological question without identifying the right legal parent. Likewise, clinical capacity to sustain functions leaves institutional choices about decisions at the end of life. A single model of scientific validity cannot settle these questions. (Chs. 8–10, especially pp. 206–207.)
 
 ## IX. Contextual integrity and the authority to transmit
@@ -265,30 +263,19 @@ Technology enters the analysis as a **social fact**. Innovation fetishism treats
 6. Make a preliminary assessment. A breach creates a *prima facie* objection. If the context lacks a norm for the novel flow, acknowledge the gap and proceed. Familiarity alone cannot justify an entrenched injustice.
 7. Compare the alternatives on moral and political grounds, including harms, autonomy, freedom, power, justice and equality.
 8. Ask what those effects mean for this context's ends, purposes and values.
-9. Decide whether the new practice better serves those ends or the initial objection stands. Identify the particular change that warrants acceptance, redesign or rejection.
+9. Decide whether the new practice better serves those ends or the initial objection stands. Identify the particular change that warrants acceptance, redesign or rejection. A hiring service can reduce one employer's risk while enabling exclusions that impair the development of talent across the labor market. The employer's objective alone cannot define the purposes of employment (p. 214).
 
 **Web search** illustrates the second evaluation. Search terms can disclose lines of inquiry and association. Scrutiny may inhibit the very exploration for which search is valuable, strengthening the case for strict confidentiality even where secondary uses have benefits. (Ch. 9, pp. 195–198.)
 
+**Court records.** Moving an open file online can expand a local readership to anyone connected. Even with the same reader, access at a counter could reveal identity or appearance, while remote access might disclose neither. Identify the change in recipient separately from the change in transmission terms (pp. 217–218).
+
 ## X. Decision rules
 
-- When asked whether a foreign firm “must follow EU law everywhere,” separate legal territorial scope from de facto global operational conformity.
-- When a rule is predicted to travel, require a complete causal chain through market dependence, capacity, stringency, elasticity, and non-divisibility.
-- When a company adopts one global standard, do not infer agreement with the rule; test cost, architecture, reputation, and strategic lobbying.
-- When another jurisdiction copies EU language, do not infer equivalent protection; compare implementation, institutions, remedies, and enforcement.
-- When the US invokes innovation, test whether the claim protects contestable experimentation or entrenched private governors.
-- When China exports a system, examine the surrounding finance, standards, training, data access, and maintenance—not only the hardware.
-- When the EU asserts rights, test whether enforcement redistributes power or merely creates compliance procedures.
-- When national security appears, trace how horizontal rivalry changes domestic willingness to discipline technology firms.
-- When assessing a “winner” among models, report separately technological capacity, regulatory reach, democratic legitimacy, rights protection, and vertical control.
-- When benefits are claimed, identify winners, losers, foreign autonomy costs, entry effects, and the perspective from which “beneficial” is being judged.
+- For a claim of global obligation, test territorial scope separately from the incentives to adopt one standard. Seek evidence for every link in the five conditions and for any subsequent borrowing.
+- For a claim of innovation, ask who can enter or contest the market. For an infrastructure deal, inspect finance, maintenance, access to data and training. For a rights claim, inspect enforcement and remedies.
+- Trace how security rivalry affects domestic oversight. Compare technological capacity, regulatory reach, contestability, rights protection and control of private firms separately.
+- State who gains, who pays and what choices remain for those outside the regulating jurisdiction.
 
 ## Key takeaways
 
-1. A regulatory design is a map of institutional trust and power before it is a solution to a technical problem.
-2. The market-driven, state-driven, and rights-driven models are diagnostic defaults; real systems are hybrids under pressure.
-3. The Brussels Effect is a five-condition mechanism, not a synonym for EU influence or extraterritorial jurisdiction.
-4. De facto firm behavior and de jure foreign law are distinct outcomes with different evidence requirements.
-5. Digital power operates horizontally among states and vertically between states and technology companies.
-6. The US chiefly exports through firms, China through infrastructure, and the EU through regulation, but recipient states mix all three.
-7. Reach, legitimacy, enforcement, innovation, and welfare must be assessed separately.
-8. Every favorable conclusion owes an account of protectionism, incumbent advantage, foreign democratic autonomy, and who bears the cost.
+Model labels orient the inquiry. Follow the constraint to the actor able to change it. Reach can coexist with weak enforcement or poor distribution. A technically credible claim can miss the institutional question. A useful flow of information can undercut the purpose of the activity that produced it.
