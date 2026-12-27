@@ -32,7 +32,7 @@ The [crosswalk](../references/frameworks.md) routes a question between the modul
 
 ## Q · Dan L. Burk & Mark A. Lemley — The Patent Crisis and How the Courts Can Solve It (2009)
 
-[doctrinal-mechanics](../references/clusters/doctrinal-mechanics.md)
+[doctrinal-mechanics](../references/reference-doctrinal-mechanics.md)
 
 **Scope.** 1–3 link opposing sector interests, grant and enforcement costs. 4–5 compare development and use of patents. 6–7 test rival theories. 8 and the conclusion compare Congress, the patent office and courts. 9–10 separate existing tools from proposed changes. 11–12 compare biotechnology with software and semiconductors. Footnote authorities and quantitative series are not reproduced.
 
@@ -48,7 +48,7 @@ The [crosswalk](../references/frameworks.md) routes a question between the modul
 
 ## V · Mark A. Lemley & Eugene Volokh — Law, Virtual Reality, and Augmented Reality (article, 2018)
 
-[doctrinal-mechanics](../references/clusters/doctrinal-mechanics.md)
+[doctrinal-mechanics](../references/reference-doctrinal-mechanics.md)
 
 **Scope.** Introduction and I identify the technology and four changes. II connects street harms, filtering, defaults, consent and impersonation. III distinguishes direct actions, injury to outsiders, operator claims, IP and contractual limits. IV–V compare audience and retained records. VI–VII trace coercion and private governance. VIII and the conclusion reopen the speech and harm analogies. Separate authorities in footnotes are not recatalogued.
 
@@ -64,7 +64,7 @@ The [crosswalk](../references/frameworks.md) routes a question between the modul
 
 ## S · Daniel J. Solove & Paul M. Schwartz — Privacy Law Fundamentals (2017)
 
-[doctrinal-mechanics](../references/clusters/doctrinal-mechanics.md)
+[doctrinal-mechanics](../references/reference-doctrinal-mechanics.md)
 
 **Scope.** 1–2 separate updates and foundations. 3 concerns media. 4–5 trace domestic and intelligence access. 6–7 distinguish medical confidence and agency systems. 8–10 separate consumer reporting, consumer protection and safeguards. 11–12 turn on school and employment relationships. 13 treats comparison and transfers. The volume’s survey of cases and state-by-state charts remains a research map.
 
@@ -80,7 +80,7 @@ The [crosswalk](../references/frameworks.md) routes a question between the modul
 
 ## F · Patricia Aufderheide & Peter Jaszi — Reclaiming Fair Use: How to Put Balance Back in Copyright (2nd ed., 2018)
 
-[doctrinal-mechanics](../references/clusters/doctrinal-mechanics.md)
+[doctrinal-mechanics](../references/reference-doctrinal-mechanics.md)
 
 **Scope.** Introduction and 1–2 locate clearance anxiety and exclusive rights. 3–5 track professional and public campaigns. 6 identifies judicial reasoning in the period. 7–9 show community uptake. 10 develops a method and 11 compares national approaches. A lists codes, B supplies the documentary statement, C addresses myths and D tests examples. The full codes, advocacy history and complete answer key are omitted.
 
@@ -96,7 +96,7 @@ The [crosswalk](../references/frameworks.md) routes a question between the modul
 
 ## R · Frank Pasquale — New Laws of Robotics: Defending Human Expertise in the Age of AI (2020)
 
-[efficiency-refusal](../references/clusters/efficiency-refusal.md)
+[efficiency-refusal](../references/reference-efficiency-refusal.md)
 
 **Scope.** 1 states four principles. 2–6 test care, education, media, scoring and force. 7 examines political economy, workplace government and service costs. 8 asks what the substitution ideal misses. The framework keeps examples that change who is responsible. Most technological scenarios and the historical detail of campaigns are omitted.
 
@@ -112,7 +112,7 @@ The [crosswalk](../references/frameworks.md) routes a question between the modul
 
 ## X · Ryan Abbott — The Reasonable Robot: Artificial Intelligence and the Law (2020)
 
-[efficiency-refusal](../references/clusters/efficiency-refusal.md)
+[efficiency-refusal](../references/reference-efficiency-refusal.md)
 
 **Scope.** Introduction and 1 establish the functional comparison. 2–3 test tax and tort. 4–5 separate invention, credit, ownership and the skilled baseline. 6 evaluates punishment against alternatives. 7 tests neutrality against welfare and distinctive hazards. Forecasts, full legislative alternatives and the notes are outside the compact comparison.
 
@@ -128,7 +128,7 @@ The [crosswalk](../references/frameworks.md) routes a question between the modul
 
 ## Y · Neil Richards — Why Privacy Matters (2022)
 
-[efficiency-refusal](../references/clusters/efficiency-refusal.md)
+[efficiency-refusal](../references/reference-efficiency-refusal.md)
 
 **Scope.** Introduction and 1 define information privacy by degree. 2 treats rules and power. 3 challenges secrecy, discomfort and control as substitutes for an account of the interest. 4–6 develop identity, freedom and protection. The conclusion returns to competing values. The many historical illustrations do not become separate tests.
 
@@ -144,7 +144,7 @@ The [crosswalk](../references/frameworks.md) routes a question between the modul
 
 ## L · William M. Landes & Richard A. Posner — The Economic Structure of Intellectual Property Law (2003)
 
-[efficiency-refusal](../references/clusters/efficiency-refusal.md)
+[efficiency-refusal](../references/reference-efficiency-refusal.md)
 
 **Scope.** Introduction and 1 frame costs and rent seeking. 2–4 develop copyright incentives and doctrine. 5–6 test letters, criticism and substitution. 7–8 treat marks and renewal, 9–10 visual art and author interests. 11–13 separate incentive theory, court statistics and secrecy. 14–15 and the conclusion assess competition and political explanations. Full proofs, regressions and case inventories are outside this module.
 
@@ -160,7 +160,7 @@ The [crosswalk](../references/frameworks.md) routes a question between the modul
 
 ## A · Anu Bradford — The Brussels Effect (2020)
 
-[institutional-reflex](../references/clusters/institutional-reflex.md)
+[institutional-reflex](../references/reference-institutional-reflex.md)
 
 **Scope.** 1–3 explain institutional capacity, five conditions and alternatives to unilateral projection. 4–7 compare competition, digital services, food and chemical standards, and environmental rules. 8–9 separate benefits and legitimacy from durability. Illustrative sector differences substitute for a full inventory of EU measures.
 
@@ -176,7 +176,7 @@ The [crosswalk](../references/frameworks.md) routes a question between the modul
 
 ## B · Anu Bradford — Digital Empires (2023)
 
-[institutional-reflex](../references/clusters/institutional-reflex.md)
+[institutional-reflex](../references/reference-institutional-reflex.md)
 
 **Scope.** 1–3 assign power to US markets, the Chinese state and European rights institutions. 4–6 connect private contests to interstate rivalry, security and transatlantic compromise. 7–9 track expansion through markets, infrastructure and law. The conclusion tests commercial scale and democratic control. Individual disputes and proposals illustrate these channels without a full case catalogue.
 
@@ -192,7 +192,7 @@ The [crosswalk](../references/frameworks.md) routes a question between the modul
 
 ## C · Ryan Calo — Law and Technology: A Methodical Approach (2025)
 
-[institutional-reflex](../references/clusters/institutional-reflex.md)
+[institutional-reflex](../references/reference-institutional-reflex.md)
 
 **Scope.** 1 diagnoses inevitability, hidden agency, ungovernability and exceptionalism. 2 recovers the mutual shaping of law and artifacts, then asks what legal prescription adds. 3 justifies selection, projection, doctrine and intervention. 4 tests this sequence through AR and participatory justice, with the additional machine-learning illustration left out. The conclusion shifts to public capacity and informed judgment.
 
@@ -208,7 +208,7 @@ The [crosswalk](../references/frameworks.md) routes a question between the modul
 
 ## J · Sheila Jasanoff — Science at the Bar: Law, Science, and Technology in America (1995)
 
-[institutional-reflex](../references/clusters/institutional-reflex.md)
+[institutional-reflex](../references/reference-institutional-reflex.md)
 
 **Scope.** 1–2 distinguish legal closure and social change. 3–5 compare admissibility, agency risk judgment and regulation of research. 6–7 contrast causation and public participation in technology disputes. 8–9 test rights and professional power in family and end-of-life cases. 10 questions how official consensus is constituted. The history of individual research rules and many subsidiary cases are condensed.
 
@@ -224,7 +224,7 @@ The [crosswalk](../references/frameworks.md) routes a question between the modul
 
 ## N · Helen Nissenbaum — Privacy in Context: Technology, Policy, and the Integrity of Social Life (2010)
 
-[institutional-reflex](../references/clusters/institutional-reflex.md)
+[institutional-reflex](../references/reference-institutional-reflex.md)
 
 **Scope.** 1–3 distinguish traces, inferred attributes and greater reach. 4–6 locate the value of privacy and failures of a public/private cutoff. 7 defines roles and parameters. 8 adds political and contextual evaluation. 9 and the conclusion test applications and residual conflicts. The catalogue of platforms is selective.
 

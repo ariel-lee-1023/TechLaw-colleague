@@ -16,9 +16,9 @@ The comparison band uses the source section count, depth and type with the Books
 
 | Module | Body before → after | Body range | Whole before → after | Whole-file comparison |
 |---|---:|---:|---:|---:|
-| [doctrinal-mechanics](../references/clusters/doctrinal-mechanics.md) | 7,997 → 7,867 | 6,800–8,100 | 8,370 → 8,239 | 6,975–8,525 |
-| [efficiency-refusal](../references/clusters/efficiency-refusal.md) | 7,605 → 7,550 | 6,200–7,550 | 7,908 → 7,852 | 6,505–7,950 |
-| [institutional-reflex](../references/clusters/institutional-reflex.md) | 7,594 → 7,589 | 6,550–7,900 | 8,073 → 8,068 | 6,804–8,316 |
+| [doctrinal-mechanics](../references/reference-doctrinal-mechanics.md) | 7,997 → 7,867 | 6,800–8,100 | 8,370 → 8,239 | 6,975–8,525 |
+| [efficiency-refusal](../references/reference-efficiency-refusal.md) | 7,605 → 7,550 | 6,200–7,550 | 7,908 → 7,852 | 6,505–7,950 |
+| [institutional-reflex](../references/reference-institutional-reflex.md) | 7,594 → 7,589 | 6,550–7,900 | 8,073 → 8,068 | 6,804–8,316 |
 | [frameworks](../references/frameworks.md) | 3,075 → 3,254 | 2,450–3,750 | 3,133 → 3,312 | — |
 
 ## Why the files differ

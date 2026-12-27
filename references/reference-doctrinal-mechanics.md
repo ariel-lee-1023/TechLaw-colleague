@@ -1,28 +1,30 @@
 # Move 3 — doctrinal-mechanics diagnosis
 
 **Sources**: Dan L. Burk & Mark A. Lemley, *The Patent Crisis and How the Courts Can Solve It* (2009); Mark A. Lemley & Eugene Volokh, “Law, Virtual Reality, and Augmented Reality” (2018). Daniel J. Solove & Paul M. Schwartz, *Privacy Law Fundamentals* (2017), and Patricia Aufderheide & Peter Jaszi, *Reclaiming Fair Use* (2nd ed., 2018).
-**Coverage basis**: 44 source chapters/major sections | **Depth**: reference | **Budget**: 7,750 tokens (±10%)
+**Sections**: 44 source chapters/major sections | **Depth**: reference | **Budget**: 7,750 tokens (±10%)
 **Load when**: compare legal analogies, operator duties, consent, proposed legislation or patent policy. Trace privacy issues or a specific reuse. The privacy survey is historical.
 
 ## Mental model: find the joint before designing a new building
 
 Which technical fact changes the **load-bearing rationale** for the nearest rule? Test competing analogies. Identify any authorized **policy lever** and the remaining gap a new statute would address.
 
-## I. General diagnostic method
+## Frameworks & Structure
 
-### 1. Frame at the right level
+### I. General diagnostic method
+
+#### 1. Frame at the right level
 
 Fix the actor, act, injury, forum, claim and remedy. Separate representation from conduct, intermediary from actor, intent from practical possibility, enforceability from legal scope and remedy from liability. Distinguish physical, dignitary, informational, financial and experiential harms.
 
-### 2. Decompose the doctrine
+#### 2. Decompose the doctrine
 
 Trace the elements to their purposes, factual assumptions, institutional authority and remedies. The text may reach conduct beyond the rationale. The rationale may survive where proof or relief becomes impractical.
 
-### 3. Identify the load-bearing rationale
+#### 3. Identify the load-bearing rationale
 
 Virtual exposure could preserve the harm of an unwanted sight while diminishing the fear of physical attack. Which concern explains the rule's boundary? Check the text, history, precedent, elements, protected interest and remedy before selecting a rationale.
 
-### 4. Build an analogy matrix
+#### 4. Build an analogy matrix
 
 For each candidate analogue, compare:
 
@@ -38,21 +40,21 @@ For each candidate analogue, compare:
 
 A faulty aviation chart guides navigation directly. A reader separately acts on an erroneous mushroom description. A headset that blinds the wearer resembles defective brakes, while a mistaken instruction puts functional integration back in dispute (pp. 1105, 1136).
 
-### 5. Locate the factual switch
+#### 5. Locate the factual switch
 
 Identify the smallest fact that changes the result and how to verify it. Check haptic contact, exposure by default, platform authorship, feasible geofencing or the number of component patents as relevant.
 
-### 6. Separate first exposure from future avoidance
+#### 6. Separate first exposure from future avoidance
 
 Filtering can prevent repeat harm without erasing an initial intrusion. A user may be able to block an avatar after an encounter, just as a recipient can hang up an indecent call; that does not establish consent to the first event. Analyze defaults, notice, opt-in, speed of self-protection, and whether avoidance imposes the burden on the target.
 
-### 7. Separate doctrinal availability from practical remedy
+#### 7. Separate doctrinal availability from practical remedy
 
 The **Bangladesh problem** concerns the cost of enforcing low-level offenses across borders. Inability to reach a remote offender explains the attraction of self-protection or claims against a local operator. It supplies no independent duty.
 
-## II. VR/AR legal map
+### II. VR/AR legal map
 
-### 1. Technology changes four legally relevant features
+#### 1. Technology changes four legally relevant features
 
 - **Distraction**: AR information competes with physical-world attention and can contribute to collision or injury.
 - **Immersion**: VR can produce physiological and emotional effects more like presence than observation, while remaining mediated representation.
@@ -61,7 +63,7 @@ The **Bangladesh problem** concerns the cost of enforcing low-level offenses acr
 
 Never reason from “virtual” alone. Identify which feature changes the doctrinal analysis.
 
-### 2. Street crimes: harm, self-protection, and sensescape
+#### 2. Street crimes: harm, self-protection, and sensescape
 
 **Disturbing the peace** raises enforcement and choice questions. Users may technically block disruptive actors, but policing every unwanted stimulus through private filters can burden victims and normalize impunity. The strength of state interest depends on the harm, initial intrusion, available controls, and practical reach over the offender.
 
@@ -77,7 +79,7 @@ Never reason from “virtual” alone. Identify which feature changes the doctri
 
 **AR startling** creates physical-world risk: an intentionally placed dragon, obstruction, or false direction in a driver's visual field can cause a crash. Analyze intent, foreseeability, product design, user negligence, and causal integration with the physical task.
 
-### 3. Diversity of sensescape
+#### 3. Diversity of sensescape
 
 A **sensescape** is the perceptual environment a system presents to a user. Personal filtering can let different users inhabit different versions of a shared space and can support plural norms without one universal prohibition. Its legal promise depends on meaningful choice.
 
@@ -92,7 +94,7 @@ Test:
 
 Sensescape diversity can supplement law; it is not a universal substitute.
 
-### 4. Consent and the magic circle
+#### 4. Consent and the magic circle
 
 The **magic circle** describes the bounded play context in which participants accept acts that would be wrongful outside the game. Treat it as evidence of scoped consent, not immunity for anything labeled play.
 
@@ -100,13 +102,13 @@ Consent varies by environment, rules, role, identity, sensation, and time. Enter
 
 Impersonation can vitiate or alter consent when identity is material to the interaction. Ask what representation was false, whether the law treats that fact as material, who created it, and whether the participant reasonably relied. An applicant using a neutral avatar in an interview might instead conceal an irrelevant trait, much as a screen can in an audition. Ask what the other party was entitled to know. The discussion proposes a reduction in bias as a possibility for interviews (pp. 1068–1069).
 
-### 5. Direct tort and criminal liability
+#### 5. Direct tort and criminal liability
 
 Identify whose loss is alleged. A passerby struck by a distracted user may have no contract with the service and no ability to filter its display. Compare the conduct of the wearer with any defect in the equipment (pp. 1104–1105).
 
 Identity, jurisdiction, proof and collection can defeat a practical remedy even where a claim exists.
 
-### 6. Operator liability
+#### 6. Operator liability
 
 Pressure to sue identifiable, solvent operators arises when direct actors are unreachable. Keep theories distinct:
 
@@ -120,29 +122,29 @@ The article distinguishes publishing another’s content under the historical §
 
 Removing a disputed avatar may effectively remove an account. The authors contrast commercial character copies with user modifications and leave open whether a fleeting AR overlay visible only to its maker creates an actionable derivative work. A photograph changes the permanence question (pp. 1111–1113).
 
-### 7. Avatars, display, and impersonation
+#### 7. Avatars, display, and impersonation
 
 Distinguish private perception from communication to others. A user's private replacement of another person's avatar may resemble private thought or possession. Sharing that representation can trigger defamation, false light, publicity, harassment, or trademark concerns. A user's adoption of another person's identity raises impersonation and source-confusion questions.
 
 For each claim ask: publication to whom, assertion of fact, identifiability, commercial use, consent, parody, confusion, harm, and constitutional protection. The fact that the represented person cannot see the alteration does not mean no legally relevant display occurred.
 
-### 8. Pervasive information capture
+#### 8. Pervasive information capture
 
 Eye tracking can improve rendering or reduce dizziness. Retaining the same signal to infer reactions, sharing it with developers or creating a searchable life log changes the privacy question. Identify whose movements are recorded, what the user expects and which recipients can reuse the record (p. 1126).
 
-### 9. Compulsory VR and privatization
+#### 9. Compulsory VR and privatization
 
 The authors leave compelled training open. Compare a condition of early release with a mandate for all employees. Who imposed it, whose conduct or beliefs it aims to change and how intrusive the experience feels all matter (pp. 1129–1130).
 
 The authors compare an operator to a shopping mall subject to access claims and to a filmmaker with expressive discretion. Equipment interoperability addresses a different obstacle to exit. Market power alone cannot decide between the speech analogies (pp. 1131, 1136).
 
-### 10. Order without much law
+#### 10. Order without much law
 
 The authors favor initial restraint, community norms and internal dispute resolution. Their reason for hesitation about blanket waivers is the seriousness of possible injury and the need for real consent (p. 1135). Who sets the defaults and who cannot exit remain distributional questions.
 
-## III. Patent-system diagnosis
+### III. Patent-system diagnosis
 
-### 1. The crisis mechanism
+#### 1. The crisis mechanism
 
 Patents address a public-goods problem: invention can be costly to create and cheap to copy. Exclusive rights may encourage investment and disclosure. The same rights can impose search, licensing, litigation, and exclusion costs. The crisis emerges when high volume, uncertain boundaries, uneven examination, expensive litigation, and injunction leverage allow low-quality or obscure rights to tax productive activity.
 
@@ -156,7 +158,7 @@ Key mechanisms:
 
 The same reform can help an inventor obtain a patent and leave that inventor less free to operate. Lowering the obviousness threshold can give improvers more claims on which an earlier inventor now depends. Count the rights others obtain as well as the one acquired (Burk & Lemley, p. 64).
 
-### 2. Diversity of innovation
+#### 2. Diversity of innovation
 
 The unitary statute governs industries that differ along variables directly relevant to patent policy:
 
@@ -172,7 +174,7 @@ The unitary statute governs industries that differ along variables directly rele
 
 Build an **industry profile** before selecting doctrine. The relevant category is not merely “software” or “biotech”; identify how these variables operate for the technology and business model at issue.
 
-### 3. Industry-specific patent operation
+#### 3. Industry-specific patent operation
 
 Chapter 5 links enforcement to product cycles. Examination and litigation may outlast the competitive window. Where portfolios support mutual cross-licenses, the remaining suits can come disproportionately from outsiders (PDF p. 63).
 
@@ -180,7 +182,7 @@ Chemical, pharmaceutical, and biotechnology products may rely on a smaller numbe
 
 Intentionality is secondary. Even if courts describe decisions as fact-specific rather than industry-specific, repeated application of standards to recurring industry facts can systematically tailor outcomes. The professional question is whether the tailoring tracks relevant innovation variables and remains transparent and reviewable.
 
-### 4. Competing patent theories as partial industry models
+#### 4. Competing patent theories as partial industry models
 
 - **classic incentive theory**: exclusion permits inventors to recover investment where copying would otherwise undercut creation.
 - **prospect theory**: an early, broad right allows one owner to coordinate development and prevent wasteful rivalry.
@@ -191,19 +193,19 @@ Intentionality is secondary. Even if courts describe decisions as fact-specific 
 
 The industry diagnosis turns on what is scarce. Control can coordinate investment after discovery or suppress competing routes. Multiple titles can divide returns between pioneer and improver or block assembly.
 
-## IV. Courts, Congress, and policy levers
+### IV. Courts, Congress, and policy levers
 
-### 1. Why not specialty statutes by default
+#### 1. Why not specialty statutes by default
 
 Special legislation invites boundary disputes and lobbying. Categories harden as industries change. The authors also resist assigning adaptation to the patent office. Even a better staffed examiner would lack the later commercial context of infringement and remedies (pp. 167–168).
 
 **Institutional disagreement.** The book contrasts special legislation, including both pharmaceutical term extensions and protection for some generic experimentation, with adjustment through common standards (pp. 95–96). Its argument assigns courts the unique flexibility and competence to revise assessments as industries change. Its own sector portraits are provisional, down to differences among inventions within one sector (pp. 164–165). For application here, identify actual judicial authority separately. A change to a clear statutory command needs a legislative route.
 
-### 2. Rules, standards, and institutional competence
+#### 2. Rules, standards, and institutional competence
 
 A judicial standard can track changing practices at a cost to notice and predictability. Explain which facts the record supports and which adjustment the governing language permits.
 
-### 3. Acquisition and validity, existing tools and proposed changes
+#### 3. Acquisition and validity, existing tools and proposed changes
 
 - **PHOSITA / level of ordinary skill in the art**: calibrates what knowledge and capability doctrine attributes to the field. It affects obviousness, enablement, and interpretation. Define education, experience, tools, collaboration, and pace; do not use “skilled artisan” as a conclusion.
 - **nonobviousness**: tests whether the claimed advance exceeds what the field would have produced from prior art. Account for field predictability, motivations to combine, simultaneous invention, and secondary considerations without mechanically rewarding hindsight.
@@ -212,7 +214,7 @@ A judicial standard can track changing practices at a cost to notice and predict
 - **experimental use and statutory bars**: definitions can distinguish development practices and timing; avoid punishing necessary experimentation.
 - **Presumption of validity (proposal, pp. 134–135).** A high rejection rate says little without knowing how many applications deserved rejection. The authors favor exploring weight tied to cited prior art or additional scrutiny of the particular patent over a sector-wide rating.
 
-### 4. Scope levers
+#### 4. Scope levers
 
 - **claim construction and abstract ideas**: prevent claims from capturing a principle at a level untethered to a disclosed implementation, while avoiding categorical hostility to a field.
 - **Known interchangeability.** In the historical equivalents discussion, evidence that a skilled person would know two elements as substitutes bears on equivalence (ch. 9).
@@ -221,7 +223,7 @@ A judicial standard can track changing practices at a cost to notice and predict
 - **reverse doctrine of equivalents**: conceptually limits literal coverage when an accused technology operates on a substantially different principle; its rarity makes it a cautious lever, not a routine escape.
 - **Misuse (ch. 10, p. 135).** Some extensions require anticompetitive effect. Others count as unlawful in themselves in this account. A broader role for misuse is a proposal.
 
-### 5. Remedy levers
+#### 5. Remedy levers
 
 - **injunction**: test irreparable harm, adequacy of damages, equities, and public interest; avoid allowing a small component patent to hold up an entire complex product merely because exclusion is the formal right.
 - **reasonable royalty**: isolate the patented contribution from value created by standardization, switching costs, complementary features, and litigation leverage. Choose an appropriate royalty base and bargaining frame.
@@ -229,7 +231,7 @@ A judicial standard can track changing practices at a cost to notice and predict
 
 Apportionment and limits on injunctions can address holdup even where a valid claim is infringed.
 
-### 6. A choice of levers, even at similar development cost
+#### 6. A choice of levers, even at similar development cost
 
 **Burk & Lemley, chs. 9–12.** A micro lever can vary with individual facts across industries. A macro lever addresses a recurring feature of a class of technologies. The following prescriptions belong to the authors’ reform program. Their use in a case requires separate authority.
 
@@ -241,7 +243,7 @@ Apportionment and limits on injunctions can address holdup even where a valid cl
 
 **The disagreement over prospects.** The biotech prescription gives real weight to coordination after invention. In the economic critique, broader control can intensify the race for first position and suppress rival development paths. The decisive facts include who can finance development, how many independent paths remain viable and whether fragmented permissions actually obstruct them. Compare Landes & Posner, ch. 11, pp. 319–320 and ch. 14, pp. 382–384.
 
-## V. Privacy issue map · Solove & Schwartz, 2017
+### V. Privacy issue map · Solove & Schwartz, 2017
 
 **Historical taxonomy only.** Chapters 1–2 distinguish developments in the survey year from the underlying branches of law. Even chapter 13 discusses GDPR application as prospective and describes Privacy Shield in its historical setting. The 2017 edition cannot establish a present transfer mechanism, duty, deadline, private action or remedy. For each plausible branch verify the operative text, jurisdiction, time, actor, data, act, exception, enforcement route and relief.
 
@@ -264,7 +266,7 @@ In *Ziegler* the FBI directed the search at a private firm. The employee could e
 
 **Breach chart** (ch. 10, pp. 205–207). Keep safeguards and notice apart. Compare access, acquisition, misuse and risk of harm as possible triggers. A threshold for notice differs from an exception based on an assessment of harm. Check required consultations, then distinguish notices to people, data owners, regulators and reporting agencies. The chart’s private-action column is independent of the recipient column. Rebuild the affected jurisdictions’ rows from current primary sources before relying on any of them.
 
-## VI. Copyright practice · Aufderheide & Jaszi, 2nd ed.
+### VI. Copyright practice · Aufderheide & Jaszi, 2nd ed.
 
 **Fair use in the US.** A clearance custom can reflect fear and intermediary demands. The availability of a license and the absence of challenges to similar uses each leave the justification unresolved. Separate rights already held or licensed and applicable contract restrictions from the fair-use inquiry. Fair dealing elsewhere may restrict eligible purposes. (Chs. 1–5, 10–11 and appendix C.)
 
@@ -282,10 +284,14 @@ The documentary statement presumes access to a usable copy. It cannot obtain an 
 
 The practical account allows a different critical or illustrative purpose to matter beyond parody, including some satire. The narrower economic case asks why this particular target had to be borrowed and whether amusement substitutes for the original. Identify what each account treats as the cost of insisting on permission. Both are analytical aids. Verify the governing law for the specific use. (Ch. 10 and Landes & Posner, ch. 6.)
 
-## VII. Decision rules
+## Decision Rules & Judgment
 
 - Compare information integrated into an act with information a reader independently applies. Identify the injury and its causal path before choosing an analogy.
 - For filters, check defaults, first exposure and who bears the burden. For play, check consent to the specific act, identity, withdrawal and effects beyond the game.
 - For a distant wrongdoer, identify a separate ground for operator responsibility and its costs for privacy and speech. Distinguish perception, publication, impersonation and source confusion.
 - For patents, test rival theories against how the invention is made and commercialized. Tie an available standard to the fact that warrants adjustment. For holdup, separate validity, scope, injunction, royalty base and apportionment.
 - Check primary authority for the relevant place and date before drawing a legal conclusion.
+
+## Key Takeaways
+
+A change in who can avert an injury can change the force of an analogy. A finding of liability still leaves the availability and scope of relief open.

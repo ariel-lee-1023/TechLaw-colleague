@@ -11,6 +11,10 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html), read for 
 
 ## [Unreleased]
 
+### Discovery and file layout
+
+- Matched the discovery link to the skill name and moved the three analytical modules beside the crosswalk. Updated links and section metadata. Earlier ledgers describe their original revisions. The source grouping and local size limits remain unchanged.
+
 ### Review by work and chapter (2026-12-27)
 
 - Compared the source structure and new passages of all thirteen works across the existing clusters. Added a [review of the decisions and limits](fidelity-ledger/depth-review-2026-12-27.md).
@@ -67,11 +71,11 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html), read for 
   orders, conditions for global regulatory power, de facto/de jure externalization, the four new
   laws of robotics, purposeful inefficiency, load-bearing rationale, nearest-category analogy,
   speech/conduct fork, policy levers, magic circle).
-- `references/clusters/institutional-reflex.md` — Move 1 depth, including the normative-restraint
+- `references/reference-institutional-reflex.md` — Move 1 depth, including the normative-restraint
   discipline.
-- `references/clusters/efficiency-refusal.md` — Move 2 depth, including automation as political
+- `references/reference-efficiency-refusal.md` — Move 2 depth, including automation as political
   economy and the interactional shape of the refusal.
-- `references/clusters/doctrinal-mechanics.md` — Move 3 depth, including the five diagnostic
+- `references/reference-doctrinal-mechanics.md` — Move 3 depth, including the five diagnostic
   sub-moves and the patent policy-lever lesson.
 - Repository scaffolding: `README.md`, `LICENSE`, `.gitignore`, `CHANGELOG.md`, and a CI check that
   validates the skill frontmatter and the internal reference paths.

@@ -1,0 +1,104 @@
+{
+  "profile": "published-repo",
+  "date": "2026-12-27",
+  "scope": "Discovery, reference structure, links from the core and advisory sizes. The separate scans cover the core and references. These checks do not assess expert performance.",
+  "checks": {
+    "errors": [],
+    "warnings": [],
+    "facts": {
+      "skill_root": ".",
+      "discovery_entry": ".agents/skills/technology-law-expert-colleague",
+      "layout": "published-repo",
+      "license": {
+        "spdx_id": "MIT",
+        "standard_text": true,
+        "copyright_notices": [
+          "Copyright (c) 2026 Ariel Lee"
+        ]
+      },
+      "guides": {
+        "frameworks.md": 3334
+      },
+      "tables": {},
+      "aliases": {},
+      "support": [
+        "tools"
+      ],
+      "master_body_tokens": 3573,
+      "master_budget": 3525,
+      "master_capabilities": 6,
+      "master_guideline": 4500,
+      "budget_kind": "advisory",
+      "references": {
+        "reference-doctrinal-mechanics.md": {
+          "tokens": 8468,
+          "guideline": 11000,
+          "cap": 11000,
+          "budget_kind": "advisory",
+          "depth": "reference",
+          "type": "technical",
+          "sections": 44,
+          "budget": 10472
+        },
+        "reference-efficiency-refusal.md": {
+          "tokens": 7882,
+          "guideline": 11000,
+          "cap": 11000,
+          "budget_kind": "advisory",
+          "depth": "reference",
+          "type": "technical",
+          "sections": 36,
+          "budget": 9715
+        },
+        "reference-institutional-reflex.md": {
+          "tokens": 8175,
+          "guideline": 11000,
+          "cap": 11000,
+          "budget_kind": "advisory",
+          "depth": "reference",
+          "type": "technical",
+          "sections": 41,
+          "budget": 10197
+        }
+      },
+      "books": 3
+    }
+  },
+  "instruction_scans": {
+    "core": {
+      "low": 0,
+      "medium": 0,
+      "high": 0
+    },
+    "references": {
+      "low": 0,
+      "medium": 0,
+      "high": 0
+    }
+  },
+  "tools_sha256": {
+    "validate_library.py": "645264caa673de3cf5886009fc4644642feede423c27753ecbd9ada84fec56a6",
+    "published_layout.py": "43a361b800d2ba34a4072a9ca71ebed857a0c539aec92e679ea9d52ebf3d764a",
+    "reference_budget.py": "11623c9270c5a8c6f9be618c360c2c75d65580e54cedf16b2460b5f8b0aae096",
+    "scan_generated_skill.py": "be4a5a83dca864b535c8012d5f25643592662611ca92ea807b9d25487fa4304f"
+  },
+  "runtime_sha256": {
+    "SKILL.md": "f07397468645fd690006b519f966c0605698cdc0ae7d9998254211fd6df6a9e6",
+    "references/frameworks.md": "b348176899f76f8a99780b109873f888cc2ab4108c0a7a65503cb2b24f956716",
+    "references/reference-doctrinal-mechanics.md": "3f10cf1354b54d84c1152e6ebbd9f6780108b10d122e4da8e71d095d7aac3f85",
+    "references/reference-efficiency-refusal.md": "0c496599b0a97dbb0d2b8f59eb31917f3d2976e76e348b49d8420e3469b9e041",
+    "references/reference-institutional-reflex.md": "8c6847d9dae5a40ef4a035fd723c1681664e6a89b21af9b40ddc834a1f27f9c4"
+  },
+  "work_count": 13,
+  "migration": {
+    "prior_commit": "d796214e7244d280b2ae62b789dfa47b40ae8a3b",
+    "references": {
+      "references/clusters/doctrinal-mechanics.md": "references/reference-doctrinal-mechanics.md",
+      "references/clusters/efficiency-refusal.md": "references/reference-efficiency-refusal.md",
+      "references/clusters/institutional-reflex.md": "references/reference-institutional-reflex.md"
+    },
+    "discovery": {
+      ".agents/skills/TechLaw-colleague": ".agents/skills/technology-law-expert-colleague"
+    }
+  }
+}

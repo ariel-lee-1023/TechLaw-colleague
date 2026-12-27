@@ -81,7 +81,7 @@ runtimes that expose a persistent instruction field plus retrievable knowledge, 
 that field and provide the `references/` tree as on-demand knowledge. The routing table at the end of
 `SKILL.md` determines which module to retrieve.
 
-The discovery alias `.agents/skills/TechLaw-colleague` points to the repository root. The skill retains its declared name `technology-law-expert-colleague`. Hosts requiring a matching directory name can use the clone path above. Replies follow the user’s language and requested format. The runtime consists of Markdown. Current legal research requires access to authoritative sources, and local validation uses Python 3.
+The discovery alias `.agents/skills/technology-law-expert-colleague` points to the repository root. Its name matches the skill declaration. Replies follow the user’s language and requested format. The runtime consists of Markdown. Current legal research requires access to authoritative sources, and local validation uses Python 3.
 
 ## Example requests
 
@@ -112,7 +112,7 @@ flowchart LR
     root --> support1["fidelity-ledger/<br/>Provenance and evaluation"]
     root --> support2["tools/<br/>Validation tools"]
     root --> support3["LICENSE<br/>License"]
-    root --> alias0[".agents/skills/TechLaw-colleague"]
+    root --> alias0[".agents/skills/technology-law-expert-colleague"]
     alias0 -.->|Discovery alias| root
     classDef runtime fill:#e0f2fe,stroke:#0369a1,color:#0c4a6e
     classDef support fill:#f1f5f9,stroke:#64748b,color:#334155
@@ -126,21 +126,22 @@ The map reflects the repository’s existing architecture. Runtime references an
 
 ```
 technology-law-expert-colleague/
-├── SKILL.md                              # expert reasoning voice + Loading depth table
+├── SKILL.md                             # expert reasoning and loading table
+├── .agents/skills/technology-law-expert-colleague -> ../..
 ├── references/
 │   ├── frameworks.md                     # named constructs + cross-move handoffs
-│   └── clusters/
-│       ├── institutional-reflex.md       # Move 1 depth — comparative-institutional machinery
-│       ├── efficiency-refusal.md         # Move 2 depth — efficiency refusal, human expertise
-│       └── doctrinal-mechanics.md        # Move 3 depth — doctrinal joints, policy levers
+│   ├── reference-institutional-reflex.md # Move 1 depth — comparative-institutional machinery
+│   ├── reference-efficiency-refusal.md  # Move 2 depth — efficiency refusal, human expertise
+│   └── reference-doctrinal-mechanics.md # Move 3 depth — doctrinal joints, policy levers
 ├── fidelity-ledger/                      # maintainer-only; never loaded as advice
-│   ├── provenance.md                     # corpus, method, budget record, boundaries
+│   ├── published-layout.json             # canonical sources, guide and validation tools
+│   ├── provenance.md                    # corpus, method, budget record, boundaries
 │   ├── coverage.md                       # source responsibilities and exclusions
 │   ├── coverage-audit.md                 # evidence checks and limitations
 │   ├── source-review-2026-12-27.md       # comparisons across thirteen works
 │   ├── allocation-2026-12-27.md          # module sizes and selection rationale
 │   ├── depth-review-2026-12-27.md        # source structure, evidence and boundaries
-│   ├── depth-allocation-2026-12-27.md    # revised module sizes
+│   ├── depth-allocation-2026-12-27.md    # sizes before the layout change
 │   ├── depth-2026-12-27/                 # second reading ledger and report
 │   ├── review-2026-12-27/                # dated reading ledger and report
 │   ├── reading-ledger.json               # earlier source spans
@@ -164,9 +165,9 @@ the runtime tree and are never routed by the skill.
 | Load this | When the question turns on |
 | --- | --- |
 | `references/frameworks.md` | named constructs and cross-move handoffs |
-| `references/clusters/institutional-reflex.md` | regulatory reach, technical change, scientific expertise or contextual integrity |
-| `references/clusters/efficiency-refusal.md` | automation and neutrality, privacy values or the incentive case for IP |
-| `references/clusters/doctrinal-mechanics.md` | legal analogies, virtual conduct, privacy issue spotting, fair use or patent levers |
+| `references/reference-institutional-reflex.md` | regulatory reach, technical change, scientific expertise or contextual integrity |
+| `references/reference-efficiency-refusal.md` | automation and neutrality, privacy values or the incentive case for IP |
+| `references/reference-doctrinal-mechanics.md` | legal analogies, virtual conduct, privacy issue spotting, fair use or patent levers |
 
 ## Sources and their responsibilities
 
@@ -207,16 +208,16 @@ Connections show primary contributions, not a required reading order or agreemen
 |---|---|---|---|
 | Anu Bradford | The Brussels Effect | 2020 | Institutional and market projection of rules |
 | Anu Bradford | Digital Empires | 2023 | Competing digital regulatory models |
-| Ryan Calo | Law and Technology: A Methodical Approach | 2025 | [Define the change, affected people and available interventions](references/clusters/institutional-reflex.md) |
+| Ryan Calo | Law and Technology: A Methodical Approach | 2025 | [Define the change, affected people and available interventions](references/reference-institutional-reflex.md) |
 | Sheila Jasanoff | Science at the Bar: Law, Science, and Technology in America | 1995 | Expertise, gatekeeping, agency choices and causation |
 | Helen Nissenbaum | Privacy in Context: Technology, Policy, and the Integrity of Social Life | 2010 | Roles, transmission principles and contextual purposes |
 | Frank Pasquale | New Laws of Robotics: Defending Human Expertise in the Age of AI | 2020 | Human expertise and automation’s distributional costs |
-| Ryan Abbott | The Reasonable Robot: Artificial Intelligence and the Law | 2020 | [AI legal neutrality, reasonable robot and incentive design](references/clusters/efficiency-refusal.md) |
+| Ryan Abbott | The Reasonable Robot: Artificial Intelligence and the Law | 2020 | [AI legal neutrality, reasonable robot and incentive design](references/reference-efficiency-refusal.md) |
 | Neil Richards | Why Privacy Matters | 2022 | Identity, freedom, protection and trust |
 | William M. Landes & Richard A. Posner | The Economic Structure of Intellectual Property Law | 2003 | Creation, access, disclosure, substitution and competition |
 | Dan L. Burk & Mark A. Lemley | The Patent Crisis and How the Courts Can Solve It | 2009 | Innovation heterogeneity and doctrinal policy levers |
 | Mark A. Lemley & Eugene Volokh | Law, Virtual Reality, and Augmented Reality | 2018 | Virtual conduct, consent and legal analogies |
-| Daniel J. Solove & Paul M. Schwartz | Privacy Law Fundamentals | 2017 | [Historical taxonomy only](references/clusters/doctrinal-mechanics.md) |
+| Daniel J. Solove & Paul M. Schwartz | Privacy Law Fundamentals | 2017 | [Historical taxonomy only](references/reference-doctrinal-mechanics.md) |
 | Patricia Aufderheide & Peter Jaszi | Reclaiming Fair Use: How to Put Balance Back in Copyright | 2nd ed., 2018 | Purpose, proportionality and community practice |
 
 Thirteen works feed three analytical clusters. The [frameworks crosswalk](references/frameworks.md) connects them. The three-move sequence is repository synthesis, not a jointly authored theory. See [provenance](fidelity-ledger/provenance.md) and [coverage](fidelity-ledger/coverage.md). Historical legal examples do not establish current law.
@@ -229,7 +230,7 @@ AI legal neutrality tests legal bias between comparable performers. Complementar
 
 A merger remedy can change the assets available to a firm worldwide. A factory may be able to vary its product by changing a design file. The difference matters when deciding whether a local rule will travel. The [27 December 2026 source review](fidelity-ledger/source-review-2026-12-27.md) checks this and other contrasts against selected English PDF passages from all thirteen works. The [earlier evidence audit](fidelity-ledger/coverage-audit.md) records the original figure checks and OCR risks.
 
-The [earlier allocation review](fidelity-ledger/allocation-2026-12-27.md) explains what each analytical move needs to preserve and measures the separate crosswalk. The [second source review](fidelity-ledger/depth-review-2026-12-27.md) takes each work in turn, including the objections and limiting cases that change how a legal argument can be used. The [current allocation](fidelity-ledger/depth-allocation-2026-12-27.md) reports the revised files. The local validator still applies its own cluster totals and limits.
+The [earlier allocation review](fidelity-ledger/allocation-2026-12-27.md) explains what each analytical move needs to preserve and measures the separate crosswalk. The [second source review](fidelity-ledger/depth-review-2026-12-27.md) takes each work in turn, including the objections and limiting cases that change how a legal argument can be used. The [pre-migration allocation](fidelity-ledger/depth-allocation-2026-12-27.md) records the sizes before the layout change. The local validator still applies its own cluster totals and limits.
 
 Each cluster is measured as a whole-load, text-heavy, `reference`-depth unit. The budget scales with
 the total number of source chapters or major sections feeding that cluster:
@@ -243,15 +244,15 @@ The native validator measures each complete cluster in estimated tokens.
 
 | Runtime cluster | Source sections | Target | Allowed band | Realized |
 | --- | ---: | ---: | ---: | ---: |
-| institutional-reflex | 41 | 7,560 | 6,804–8,316 | 8,158 |
-| efficiency-refusal | 36 | 7,228 | 6,506–7,950 | 7,843 |
-| doctrinal-mechanics | 44 | 7,750 | 6,975–8,525 | 8,411 |
+| institutional-reflex | 41 | 7,560 | 6,804–8,316 | 8,175 |
+| efficiency-refusal | 36 | 7,228 | 6,506–7,950 | 7,882 |
+| doctrinal-mechanics | 44 | 7,750 | 6,975–8,525 | 8,468 |
 
 Run `python3 tools/validate_distillation.py` to reproduce the measurement. CI also checks the runtime
 versus maintainer-documentation boundary. See `fidelity-ledger/provenance.md` for corpus and method,
 and `fidelity-ledger/coverage.md` for the source-to-module acceptance ledger.
 
-The core costs about 3,739 estimated tokens. The optional crosswalk adds about 3,334. The hard cap still governs where a computed upper bound exceeds it. The general Books-to-Skill-Refs validator expects a flat, per-book layout and a slug-matched alias. Its layout check fails on this legacy package. The native validator checks the actual cluster contract. Separate content scans and link checks address different risks. The [evaluation scenarios](fidelity-ledger/acceptance-suite.json) are frozen. No controlled model comparison has been run.
+The core costs about 3,736 estimated tokens. The optional crosswalk adds about 3,334. The hard cap still governs where a computed upper bound exceeds it. The [published inventory](fidelity-ledger/published-layout.json) declares three source modules and a separate guide. The published-repository check covers all four routes and the discovery link. The native check also enforces the three local budget bands. Separate content scans and link checks address different risks. The [evaluation scenarios](fidelity-ledger/acceptance-suite.json) are frozen. No controlled model comparison has been run.
 
 ### Contributing
 

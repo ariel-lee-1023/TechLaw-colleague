@@ -30,9 +30,9 @@ class Module:
 
 
 MODULES = (
-    Module("references/clusters/institutional-reflex.md", 41),
-    Module("references/clusters/efficiency-refusal.md", 36),
-    Module("references/clusters/doctrinal-mechanics.md", 44),
+    Module("references/reference-institutional-reflex.md", 41),
+    Module("references/reference-efficiency-refusal.md", 36),
+    Module("references/reference-doctrinal-mechanics.md", 44),
 )
 
 DENSE_RANGES = (
@@ -70,9 +70,9 @@ def main() -> int:
         high = math.floor(budget * (1 + TOLERANCE))
         print(f"{module.path:43} {tokens:6}  {budget:6}  {low:4}-{high:<4}  {CAP:6}")
 
-        declared_sections = re.search(r"\*\*Coverage basis\*\*:\s*(\d+)", text)
+        declared_sections = re.search(r"\*\*Sections\*\*:\s*(\d+)", text)
         if not declared_sections or int(declared_sections.group(1)) != module.sections:
-            failures.append(f"{module.path}: Coverage basis must declare {module.sections} sections")
+            failures.append(f"{module.path}: Sections must declare {module.sections} sections")
         if tokens < low or tokens > high:
             failures.append(f"{module.path}: {tokens} tokens is outside {low}-{high}")
         if tokens > CAP:

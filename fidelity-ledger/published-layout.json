@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "sources": [
+    "reference-doctrinal-mechanics.md",
+    "reference-efficiency-refusal.md",
+    "reference-institutional-reflex.md"
+  ],
+  "guides": [
+    "frameworks.md"
+  ],
+  "aliases": {},
+  "support": [
+    "tools"
+  ]
+}

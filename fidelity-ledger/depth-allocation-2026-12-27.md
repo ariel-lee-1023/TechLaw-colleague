@@ -14,9 +14,9 @@ The Books-to-Skill-Refs comparison uses the table of contents. The estimate adds
 
 | File | Sections | Earlier body range | Body before → now | Whole before → now | Whole-file band | Position |
 |---|---:|---:|---:|---:|---:|---|
-| [doctrinal-mechanics](../references/clusters/doctrinal-mechanics.md) | 44 | 6,800–8,100 | 7,867 → 8,033 | 8,239 → 8,411 | 6,975–8,525 | within |
-| [efficiency-refusal](../references/clusters/efficiency-refusal.md) | 36 | 6,200–7,550 | 7,550 → 7,540 | 7,852 → 7,843 | 6,505–7,950 | within |
-| [institutional-reflex](../references/clusters/institutional-reflex.md) | 41 | 6,550–7,900 | 7,589 → 7,679 | 8,068 → 8,158 | 6,804–8,316 | within |
+| [doctrinal-mechanics](../references/reference-doctrinal-mechanics.md) | 44 | 6,800–8,100 | 7,867 → 8,033 | 8,239 → 8,411 | 6,975–8,525 | within |
+| [efficiency-refusal](../references/reference-efficiency-refusal.md) | 36 | 6,200–7,550 | 7,550 → 7,540 | 7,852 → 7,843 | 6,505–7,950 | within |
+| [institutional-reflex](../references/reference-institutional-reflex.md) | 41 | 6,550–7,900 | 7,589 → 7,679 | 8,068 → 8,158 | 6,804–8,316 | within |
 | [frameworks](../references/frameworks.md) | — | 2,450–3,750 | 3,254 → 3,276 | 3,312 → 3,334 | — | separate |
 
 ## Why the space is used this way

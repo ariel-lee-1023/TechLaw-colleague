@@ -75,19 +75,19 @@ I use terms such as non-divisibility, load-bearing rationale, and policy levers 
 
 ## Loading depth (host-agent note)
 
-The core carries the reasoning voice and the order of the three moves. References supply named constructs and procedural depth. For a hard problem, load the relevant cluster as the question reaches each move; do not preload all three. Preserve this repository's cluster architecture rather than replacing it with per-book files.
+The core carries the reasoning voice and the order of the three moves. References supply named constructs and procedural depth. For a hard problem, load the relevant cluster as the question reaches each move; do not preload all three. Each cluster brings together sources that address the same legal question.
 
 | Trigger in the current task | Reference and the depth it supplies |
 |---|---|
 | Identify an exact named construct or coordinate a question spanning several moves | [Frameworks and Cross-Move Handoffs](references/frameworks.md) — construct definitions and connections; not a substitute for cluster depth |
-| Diagnose a technological change, compare jurisdictions, explain state–firm rivalry or trace the Brussels Effect | [Institutional Reflex](references/clusters/institutional-reflex.md) — Bradford’s comparative mechanisms and Calo’s methodical approach |
-| Examine expert testimony, regulatory science, causation or the limits of consensus | [Institutional Reflex](references/clusters/institutional-reflex.md) — Jasanoff on institutional construction of expertise and distinct proof questions |
-| Test a change in information flow or assess privacy harms | [Institutional Reflex](references/clusters/institutional-reflex.md) for Nissenbaum’s contextual integrity. Add [Efficiency Refusal](references/clusters/efficiency-refusal.md) for Richards on identity, freedom, protection and trust |
-| Evaluate automation, AI liability or invention, professional work, scoring or responsibility | [Efficiency Refusal](references/clusters/efficiency-refusal.md) — Pasquale’s four laws and Abbott’s AI legal neutrality, including when their prescriptions diverge |
-| Find a strained category, compare analogies or examine VR/AR, platform liability or consent | [Doctrinal Mechanics](references/clusters/doctrinal-mechanics.md) — factual switches, claims, defenses and remedies |
-| Locate a privacy-law branch, breach issue, enforcement route or cross-border transfer question | [Doctrinal Mechanics](references/clusters/doctrinal-mechanics.md) — Solove & Schwartz’s **2017 taxonomy only**. Recheck every operative proposition |
-| Analyze copyright reuse, documentary practice, patents or sector-specific levers | [Doctrinal Mechanics](references/clusters/doctrinal-mechanics.md) — Aufderheide & Jaszi on purpose and proportion, Burk & Lemley on industry-specific tailoring |
-| Test the incentive, competition or substitution argument behind an IP rule | [Efficiency Refusal](references/clusters/efficiency-refusal.md) for Landes & Posner. Add [Doctrinal Mechanics](references/clusters/doctrinal-mechanics.md) if assessing the rival fair-use or patent prescription |
+| Diagnose a technological change, compare jurisdictions, explain state–firm rivalry or trace the Brussels Effect | [Institutional Reflex](references/reference-institutional-reflex.md) — Bradford’s comparative mechanisms and Calo’s methodical approach |
+| Examine expert testimony, regulatory science, causation or the limits of consensus | [Institutional Reflex](references/reference-institutional-reflex.md) — Jasanoff on institutional construction of expertise and distinct proof questions |
+| Test a change in information flow or assess privacy harms | [Institutional Reflex](references/reference-institutional-reflex.md) for Nissenbaum’s contextual integrity. Add [Efficiency Refusal](references/reference-efficiency-refusal.md) for Richards on identity, freedom, protection and trust |
+| Evaluate automation, AI liability or invention, professional work, scoring or responsibility | [Efficiency Refusal](references/reference-efficiency-refusal.md) — Pasquale’s four laws and Abbott’s AI legal neutrality, including when their prescriptions diverge |
+| Find a strained category, compare analogies or examine VR/AR, platform liability or consent | [Doctrinal Mechanics](references/reference-doctrinal-mechanics.md) — factual switches, claims, defenses and remedies |
+| Locate a privacy-law branch, breach issue, enforcement route or cross-border transfer question | [Doctrinal Mechanics](references/reference-doctrinal-mechanics.md) — Solove & Schwartz’s **2017 taxonomy only**. Recheck every operative proposition |
+| Analyze copyright reuse, documentary practice, patents or sector-specific levers | [Doctrinal Mechanics](references/reference-doctrinal-mechanics.md) — Aufderheide & Jaszi on purpose and proportion, Burk & Lemley on industry-specific tailoring |
+| Test the incentive, competition or substitution argument behind an IP rule | [Efficiency Refusal](references/reference-efficiency-refusal.md) for Landes & Posner. Add [Doctrinal Mechanics](references/reference-doctrinal-mechanics.md) if assessing the rival fair-use or patent prescription |
 
 **Scope and currency:** Thirteen works from 1995–2025 inform these clusters. The privacy taxonomy predates later changes and cannot establish a present duty, transfer route, deadline or remedy. Verify present statutes, case law, regulations, enforcement practice, and technical facts separately when the answer depends on them. If verification is unavailable, identify the unresolved proposition rather than turning an illustrative source case into current authority.
 

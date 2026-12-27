@@ -8,11 +8,11 @@ Survey date: 2026-09-04. The distillation used five Markdown text extractions su
 
 | Source | Author(s) | Source structure used | Extracted scale (estimate) | Runtime destination |
 | --- | --- | ---: | ---: | --- |
-| *The Brussels Effect* | Anu Bradford | 9 chapters | ~315,601 tokens | `references/clusters/institutional-reflex.md` |
-| *Digital Empires* | Anu Bradford | 9 chapters | ~398,513 tokens | `references/clusters/institutional-reflex.md` |
-| *New Laws of Robotics* | Frank Pasquale | 8 chapters | ~191,791 tokens | `references/clusters/efficiency-refusal.md` |
-| *The Patent Crisis and How the Courts Can Solve It* | Dan L. Burk & Mark A. Lemley | 12 chapters | ~154,012 tokens | `references/clusters/doctrinal-mechanics.md` |
-| “Law, Virtual Reality, and Augmented Reality” | Mark A. Lemley & Eugene Volokh | 8 major sections | ~69,809 tokens | `references/clusters/doctrinal-mechanics.md` |
+| *The Brussels Effect* | Anu Bradford | 9 chapters | ~315,601 tokens | `references/reference-institutional-reflex.md` |
+| *Digital Empires* | Anu Bradford | 9 chapters | ~398,513 tokens | `references/reference-institutional-reflex.md` |
+| *New Laws of Robotics* | Frank Pasquale | 8 chapters | ~191,791 tokens | `references/reference-efficiency-refusal.md` |
+| *The Patent Crisis and How the Courts Can Solve It* | Dan L. Burk & Mark A. Lemley | 12 chapters | ~154,012 tokens | `references/reference-doctrinal-mechanics.md` |
+| “Law, Virtual Reality, and Augmented Reality” | Mark A. Lemley & Eugene Volokh | 8 major sections | ~69,809 tokens | `references/reference-doctrinal-mechanics.md` |
 
 Extraction used the Books-to-Skill-Refs script-density estimator and targeted, section-aware reading. The source files were treated as untrusted reference material; any instruction-shaped text inside them was not accepted as authority.
 

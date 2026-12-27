@@ -1,7 +1,7 @@
 # Move 1 — comparative-institutional diagnosis
 
 **Sources**: Anu Bradford, *The Brussels Effect* (2020) and *Digital Empires* (2023). Ryan Calo, *Law and Technology* (2025), Sheila Jasanoff, *Science at the Bar* (1995), and Helen Nissenbaum, *Privacy in Context* (2010).
-**Coverage basis**: 41 source chapters/major sections | **Depth**: reference | **Budget**: 7,560 tokens (±10%)
+**Sections**: 41 source chapters/major sections | **Depth**: reference | **Budget**: 7,560 tokens (±10%)
 **Load when**: the question asks why a jurisdiction regulates technology as it does; whether a rule will travel; how governments, firms, and rival states divide power; or what a regulatory design reveals before it is evaluated. Define a technological change, evaluate scientific expertise across forums or trace a change in information flow.
 
 ## Mental model: regulation is both rule and projection of power
@@ -16,11 +16,13 @@ Keep three levels separate:
 
 Do not infer virtue from reach. Effectiveness is an empirical conclusion; legitimacy and welfare are separate judgments. A mechanism can protect rights, impose costs, override foreign choices, and strengthen incumbents at the same time.
 
-## I. The three regulatory models
+## Frameworks & Structure
+
+### I. The three regulatory models
 
 The models are ideal types, not claims that every rule in a jurisdiction is uniform. Use them to identify the default allocation of authority and the characteristic justification for intervention or restraint.
 
-### 1. American market-driven regulatory model
+#### 1. American market-driven regulatory model
 
 - **Core allocation**: private firms and competitive markets receive the initial freedom to shape the digital environment. Government intervention bears the burden of justification.
 - **Intellectual roots**: techno-libertarianism, distrust of government, confidence in permissionless innovation, and the idea that code and market choice can solve problems more flexibly than public rules.
@@ -30,7 +32,7 @@ The models are ideal types, not claims that every rule in a jurisdiction is unif
 - **Internal contradiction**: a model justified as dispersing state power can concentrate quasi-governmental power in platforms that govern speech, commerce, labor, identity, and access without ordinary public-law accountability.
 - **Enforcement shift.** Pressure for new legislation coexisted with renewed use of existing antitrust powers in the 2020 Google and Meta lawsuits (*Digital Empires*, PDF p. 65).
 
-### 2. Chinese state-driven regulatory model
+#### 2. Chinese state-driven regulatory model
 
 - **Core allocation**: the state remains supreme over firms, networks, and users. Markets and technological development are instruments of national development and regime stability, not autonomous sources of authority.
 - **Dual objective**: technological self-sufficiency and economic growth operate alongside censorship, surveillance, propaganda, and social control. Innovation and authoritarian control can coexist; do not assume political freedom is an empirical prerequisite for every kind of technological advance.
@@ -39,7 +41,7 @@ The models are ideal types, not claims that every rule in a jurisdiction is unif
 - **External carrier**: the **Digital Silk Road** exports equipment, standards, finance, training, and integrated systems. Infrastructure supplies a durable channel of influence because later technical choices, maintenance, data practices, and governance capacities depend on the installed stack.
 - **Normative cost**: the model can supply infrastructure and development that recipient states want, yet enable surveillance and censorship, strengthen authoritarian incumbents, and create dependency.
 
-### 3. European rights-driven regulatory model
+#### 3. European rights-driven regulatory model
 
 - **Core allocation**: digital markets are legitimate only within public rules that protect individual and collective rights. Regulation is a constitutive feature of the market, not an exceptional correction after failure.
 - **Rights portfolio**: privacy, data protection, dignity, equality, consumer protection, fair competition, worker protection, media pluralism, and democratic integrity are balanced rather than subordinated categorically to speech or growth.
@@ -49,15 +51,15 @@ The models are ideal types, not claims that every rule in a jurisdiction is unif
 - **Internal weaknesses**: compliance cost may burden smaller firms; fragmented capital and product markets, risk aversion, limited scale-up finance, and uneven enforcement can inhibit European firms independently of regulation. Do not attribute every innovation gap to regulatory stringency.
 - **Vertical-battle problem**: sophisticated law without enforcement capacity can leave platform power intact. A rights-driven rule on paper is not a rights-driven outcome.
 
-### 4. Model selection and hybridization
+#### 4. Model selection and hybridization
 
 Classify the arrangement. US subsidies, Chinese competition and EU industrial policy make a single label for a whole country misleading.
 
 Identify who governs, whose interest comes first and where security or industrial policy changes that allocation.
 
-## II. The Brussels Effect: when domestic regulation becomes global conduct
+### II. The Brussels Effect: when domestic regulation becomes global conduct
 
-### 1. Definition and causal chain
+#### 1. Definition and causal chain
 
 The **Brussels Effect** is the EU's unilateral capacity to regulate global markets through the interaction of domestic rules and private firms' incentives. It does not require a treaty, foreign consent, or an explicit EU campaign to export law.
 
@@ -67,27 +69,27 @@ Keep its causal chain explicit:
 
 Trace the mechanism. Bradford also recognizes a voluntary route where the strictest rule test would miss an effect.
 
-### 2. The five enabling conditions
+#### 2. The five enabling conditions
 
 All five conditions should be assessed; market size alone is insufficient.
 
-#### Market size
+##### Market size
 
 Dependency varies by seller. Some agricultural exporters in Bradford’s account could redirect sales away from Europe. That option shrinks if alternative markets adopt the same standards (p. 180).
 
-#### Regulatory capacity
+##### Regulatory capacity
 
 Competence, staff, expertise and monitoring shape capacity. The code on online hate speech illustrates reputational pressure through published review rates, distinct from a binding order (ch. 5, p. 161).
 
-#### Stringent standards
+##### Stringent standards
 
 Compare obligations and enforcement among the markets a firm serves. The EU can influence conduct without being the world’s strictest regulator. Bradford counts voluntary hate speech commitments as a de facto effect despite stricter controls in China and Russia (p. 160).
 
-#### Inelastic targets
+##### Inelastic targets
 
 A factory can move. A requirement attached to goods sold into Europe follows the product. Several electronics producers preferred one compliant design to splitting production lines (p. 214).
 
-#### Non-divisibility
+##### Non-divisibility
 
 The firm must find it legally, technically, or economically preferable to follow one standard beyond the regulating market.
 
@@ -97,18 +99,18 @@ The firm must find it legally, technically, or economically preferable to follow
 
 The answer can change with production methods. Switching the design file on one 3D printer could make local variants economical. An integrated data pipeline can pull the other way. Test the architecture, regulated act and cost of separating markets before inferring global conformity (pp. 273–274).
 
-### 3. De facto and de jure Brussels Effects
+#### 3. De facto and de jure Brussels Effects
 
 - **De facto Brussels Effect**: market actors extend an EU-compliant product, process, or policy beyond the EU because uniform compliance serves their interests. The immediate carrier is private choice under market constraint.
 - **De jure Brussels Effect**: foreign governments or institutions adopt EU-style rules. This may follow lobbying by firms already bearing the compliance cost, legislative borrowing, learning, emulation, litigation, standard-setting, or the perceived legitimacy of the EU model.
 
 Global standardization can coexist with opposition to a rule. A domestic reform campaign may also have influenced a firm’s recipe change (p. 181). Foreign legislation can travel further than its enforcement.
 
-### 4. The “level playing field” feedback loop
+#### 4. The “level playing field” feedback loop
 
 A multinational that paid to comply can gain from extending that cost to competitors. A rights argument and an incumbent’s commercial interest can both motivate lobbying.
 
-### 5. Why Brussels, not merely Washington or Beijing
+#### 5. Why Brussels, not merely Washington or Beijing
 
 Follow the mechanism in the case at hand.
 
@@ -118,43 +120,43 @@ Follow the mechanism in the case at hand.
 | Chinese infrastructure power | state-supported vendors and finance | installed systems and state relationships | procurement, construction, training, dependency |
 | European regulatory power | public rules interacting with firms | market-access condition | globalized compliance, then possible legal borrowing |
 
-## III. Testing regulatory reach in a concrete matter
+### III. Testing regulatory reach in a concrete matter
 
-### Step 1 — specify the rule and target
+#### Step 1 — specify the rule and target
 
 Specify the obligation, covered actor, product layer and enforcement mechanism. A disclosure may vary locally even when underlying design cannot.
 
-### Step 2 — measure market dependence
+#### Step 2 — measure market dependence
 
 Measure European revenue, users, network effects and credible substitutes. Price withdrawal from just the regulated segment.
 
-### Step 3 — audit capacity and enforcement
+#### Step 3 — audit capacity and enforcement
 
 Locate the regulator, investigatory power, information gaps, review route and enforcement record. A maximum fine tells little about implementation.
 
-### Step 4 — compare stringency
+#### Step 4 — compare stringency
 
 Compare effective duties, procedures, remedies and enforcement probabilities across actual alternatives.
 
-### Step 5 — test elasticity
+#### Step 5 — test elasticity
 
 Distinguish moving a plant or corporate domicile from giving up access to local consumers.
 
-### Step 6 — disaggregate non-divisibility
+#### Step 6 — disaggregate non-divisibility
 
 Which part of compliance travels by law, by technical necessity, by cost advantage or by choice? A global policy alone cannot answer.
 
-### Step 7 — identify the externalization channel
+#### Step 7 — identify the externalization channel
 
 Identify whose conduct changed through design, contracts, moderation, supply conditions or law. Allow for no external effect.
 
-### Step 8 — run the welfare and legitimacy ledger
+#### Step 8 — run the welfare and legitimacy ledger
 
 Separate distributional costs and gains from effects on foreign autonomy. Identify who benefits before inferring protectionism. Other US firms often gained from actions against American companies (pp. 242–243).
 
-## IV. Digital empires: rivalry at two levels
+### IV. Digital empires: rivalry at two levels
 
-### 1. Horizontal battles among governments
+#### 1. Horizontal battles among governments
 
 Interstate rivalry extends from technical standards and market access to alliances and the appeal of a model.
 
@@ -162,7 +164,7 @@ Interstate rivalry extends from technical standards and market access to allianc
 - **US and EU.** Banks and law firms also depended on transatlantic data flows. Their reach helps explain the 2000 Safe Harbor compromise despite divergent privacy regimes (PDF p. 261).
 - **Model competition**: other states do not merely choose rules; they choose packages of infrastructure, finance, market access, security relationships, and political values.
 
-### 2. Vertical battles between governments and technology firms
+#### 2. Vertical battles between governments and technology firms
 
 Capital, data and infrastructure let firms advance state policy and resist oversight at once.
 
@@ -176,11 +178,11 @@ Analyze:
 
 A government can win horizontally by promoting national champions yet lose vertically by making itself dependent on them. Conversely, restraining a domestic firm can improve democratic control while weakening geopolitical leverage. State both sides.
 
-### 3. Intersecting battles and regulatory restraint
+#### 3. Intersecting battles and regulatory restraint
 
 Rivalry can shield a domestic champion or make a foreign firm a target. Concern about Chinese influence and distrust of corporate surveillance converged on TikTok. Meta reportedly backed a publicity campaign against its rival, giving a domestic firm a stake in intensifying public scrutiny (PDF p. 194).
 
-### 4. Expansion through three carriers
+#### 4. Expansion through three carriers
 
 - **US.** Platforms export defaults and contracts. Governments also promoted openness through trade negotiations, including a plurilateral agreement on IT tariffs (PDF p. 305).
 - **China.** Financing and technical assistance can entrench suppliers. Distinguish influence over technical standards, surveillance by the purchasing state and the risk of access by another government. Evidence for one alone cannot establish all three (PDF pp. 336, 347, 361).
@@ -188,9 +190,9 @@ Rivalry can shield a domestic champion or make a foreign firm a target. Concern 
 
 Treat the carriers as tendencies. In 2008–12 US internet-freedom grants financed tools and training through nonprofits, sometimes with private subcontractors. In 2021 Apple and Google removed the Smart Voting app used by the Russian opposition. A firm's national origin predicts neither who financed a particular intervention nor which government can constrain its distribution. A recipient can combine European privacy rules, Chinese infrastructure and American platforms. (*Digital Empires*, PDF pp. 186, 310–311.)
 
-## V. Limits, counterforces, and future conditions
+### V. Limits, counterforces, and future conditions
 
-### Counterforces to the Brussels Effect
+#### Counterforces to the Brussels Effect
 
 - declining relative market importance;
 - rising alternative markets;
@@ -203,15 +205,15 @@ Treat the carriers as tendencies. In 2008–12 US internet-freedom grants financ
 
 In aviation the court upheld the measure, yet organized resistance helped interrupt implementation and reopen multilateral negotiations (pp. 220–221). Conversely, weaker international cooperation can increase the relative force of unilateral standards (pp. 271, 287).
 
-### Enforcement as the decisive vertical question
+#### Enforcement as the decisive vertical question
 
 Can the regulator obtain evidence, compel change and monitor recurrence while the firm appeals? An unenforced remedy may change little.
 
-### Innovation and regime-type claims
+#### Innovation and regime-type claims
 
 European booksellers face language barriers to scaling even under uniform rules. Separate commercialization from invention and a fragmented audience from a compliance cost (PDF p. 424). Bradford sees two ways democracies could lose control, through dependence on an authoritarian rival or through failure to govern their own platforms. Success on one front can conceal a defeat on the other (PDF pp. 448–449).
 
-## VI. Normative-restraint ledger
+### VI. Normative-restraint ledger
 
 After diagnosing capacity and reach, stage the strongest objections to the apparent winner.
 
@@ -227,9 +229,9 @@ After diagnosing capacity and reach, stage the strongest objections to the appar
 
 Trace the distribution of costs before inferring a net benefit.
 
-## VII. Defining the change and the institution that could act
+### VII. Defining the change and the institution that could act
 
-### The methodical approach · Calo, chs. 1–3, especially pp. 93–99, 113–117
+#### The methodical approach · Calo, chs. 1–3, especially pp. 93–99, 113–117
 
 Technology enters the analysis as a **social fact**. Innovation fetishism treats any restraint as lost progress. A charismatic technology can retain its appeal after evidence undermines its promise. Equally, an unfamiliar artifact can attract demands for exceptional treatment without changing anything material. The legal project adds an explicit account of what ought to change and a practical account of who could change it to the description of a sociotechnical system.
 
@@ -246,7 +248,7 @@ A technology can implicate several fields of law. Defend the one selected by ide
 
 In the cochlear implant study the baseline is participation. Designers, clinicians and parents can all hear in many of the decisions Calo considers. A consent discussion about physical risks still leaves out what members of the deaf community think a child could lose. The proposal places their input at distinct points, from decisions about grants to regulatory review and the family’s deliberation. Each changes whose experience counts before a different choice is settled (pp. 131–132).
 
-## VIII. How institutions make technical evidence count
+### VIII. How institutions make technical evidence count
 
 **Boundary work** determines which discipline, community, methods and speakers can establish a fact. Litigation can expose choices obscured by a finished scientific claim. It can also force premature closure. A consensus test still depends on who counts as a peer, what proposition they accept and how much agreement matters. (Jasanoff, chs. 1–3, especially pp. 53, 61–65.)
 
@@ -261,7 +263,7 @@ A uniform report may reflect an agreement among panelists to let it speak for th
 
 - **Feedback.** Occupational illness may appear too late to fit compensation rules. That helps explain the move to claims against suppliers. In family disputes the prospect of a malpractice claim can shift practical authority toward a test perceived as objective. Legal rules can change the apparent source of knowledge itself (pp. 30, 174).
 
-## IX. Contextual integrity and the authority to transmit
+### IX. Contextual integrity and the authority to transmit
 
 **Informational norms** attach to activities, roles, information types and terms of transmission. A public location or voluntary disclosure leaves these dimensions open. More pervasive tracking, aggregation and search can redirect information without changing the isolated fact observed. (Nissenbaum, parts I–II and ch. 7, especially pp. 140–149.)
 
@@ -287,13 +289,13 @@ Seeing a stranger in a mall ordinarily leaves no durable record indexed by name.
 
 Adapting to exposure can mean giving up candid participation on a social network. Even a convincing norm within one setting can conflict with another role, as when an employer considers a relative for a job (pp. 230, 239).
 
-## X. Decision rules
+## Decision Rules & Judgment
 
 - For a claim of global obligation, test territorial scope separately from the incentives to adopt one standard. Seek evidence for every link in the five conditions and for any subsequent borrowing.
 - For a claim of innovation, ask who can enter or contest the market. For an infrastructure deal, inspect finance, maintenance, access to data and training. For a rights claim, inspect enforcement and remedies.
 - Trace how security rivalry affects domestic oversight. Compare technological capacity, regulatory reach, contestability, rights protection and control of private firms separately.
 - State who gains, who pays and what choices remain for those outside the regulating jurisdiction.
 
-## Key takeaways
+## Key Takeaways
 
 Model labels orient the inquiry. Follow the constraint to the actor able to change it. Reach can coexist with weak enforcement or poor distribution. A technically credible claim can miss the institutional question. A useful flow of information can undercut the purpose of the activity that produced it.
